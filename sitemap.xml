@@ -1,14 +1,143 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://360discovr.com/</loc></url>
-  <url><loc>https://360discovr.com/index_en</loc></url>
-  <url><loc>https://360discovr.com/timeline/</loc></url>
-  <url><loc>https://360discovr.com/player/</loc></url>
-  <url><loc>https://360discovr.com/player/en/</loc></url>
-  <url><loc>https://360discovr.com/player/updates</loc></url>
-  <url><loc>https://360discovr.com/player/en/updates</loc></url>
-  <url><loc>https://360discovr.com/player/privacy</loc></url>
-  <url><loc>https://360discovr.com/player/en/privacy</loc></url>
-  <url><loc>https://360discovr.com/player/windows-privacy</loc></url>
-  <url><loc>https://360discovr.com/player/en/windows-privacy</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://360discovr.com/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/index_en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/index_en</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/index_en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/player/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/player/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/player/"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/en/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/player/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/player/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/player/"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/updates</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/player/updates"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/player/en/updates"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/player/updates"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/en/updates</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/player/updates"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/player/en/updates"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/player/updates"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/privacy</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/player/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/player/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/player/privacy"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/en/privacy</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/player/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/player/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/player/privacy"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/windows-privacy</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/player/windows-privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/player/en/windows-privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/player/windows-privacy"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/en/windows-privacy</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/player/windows-privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/player/en/windows-privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/player/windows-privacy"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/windows-player/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/windows-player/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/windows-player/"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/en/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/windows-player/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/windows-player/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/windows-player/"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/timeline/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/en/compare</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/en/vs-whirligig</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/en/vs-deovr</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/en/vs-skybox</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/en/vs-heresphere</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/en/vs-vlc</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/en/gopro-vr-player-alternative</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/en/compare</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/en/vs-skybox</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/en/vs-4xvr</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/en/vs-moon-vr-player</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/en/vs-pigasus</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/en/vs-deovr</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
 </urlset>
