@@ -1,0 +1,21 @@
+/* ART3M VR Player — Expo (kiosk) marketing pages. Builds on the comparison page styles. */
+@import url("/player/compare.css");
+
+.prose{max-width:74ch;display:flex;flex-direction:column;gap:12px}
+.prose p,.prose li{color:var(--fg)}
+.prose ul,.prose ol{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:7px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.card h3{font-size:1.05rem}
+.card p{font-size:.94rem;color:var(--muted)}
+.card .num{font:700 .8rem/1 var(--mono);color:var(--accent-fg)}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+pre.code{margin:0;padding:16px 18px;background:var(--raised);border:1px solid var(--line);border-radius:12px;overflow-x:auto;font:500 .88rem/1.55 var(--mono);color:var(--fg);max-width:74ch}
+pre.code code{background:none;padding:0;font-size:inherit}
+.limits{border:1px solid var(--warn);border-radius:16px;padding:20px 22px;background:var(--surface);display:flex;flex-direction:column;gap:10px;max-width:78ch}
+.limits h2,.limits h3{color:var(--warn)}
+.limits ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:7px}
+.proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.proj .card p.src{font-size:.82rem}
+.proj .shot img{aspect-ratio:4/3;object-fit:cover}
+.callout{border-left:3px solid var(--accent);padding:4px 0 4px 16px;max-width:74ch;color:var(--fg)}

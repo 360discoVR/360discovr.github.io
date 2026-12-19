@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Show one 360° video on many Quest headsets offline</title>
+<meta name="description" content="Set up many identical Quest headsets with the same 360° video offline: copy one expo folder over USB, name each zone, use a playlist. Not synchronised.">
+<link rel="canonical" href="https://360discovr.com/player/en/multiple-headsets-same-video">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="360discoVR">
+<meta property="og:title" content="Show one 360° video on many Quest headsets offline">
+<meta property="og:description" content="Set up many identical Quest headsets with the same 360° video offline: copy one expo folder over USB, name each zone, use a playlist. Not synchronised.">
+<meta property="og:url" content="https://360discovr.com/player/en/multiple-headsets-same-video">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://360discovr.com/player/img/cover.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="ART3M VR Player over a panorama of Kyiv and the Dnipro">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ART3M VR Player for Meta Quest",
+      "item": "https://360discovr.com/player/en/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Expo mode",
+      "item": "https://360discovr.com/player/en/expo"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "One video on many headsets",
+      "item": "https://360discovr.com/player/en/multiple-headsets-same-video"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can ART3M play one video in sync on several Quest headsets?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Each headset plays on its own and starts when its viewer puts it on. Synchronised group playback is a different product category."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I set up many headsets quickly?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Configure one headset, then copy its Movies/ART3M/expo/ folder to the others over USB. No menus and no network are needed. Change only the zone name in zone.txt on each copy."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do the headsets need Wi-Fi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Expo works offline with files stored on the headset. A network is needed only for live streams."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I play several videos in order?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Add the line mode=playlist to expo/zone.txt and the files play in order, skipping any file that cannot play."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to show one 360° video on many Quest headsets offline",
+  "description": "Set up many identical Quest headsets with the same 360° video offline: copy one expo folder over USB, name each zone, use a playlist. Not synchronised.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Configure the first headset",
+      "text": "Install ART3M VR Player, unlock Expo, and copy your video into Movies/ART3M/expo/ over USB. Open Expo and check it with the stand check."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Add a zone.txt",
+      "text": "Create expo/zone.txt in the same folder. Line 1 is the zone name, which the operator menu shows. Give each headset its own name, for example \"Hall 1, stand 3\", so staff can tell the headsets apart. Add the line mode=playlist if the folder holds several files that should play in order."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Copy the folder to every other headset",
+      "text": "Copy the finished expo folder to Movies/ART3M/expo/ on each identical headset over USB. No menus and no network are needed; a headset with a filled expo folder starts in Expo by itself. Change only zone.txt on each copy."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Run the stand check on each headset",
+      "text": "Each headset checks its own files, battery and free space and reports \"Stand ready\", \"Ready with remarks\" or \"Fix before visitors\". Check the PIN and new-viewer setting on each unit as well."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Update content the same way",
+      "text": "To change the video, replace the files in the expo folder on each headset and run the stand check again. An empty or deleted folder returns the headset to normal mode."
+    }
+  ]
+}
+</script>
+<link rel="icon" href="/assets/frame-mark.png" type="image/png" sizes="64x64">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="/player/guides.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="/player/en/" aria-label="ART3M VR Player">
+        <svg viewBox="0 0 108 82" aria-hidden="true"><path d="M36 8 L90 41 L36 74 Z" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.30)" stroke-width="1.5" stroke-linejoin="round"/><path d="M24 8 L78 41 L24 74 Z" fill="rgba(255,84,46,.38)" stroke="rgba(255,138,100,.65)" stroke-width="1.5" stroke-linejoin="round"/><path d="M12 8 L66 41 L12 74 Z" fill="rgba(255,255,255,.94)" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        <div class="word">ART<b>3</b>M<small>VR PLAYER</small></div>
+      </a>
+      <nav class="lang" aria-label="Navigation"><a href="/index_en">360discoVR ↗</a><a href="/player/en/">ART3M VR Player</a><a href="/player/en/expo">Expo mode</a><a href="/player/en/compare">Compare</a></nav>
+    </div>
+    <h1 class="title">How to show one 360° video on many Quest headsets offline</h1>
+    <p class="lead">Configure one headset, copy its Expo folder to the others over USB, give each a zone name and you are done. This guide also says clearly what this setup does not do: the headsets are not synchronised.</p>
+    <p class="checked">Checked: December 2026</p>
+    <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Get it on Meta Horizon Store</a><a class="btn" href="/player/en/expo">About Expo mode</a></div>
+  </div>
+</header>
+
+<main>
+<section id="summary"><div class="wrap">
+  <span class="eyebrow">Expo mode</span>
+  <h2>The short answer</h2>
+  <div class="prose"><p>Put the same video in <code>Movies/ART3M/expo/</code> on every headset. One file means one video on a seamless loop; several files mean tiles, or a playlist if zone.txt says <code>mode=playlist</code>. Every headset plays on its own, offline.</p></div><div class="callout"><h3>Not synchronised</h3><p>Playback is not synchronised across headsets. Each headset starts when its viewer puts it on, and a new viewer on one headset does not affect the others. If you need every viewer to see the same moment together, that is a different product category: synchronised group-playback players that a tablet or PC controls, such as the ones listed on the Meta store. They suit guided group sessions. Expo suits stands where visitors come and go.</p></div>
+</div></section>
+<section id="steps"><div class="wrap">
+  <span class="eyebrow">Setup</span>
+  <h2>Step by step</h2>
+  <ol class="steps"><li><h3>Configure the first headset</h3><p>Install ART3M VR Player, unlock Expo, and copy your video into Movies/ART3M/expo/ over USB. Open Expo and check it with the stand check.</p></li>
+<li><h3>Add a zone.txt</h3><p>Create expo/zone.txt in the same folder. Line 1 is the zone name, which the operator menu shows. Give each headset its own name, for example "Hall 1, stand 3", so staff can tell the headsets apart. Add the line mode=playlist if the folder holds several files that should play in order.</p></li>
+<li><h3>Copy the folder to every other headset</h3><p>Copy the finished expo folder to Movies/ART3M/expo/ on each identical headset over USB. No menus and no network are needed; a headset with a filled expo folder starts in Expo by itself. Change only zone.txt on each copy.</p></li>
+<li><h3>Run the stand check on each headset</h3><p>Each headset checks its own files, battery and free space and reports "Stand ready", "Ready with remarks" or "Fix before visitors". Check the PIN and new-viewer setting on each unit as well.</p></li>
+<li><h3>Update content the same way</h3><p>To change the video, replace the files in the expo folder on each headset and run the stand check again. An empty or deleted folder returns the headset to normal mode.</p></li></ol>
+</div></section>
+<section id="content"><div class="wrap">
+  <h2>Other ways to deliver content</h2>
+  <div class="prose"><p>USB cable copy is the fastest for a few headsets. A USB or SD drive also works. A shared folder on a Windows or Mac computer over Wi-Fi (SMB2/3) lets you watch or download to the headset; for 4K to 8K files on a 2.4 GHz network, use download. For many sites or remote updates, see <a href="/player/en/expo-vs-mdm">Expo vs ManageXR and ArborXR</a>.</p></div>
+</div></section>
+<section id="limits"><div class="wrap">
+  <h2>Limits</h2>
+  <ul class="lead-list"><li>No synchronised playback between headsets.</li><li>Use identical headset models when you can, so the same file passes the stand check everywhere. Quest 2, Pro, 3 and 3S differ in what they can decode; for example, H.264 above 4K plays only on Quest 3.</li><li>Auto-start after a reboot and a hard lock need a device-management service.</li><li>Each headset needs its own copy of the folder; there is no central push without an MDM.</li></ul>
+</div></section>
+
+
+<section id="faq"><div class="wrap">
+  <span class="eyebrow">FAQ</span>
+  <h2>Frequently asked questions</h2>
+  <div class="faqs"><details class="faq"><summary>Can ART3M play one video in sync on several Quest headsets?</summary><p>No. Each headset plays on its own and starts when its viewer puts it on. Synchronised group playback is a different product category.</p></details>
+<details class="faq"><summary>How do I set up many headsets quickly?</summary><p>Configure one headset, then copy its Movies/ART3M/expo/ folder to the others over USB. No menus and no network are needed. Change only the zone name in zone.txt on each copy.</p></details>
+<details class="faq"><summary>Do the headsets need Wi-Fi?</summary><p>No. Expo works offline with files stored on the headset. A network is needed only for live streams.</p></details>
+<details class="faq"><summary>Can I play several videos in order?</summary><p>Yes. Add the line mode=playlist to expo/zone.txt and the files play in order, skipping any file that cannot play.</p></details></div>
+</div></section>
+
+<section id="more"><div class="wrap">
+  <h2>Related</h2>
+  <div class="related"><a href="/player/en/expo">Expo mode</a><a href="/player/en/vr-for-museums">VR for museums</a><a href="/player/en/vr-for-exhibitions">VR for exhibitions</a><a href="/player/en/vr-for-real-estate-and-tourism">VR for real estate and tourism</a><a href="/player/en/vr-for-education">VR for education</a><a href="/player/en/quest-kiosk-setup">Quest kiosk setup guide</a><a href="/player/en/keep-visitors-in-video">Keep visitors in the video</a><a href="/player/en/expo-vs-mdm">Expo vs ManageXR and ArborXR</a><a href="/player/en/projects">VR zone projects</a><a href="/player/en/expo-one-pager">Expo one-pager</a></div>
+  <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Get it on Meta Horizon Store</a><a class="btn" href="/player/en/expo">About Expo mode</a></div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h3 style="color:var(--fg)">Contact</h3>
+  <p>Questions about Expo mode: <a class="mail" href="mailto:artemkysliakov@gmail.com">artemkysliakov@gmail.com</a></p>
+  <p class="footnav"><a href="/player/en/">ART3M VR Player</a><a href="/player/en/expo">Expo mode</a><a href="/player/en/compare">Compare Quest 360° players</a><a href="/player/en/privacy">Privacy policy</a><a href="/index_en">360discovr.com</a></p>
+  <p>Product names are trademarks of their owners. ART3M VR Player is developed by 360discoVR.</p>
+</div></footer>
+</body>
+</html>

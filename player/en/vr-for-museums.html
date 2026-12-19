@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>VR headsets for museums: a simple 360° video kiosk</title>
+<meta name="description" content="Show 360° films at museum stations on Meta Quest: a clean frame, a loop for every visitor, a PIN-protected staff exit, offline, one-time purchase.">
+<link rel="canonical" href="https://360discovr.com/player/en/vr-for-museums">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="360discoVR">
+<meta property="og:title" content="VR headsets for museums: a simple 360° video kiosk">
+<meta property="og:description" content="Show 360° films at museum stations on Meta Quest: a clean frame, a loop for every visitor, a PIN-protected staff exit, offline, one-time purchase.">
+<meta property="og:url" content="https://360discovr.com/player/en/vr-for-museums">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://360discovr.com/player/img/cover.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="ART3M VR Player over a panorama of Kyiv and the Dnipro">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ART3M VR Player for Meta Quest",
+      "item": "https://360discovr.com/player/en/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Expo kiosk mode",
+      "item": "https://360discovr.com/player/en/expo"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "VR for museums",
+      "item": "https://360discovr.com/player/en/vr-for-museums"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can a museum use a Meta Quest as a 360° video kiosk?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Expo mode in ART3M VR Player shows one video on a loop, a playlist, tiles or a live stream with no menus for the visitor. A staff member leaves the show with a gesture and an optional PIN."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can visitors damage the setup or open other apps?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In Expo the frame is clean, and the thumbstick and A and X buttons do nothing. But the Meta button cannot be blocked by any regular app, so a visitor could leave the app. Turning off hand tracking in the headset's settings reduces accidental opening of the system menu by the hand gesture; the Meta button still works."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the museum need Wi-Fi or an account?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Videos and photos play from the headset, so no network is needed. There is no account with us, no ads and no cloud. A network is only used for live streams or for loading files from a shared computer folder."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I make every station play its own film?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Put one video file in Movies/ART3M/expo/ on that headset and it plays on a loop. For a station with several films, put several files there and visitors see tiles. Use zone.txt to name the station."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should the film restart for each visitor in a guided gallery?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends on the station. For unguided stations choose \"video from the start\", so every new visitor begins at the beginning. For guided groups choose \"continue\", which keeps the place while the headset is off. A headset lying still for a set time also counts as a new viewer."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What about visitors who speak other languages?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The ART3M interface is available in English and Ukrainian, and Expo shows visitors no menus. For other languages, give the film subtitles, either embedded in the file or as .srt or .vtt files."
+      }
+    }
+  ]
+}
+</script>
+<link rel="icon" href="/assets/frame-mark.png" type="image/png" sizes="64x64">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="/player/expo.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="/player/en/" aria-label="ART3M VR Player">
+        <svg viewBox="0 0 108 82" aria-hidden="true"><path d="M36 8 L90 41 L36 74 Z" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.30)" stroke-width="1.5" stroke-linejoin="round"/><path d="M24 8 L78 41 L24 74 Z" fill="rgba(255,84,46,.38)" stroke="rgba(255,138,100,.65)" stroke-width="1.5" stroke-linejoin="round"/><path d="M12 8 L66 41 L12 74 Z" fill="rgba(255,255,255,.94)" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        <div class="word">ART<b>3</b>M<small>VR PLAYER</small></div>
+      </a>
+      <nav class="lang" aria-label="Navigation"><a href="/index_en">360discoVR ↗</a><a href="/player/en/">ART3M VR Player</a><a href="/player/en/compare">Compare</a><a href="/player/en/expo">Expo</a></nav>
+    </div>
+    <h1 class="title">VR headsets for museums: a simple 360° video kiosk</h1>
+    <p class="lead">A museum station needs one thing: a visitor puts the headset on and the film plays. Expo mode in ART3M VR Player does exactly that on Meta Quest, with no menus, no account and no monthly fee, and staff can set up every station by copying one folder.</p>
+    <p class="checked">For Meta Quest 2, Pro, 3 and 3S · Checked: December 2026</p>
+    <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Get it on Meta Horizon Store</a><a class="btn" href="/player/en/expo">Expo mode in detail</a></div>
+  </div>
+</header>
+
+<main>
+
+<section id="problem"><div class="wrap">
+  <span class="eyebrow">The problem</span>
+  <h2>Why a normal VR menu does not work in a gallery</h2>
+  <div class="prose">
+    <p>A normal player shows a library, buttons and settings. Visitors wander into them, pick the wrong file, or get lost, and staff end up re-launching the app all day. A museum station needs a film that starts by itself, a loop, and a fresh start for every visitor.</p>
+  </div>
+</div></section>
+
+<section id="solution"><div class="wrap">
+  <span class="eyebrow">How Expo solves it</span>
+  <h2>What each Expo feature does for a museum</h2>
+  <div class="cards">
+    <article class="card"><h3>Clean frame</h3><p>No panels, no aim point, no ray; stick and A/X buttons do nothing, hints are never shown.</p></article>
+    <article class="card"><h3>One video on a loop</h3><p>A seamless loop for a station with one film, or tiles for a station with several.</p></article>
+    <article class="card"><h3>New visitor, fresh start</h3><p>When the headset is put on, play from the start. A headset lying still for N seconds also counts as a new viewer.</p></article>
+    <article class="card"><h3>Staff exit</h3><p>Hold the left Menu button 2.5 s or look at the floor or ceiling; an optional PIN protects the operator menu.</p></article>
+    <article class="card"><h3>Stand check</h3><p>Before opening, it checks files, codec, sound, battery and free space and says "Stand ready" or "Fix before visitors". No network needed.</p></article>
+    <article class="card"><h3>Offline</h3><p>Content plays from the headset; the network is only for streams.</p></article>
+  </div>
+  <div class="shots"><figure class="shot"><img src="/player/img/wizard_1_en.jpg" alt="Expo setup wizard, step 1: choose what viewers will see — Tiles, One video, Playlist or Live stream" loading="lazy" width="1600" height="1000"><figcaption>Expo wizard, step 1: pick the scenario.</figcaption></figure><figure class="shot"><img src="/player/img/operator_en.jpg" alt="Operator menu with Continue, To the menu (library), Settings and Quit app buttons and the battery level" loading="lazy" width="1600" height="1000"><figcaption>The operator menu: only the operator can open it.</figcaption></figure></div>
+</div></section>
+
+<section id="setup"><div class="wrap">
+  <span class="eyebrow">Recommended setup</span>
+  <h2>A station in four steps</h2>
+  <ol class="lead-list">
+    <li><strong>Scenario:</strong> "One video" for a station with one film, "Tiles" if the station offers several.</li>
+    <li><strong>New viewer:</strong> set "When the headset is put on" to video from the start.</li>
+    <li><strong>PIN:</strong> set one, so only staff reach the operator menu.</li>
+    <li><strong>Copy the folder:</strong> prepare one headset, then copy <code>Movies/ART3M/expo/</code> to the others over USB. Use <code>zone.txt</code> to name each station.</li>
+  </ol>
+  <p>Full walkthrough: <a href="/player/en/quest-kiosk-setup">Quest kiosk setup guide</a>.</p>
+</div></section>
+
+<section id="tips"><div class="wrap">
+  <span class="eyebrow">Practical tips</span>
+  <h2>Running the stations day to day</h2>
+  <ul class="lead-list">
+    <li><strong>Unguided galleries:</strong> use one video on a loop with "video from the start" for the next visitor, or tiles if a station offers several films.</li>
+    <li><strong>Guided tours:</strong> choose "continue" for when the headset is put on, so a group member who lifts the headset for a moment returns to the same place (it pauses while the headset is off).</li>
+    <li><strong>Long opening hours:</strong> run Stand check each morning, watch the battery level in the operator menu and charge headsets in turns (general practice). Keep a spare headset and a spare copy of the content folder.</li>
+    <li><strong>Visitors in several languages:</strong> the ART3M interface is English and Ukrainian only, and visitors see no menus in Expo. For other languages, add subtitles to the film, embedded or as .srt or .vtt files.</li>
+    <li><strong>Hygiene (general practice):</strong> use disposable or washable covers for the face pad and wipe the controllers between visitors.</li>
+  </ul>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <span class="eyebrow">Experience</span>
+  <h2>The team behind ART3M has filmed for museum and exhibition VR zones</h2>
+  <p class="note">These are projects of the 360discoVR team. ART3M VR Player is not stated as used in them. No visitor or headset numbers are published.</p>
+  <div class="proj">
+    <article class="card"><figure class="shot"><img src="/timeline/img/that-day-01.jpg" alt="A team member in the Verkhovna Rada session hall during 360° filming for the That Day exhibition" loading="lazy" width="960" height="720"><figcaption>That Day exhibition, 2026</figcaption></figure><p>The team filmed the President's Office and the Verkhovna Rada session hall in 360° for the exhibition's VR zones.</p></article>
+    <article class="card"><figure class="shot"><img src="/timeline/img/ze.jpg" alt="Visitors at the Chornobyl: A Journey exhibition holding VR headsets to their faces" loading="lazy" width="749" height="500"><figcaption>Chornobyl: A Journey, 2021</figcaption></figure><p>The team made the VR app "Exclusion Zone from a bird's-eye view" for the multimedia exhibition on the 35th anniversary of the Chornobyl accident.</p></article>
+  </div>
+  <p>More on the <a href="/player/en/projects">projects page</a>.</p>
+</div></section>
+
+<section id="limits"><div class="wrap">
+  <div class="limits">
+    <h2>Limits</h2>
+    <p>No app can block the Meta button, so a visitor can still leave the app; see <a href="/player/en/keep-visitors-in-video">what Expo locks and what it can't</a>. For a hard lock, add ManageXR or ArborXR and use ART3M as the app they lock; see <a href="/player/en/expo-vs-mdm">Expo vs ManageXR and ArborXR</a>.</p>
+  </div>
+</div></section>
+
+
+<section id="faq"><div class="wrap">
+  <span class="eyebrow">FAQ</span>
+  <h2>Frequently asked questions</h2>
+  <div class="faqs"><details class="faq"><summary>Can a museum use a Meta Quest as a 360° video kiosk?</summary><p>Yes. Expo mode in ART3M VR Player shows one video on a loop, a playlist, tiles or a live stream with no menus for the visitor. A staff member leaves the show with a gesture and an optional PIN.</p></details>
+<details class="faq"><summary>Can visitors damage the setup or open other apps?</summary><p>In Expo the frame is clean, and the thumbstick and A and X buttons do nothing. But the Meta button cannot be blocked by any regular app, so a visitor could leave the app. Turning off hand tracking in the headset's settings reduces accidental opening of the system menu by the hand gesture; the Meta button still works.</p></details>
+<details class="faq"><summary>Does the museum need Wi-Fi or an account?</summary><p>No. Videos and photos play from the headset, so no network is needed. There is no account with us, no ads and no cloud. A network is only used for live streams or for loading files from a shared computer folder.</p></details>
+<details class="faq"><summary>How do I make every station play its own film?</summary><p>Put one video file in Movies/ART3M/expo/ on that headset and it plays on a loop. For a station with several films, put several files there and visitors see tiles. Use zone.txt to name the station.</p></details>
+<details class="faq"><summary>Should the film restart for each visitor in a guided gallery?</summary><p>It depends on the station. For unguided stations choose "video from the start", so every new visitor begins at the beginning. For guided groups choose "continue", which keeps the place while the headset is off. A headset lying still for a set time also counts as a new viewer.</p></details>
+<details class="faq"><summary>What about visitors who speak other languages?</summary><p>The ART3M interface is available in English and Ukrainian, and Expo shows visitors no menus. For other languages, give the film subtitles, either embedded in the file or as .srt or .vtt files.</p></details></div>
+</div></section>
+
+<section id="more"><div class="wrap">
+  <h2>Related</h2>
+  <div class="related"><a href="/player/en/expo">Expo mode</a><a href="/player/en/vr-for-exhibitions">VR for exhibitions</a><a href="/player/en/vr-for-real-estate-and-tourism">VR for real estate and tourism</a><a href="/player/en/vr-for-education">VR for education</a><a href="/player/en/quest-kiosk-setup">Quest kiosk setup guide</a><a href="/player/en/multiple-headsets-same-video">Same video on many headsets</a><a href="/player/en/keep-visitors-in-video">Keep visitors in the video</a><a href="/player/en/expo-vs-mdm">Expo vs ManageXR and ArborXR</a><a href="/player/en/projects">VR zone projects</a><a href="/player/en/expo-one-pager">Expo one-pager</a></div>
+  <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Get it on Meta Horizon Store</a><a class="btn" href="/player/en/">About ART3M VR Player</a></div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h3 style="color:var(--fg)">Contact</h3>
+  <p><a href="/index_en#contact">Contact 360discoVR</a> · <a href="https://www.instagram.com/360discovr/" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/360discovr" rel="noopener">Facebook</a></p>
+  <p class="footnav"><a href="/player/en/">ART3M VR Player</a><a href="/player/en/expo">Expo kiosk mode</a><a href="/player/en/compare">Compare Quest 360° players</a><a href="/player/en/privacy">Privacy policy</a><a href="/index_en">360discovr.com</a></p>
+  <p>Product names are trademarks of their owners. ART3M VR Player is developed by 360discoVR.</p>
+</div></footer>
+</body>
+</html>

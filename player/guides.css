@@ -1,0 +1,28 @@
+/* ART3M VR Player: Expo guides, project cards. Builds on the comparison stylesheet. */
+@import url("/player/compare.css");
+
+.prose{max-width:78ch;display:flex;flex-direction:column;gap:14px}
+.prose p{color:var(--fg)}
+.prose .muted{color:var(--muted)}
+.steps{list-style:none;margin:0;padding:0;counter-reset:step;display:flex;flex-direction:column;gap:12px;max-width:82ch}
+.steps li{counter-increment:step;position:relative;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px 16px 62px}
+.steps li::before{content:counter(step);position:absolute;left:16px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--accent-soft);color:var(--accent-fg);font:800 1rem/32px var(--display);text-align:center}
+.steps h3{font-size:1.05rem;margin-bottom:6px}
+.steps p{color:var(--muted);font-size:.95rem}
+.callout{max-width:82ch;background:var(--accent-soft);border:1px solid var(--accent);border-radius:14px;padding:16px 18px}
+.callout h3{font-size:1.02rem;margin-bottom:6px}
+.callout p,.callout li{font-size:.95rem}
+.callout ul{margin:6px 0 0;padding-left:20px}
+.checklist{max-width:82ch;margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.checklist li{padding-left:30px;position:relative}
+.checklist li::before{content:"";position:absolute;left:2px;top:.3em;width:15px;height:15px;border:2px solid var(--accent);border-radius:4px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.card img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:#222}
+.card .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px}
+.card .meta{font:600 .78rem/1.3 var(--mono);color:var(--accent-fg)}
+.card h3{font-size:1.08rem}
+.card p{font-size:.93rem;color:var(--muted)}
+.card.noimg .body{padding-top:20px}
+.docs{display:flex;flex-wrap:wrap;gap:8px}
+.pdf-link{display:inline-block;margin-top:6px}
