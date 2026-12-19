@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>VR kiosk mode for Meta Quest: ART3M Expo mode</title>
+<meta name="description" content="Turn Meta Quest into a museum and exhibition kiosk: tiles, one video, playlist or live stream, PIN operator exit, one-time purchase, no subscription, offline.">
+<link rel="canonical" href="https://360discovr.com/player/en/expo">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="360discoVR">
+<meta property="og:title" content="VR kiosk mode for Meta Quest: ART3M Expo mode">
+<meta property="og:description" content="Turn Meta Quest into a museum and exhibition kiosk: tiles, one video, playlist or live stream, PIN operator exit, one-time purchase, no subscription, offline.">
+<meta property="og:url" content="https://360discovr.com/player/en/expo">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://360discovr.com/player/img/cover.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="ART3M VR Player over a panorama of Kyiv and the Dnipro">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ART3M VR Player for Meta Quest",
+      "item": "https://360discovr.com/player/en/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Expo kiosk mode",
+      "item": "https://360discovr.com/player/en/expo"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "ART3M VR Player",
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": "Meta Quest 2, Meta Quest Pro, Meta Quest 3, Meta Quest 3S (Horizon OS)",
+  "description": "A 360° and VR video player for Meta Quest with an Expo (kiosk) mode for museums, exhibitions and booths.",
+  "url": "https://360discovr.com/player/en/expo",
+  "downloadUrl": "https://www.meta.com/experiences/art3m-vr-player/29705333819051371/",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "url": "https://www.meta.com/experiences/art3m-vr-player/29705333819051371/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "360discoVR",
+    "url": "https://360discovr.com/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can ART3M Expo mode lock a Meta Quest to one app?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not completely. Expo shows visitors a clean frame with no menu, but the Meta button and the Meta hand gesture (palm and pinch) cannot be blocked by any regular app. A fully locked kiosk, with auto-start after a reboot and a blocked system menu, needs a device-management service such as ManageXR or ArborXR; ART3M can be the app they lock."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there a subscription for Expo mode?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The app and Simple mode are free. One one-time in-app purchase unlocks Pro and Expo together. It is tied to your Meta account and restored after a reinstall. There is no subscription, no per-device fee, no account with us, no ads and no cloud."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Expo mode work offline?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Videos and photos play from the headset, so no network is needed. The network is only used for live streams and for loading files from a shared computer folder."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I set up many headsets the same way?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Prepare one headset, then copy the Movies/ART3M/expo folder to the others over a USB cable. One video file in the folder means one video on a loop, several files mean tiles, and an optional zone.txt sets the zone name or a playlist. No menus and no network are needed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does each new visitor start from the beginning?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Set what happens when the headset is put on: play the video from the start, continue where it stopped (it pauses while the headset is off), or go back to the start. A headset lying still for a number of seconds you choose also counts as a new viewer. Expo uses the headset proximity sensor."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does the operator leave Expo mode?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hold the left controller Menu button for 2.5 seconds, which always works, or look at the floor or ceiling. An optional PIN is asked once, until the headset comes off or Expo restarts. The operator menu offers Continue, To library, Settings and Exit app, and shows the zone name and battery."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can Expo mode show a live stream?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Expo plays RTMP, RTSP, HLS, DASH and WebRTC/WHEP streams. Until the stream starts, viewers see \"The stream will start soon\". An HD 1920x960 stream at 30 fps was tested stable over Wi-Fi."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which headsets and file formats are supported?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Meta Quest 2, Pro, 3 and 3S. Formats are 360, 180 and flat 2D, plus 3D top-bottom and side-by-side, in mp4, mkv, mov, webm, m4v and ts files. H.264 and H.265 work up to 8K within the Quest hardware decoder. The interface is in English and Ukrainian."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can several headsets play the same video in sync?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Playback is not synchronised across headsets. Synchronised group playback is a different product category, with players controlled from a tablet or PC. Expo is built for independent stations where each visitor starts their own run."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need ManageXR or ArborXR to use Expo mode?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Expo works on its own and is enough when a staffed stand can accept that a visitor might press the Meta button. Add a device-management service only when you need a full lock or remote control of many headsets."
+      }
+    }
+  ]
+}
+</script>
+<link rel="icon" href="/assets/frame-mark.png" type="image/png" sizes="64x64">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="/player/expo.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="/player/en/" aria-label="ART3M VR Player">
+        <svg viewBox="0 0 108 82" aria-hidden="true"><path d="M36 8 L90 41 L36 74 Z" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.30)" stroke-width="1.5" stroke-linejoin="round"/><path d="M24 8 L78 41 L24 74 Z" fill="rgba(255,84,46,.38)" stroke="rgba(255,138,100,.65)" stroke-width="1.5" stroke-linejoin="round"/><path d="M12 8 L66 41 L12 74 Z" fill="rgba(255,255,255,.94)" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        <div class="word">ART<b>3</b>M<small>VR PLAYER</small></div>
+      </a>
+      <nav class="lang" aria-label="Navigation"><a href="/index_en">360discoVR ↗</a><a href="/player/en/">ART3M VR Player</a><a href="/player/en/compare">Compare</a><a href="/player/en/expo" aria-current="page">Expo</a></nav>
+    </div>
+    <h1 class="title">Turn Meta Quest into a museum and exhibition kiosk</h1>
+    <p class="lead">Expo mode in ART3M VR Player gives visitors a clean 360° frame: tiles, one video on loop, a playlist or a live stream. The operator leaves with a gesture and an optional PIN, each new viewer starts fresh, and you set up many headsets by copying one folder. One-time purchase, no subscription, works offline.</p>
+    <p class="checked">For Meta Quest 2, Pro, 3 and 3S · Checked: December 2026</p>
+    <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Get it on Meta Horizon Store</a><a class="btn" href="#faq">FAQ</a></div>
+  </div>
+</header>
+
+<main>
+
+<section id="who"><div class="wrap">
+  <span class="eyebrow">Who it is for</span>
+  <h2>Built for staffed stands with a few headsets</h2>
+  <div class="prose">
+    <p>Expo mode turns a Meta Quest into a station that visitors can use without learning anything. It suits places where a person is nearby and you want to prepare headsets quickly, without a cloud console or a monthly bill:</p>
+    <ul>
+      <li><a href="/player/en/vr-for-museums">Museums and galleries</a> with a 360° film at each station.</li>
+      <li><a href="/player/en/vr-for-exhibitions">Trade shows, conferences and brand stands</a> with a queue and one operator.</li>
+      <li><a href="/player/en/vr-for-real-estate-and-tourism">Sales offices, hotels and tourism fairs</a> showing places.</li>
+      <li><a href="/player/en/vr-for-education">Classrooms</a> where every headset must show the same content.</li>
+    </ul>
+    <p>Need something to show your director? Open the <a href="/player/en/expo-one-pager">one-page summary</a> (PDF available).</p>
+  </div>
+</div></section>
+
+<section id="scenarios"><div class="wrap">
+  <span class="eyebrow">Scenarios</span>
+  <h2>Four ways to run the stand</h2>
+  <div class="cards">
+    <article class="card"><span class="num">1</span><h3>Tiles</h3><p>A library without the header and buttons, showing only the content you selected. After a video, the viewer returns to the tiles.</p></article>
+    <article class="card"><span class="num">2</span><h3>One video</h3><p>A single video on a seamless loop. The simplest station: put the headset on and it plays.</p></article>
+    <article class="card"><span class="num">3</span><h3>Playlist</h3><p>The chosen videos play in order. Files that cannot play are skipped.</p></article>
+    <article class="card"><span class="num">4</span><h3>Live stream</h3><p>RTMP, RTSP, HLS, DASH or WebRTC/WHEP. Until it starts, viewers see "The stream will start soon". HD 1920x960 at 30 fps was tested stable over Wi-Fi.</p></article>
+  </div>
+  <div class="shots"><figure class="shot"><img src="/player/img/wizard_1_en.jpg" alt="Expo setup wizard, step 1: choose what viewers will see — Tiles, One video, Playlist or Live stream" loading="lazy" width="1600" height="1000"><figcaption>Expo wizard, step 1: pick the scenario.</figcaption></figure><figure class="shot"><img src="/player/img/picker_en.jpg" alt="Tiles content screen with thumbnails of 12 videos, photos and a live stream; two are ticked for the kiosk" loading="lazy" width="1600" height="1000"><figcaption>Pick the booth content by thumbnails.</figcaption></figure></div>
+</div></section>
+
+<section id="visitors"><div class="wrap">
+  <span class="eyebrow">What visitors see</span>
+  <h2>A clean frame, and a new viewer every time</h2>
+  <div class="prose">
+    <p>In Expo there are no panels, no aim point and no ray. The thumbstick and the A and X buttons do nothing, and hints are never shown. Hands are ignored (no ray, no pinch); when there is no controller, gaze control is used. You can optionally enable the control panel if a station needs it.</p>
+    <p><strong>New viewer on put-on.</strong> A setting called "When the headset is put on" decides what happens: play the video from the start, continue (it pauses while the headset is off), or go back to the start. A headset lying still for N seconds also counts as a new viewer. It uses the headset proximity sensor, so the next visitor does not land in the middle of someone else's film.</p>
+  </div>
+</div></section>
+
+<section id="operator"><div class="wrap">
+  <span class="eyebrow">Operator</span>
+  <h2>Operator exit and PIN</h2>
+  <div class="prose">
+    <p>Only the operator can leave the show: hold the left controller Menu button for 2.5 seconds (this always works), or look at the floor or ceiling (gaze; held longer during a video). A <strong>PIN</strong> is optional and off by default; when it is set, it is asked once, until the headset comes off or Expo restarts. "Start Expo" warns you if no PIN is set.</p>
+    <p>The operator menu offers <em>Continue</em>, <em>To library</em> (temporary), <em>Settings</em> and <em>Exit app</em>, and shows the zone name and the battery level. The wizard has a "Try now" button to test the exit gesture before the stand opens.</p>
+  </div>
+  <div class="shots"><figure class="shot"><img src="/player/img/operator_en.jpg" alt="Operator menu with Continue, To the menu (library), Settings and Quit app buttons and the battery level" loading="lazy" width="1600" height="1000"><figcaption>The operator menu: only the operator can open it.</figcaption></figure></div>
+</div></section>
+
+<section id="check"><div class="wrap">
+  <span class="eyebrow">Before opening</span>
+  <h2>Stand check, no network needed</h2>
+  <div class="prose">
+    <p>Stand check goes through the headset and reports what could spoil a visit: the files exist and can be read, codec, size and frame rate, whether this Quest can play them, sound, frame format, the new-viewer setting, the PIN, battery and free space. The result is one of three: <strong>Stand ready</strong>, <strong>Ready with remarks</strong> or <strong>Fix before visitors</strong>. It works without a network, so you can run it in a hall with no Wi-Fi.</p>
+  </div>
+</div></section>
+
+<section id="folder"><div class="wrap">
+  <span class="eyebrow">Many headsets</span>
+  <h2>Configure many headsets by copying one folder</h2>
+  <div class="prose">
+    <p>Put videos and photos in <code>Movies/ART3M/expo/</code> on the headset and it starts in Expo by itself. One file means one video on a loop; several files mean tiles. An optional <code>zone.txt</code> has the zone name on line 1, and a line <code>mode=playlist</code> plays the files in order. An empty or deleted folder means normal mode.</p>
+  </div>
+<pre class="code"><code>Movies/ART3M/expo/
+  zone.txt
+  welcome-360.mp4
+  gallery-tour-180.mp4
+  night-flight-360.mp4</code></pre>
+<pre class="code"><code># zone.txt
+Hall 2 - Entrance
+mode=playlist</code></pre>
+  <div class="prose">
+    <p>To make ten headsets identical, prepare one, then copy this folder to each of the others over a USB cable. No menus and no network are involved. Step by step: <a href="/player/en/multiple-headsets-same-video">same video on many headsets</a> and the <a href="/player/en/quest-kiosk-setup">Quest kiosk setup guide</a>.</p>
+  </div>
+</div></section>
+
+<section id="content"><div class="wrap">
+  <span class="eyebrow">Content</span>
+  <h2>Getting content onto the headsets</h2>
+  <ul class="lead-list">
+    <li><strong>USB cable:</strong> copy files from a computer.</li>
+    <li><strong>USB or SD drive:</strong> plug it in and use the files.</li>
+    <li><strong>A shared folder on a Windows or Mac computer over Wi-Fi (SMB2/3):</strong> watch from it or download to the headset. For 4K to 8K files on 2.4 GHz Wi-Fi, use download.</li>
+  </ul>
+  <h3>Formats</h3>
+  <p>360, 180 and flat 2D; 3D top-bottom and side-by-side. Containers: mp4, mkv, mov, webm, m4v, ts. H.264 and H.265 up to 8K within the Quest hardware decoder (about 8K30 H.265 on Quest 2; H.264 above 4K only on Quest 3). Subtitles are embedded or <code>.srt</code> / <code>.vtt</code>. The interface is in English and Ukrainian.</p>
+  <div class="prose"><p>Expo works offline: the network is only needed for streams. Purchase model: the app and Simple mode are free, and one one-time in-app purchase unlocks Pro and Expo together. No subscription and no per-device fee.</p></div>
+</div></section>
+
+<section id="limits"><div class="wrap">
+  <div class="limits">
+    <h2>Honest limits</h2>
+    <ul>
+<li>A visitor can press the <strong>Meta button</strong> or make the Meta hand gesture (palm and pinch) and leave the app. No regular app can block either of them. In the wizard, ART3M tells you to turn off hand tracking in the headset settings.</li>
+<li>After a headset reboot or a Meta-button press, returning to the app is manual. Expo does not auto-start after a reboot.</li>
+<li>Playback is not synchronised between headsets.</li>
+      <li>No fisheye, no passthrough, HDR is shown as SDR, and ambisonic sound is not head-tracked.</li>
+    </ul>
+    <p><strong>Need a full lock?</strong> Auto-start after a reboot and a blocked system menu need a device-management service such as ManageXR or ArborXR, and ART3M can be the app they lock. Compare the two approaches in <a href="/player/en/expo-vs-mdm">Expo mode vs device management</a>. Keeping visitors inside the video in practice: <a href="/player/en/keep-visitors-in-video">keep visitors in the video</a>.</p>
+  </div>
+</div></section>
+
+<section id="team"><div class="wrap">
+  <span class="eyebrow">Who made it</span>
+  <h2>Built by a team that has made VR zones for exhibitions since 2015</h2>
+  <div class="prose">
+    <p>ART3M VR Player is developed by 360discoVR, a team that has filmed in 360° and built VR installations for exhibitions and events since 2015. Read about the real projects on the <a href="/player/en/projects">projects page</a>.</p>
+  </div>
+</div></section>
+
+
+<section id="faq"><div class="wrap">
+  <span class="eyebrow">FAQ</span>
+  <h2>Frequently asked questions</h2>
+  <div class="faqs"><details class="faq"><summary>Can ART3M Expo mode lock a Meta Quest to one app?</summary><p>Not completely. Expo shows visitors a clean frame with no menu, but the Meta button and the Meta hand gesture (palm and pinch) cannot be blocked by any regular app. A fully locked kiosk, with auto-start after a reboot and a blocked system menu, needs a device-management service such as ManageXR or ArborXR; ART3M can be the app they lock.</p></details>
+<details class="faq"><summary>Is there a subscription for Expo mode?</summary><p>No. The app and Simple mode are free. One one-time in-app purchase unlocks Pro and Expo together. It is tied to your Meta account and restored after a reinstall. There is no subscription, no per-device fee, no account with us, no ads and no cloud.</p></details>
+<details class="faq"><summary>Does Expo mode work offline?</summary><p>Yes. Videos and photos play from the headset, so no network is needed. The network is only used for live streams and for loading files from a shared computer folder.</p></details>
+<details class="faq"><summary>How do I set up many headsets the same way?</summary><p>Prepare one headset, then copy the Movies/ART3M/expo folder to the others over a USB cable. One video file in the folder means one video on a loop, several files mean tiles, and an optional zone.txt sets the zone name or a playlist. No menus and no network are needed.</p></details>
+<details class="faq"><summary>How does each new visitor start from the beginning?</summary><p>Set what happens when the headset is put on: play the video from the start, continue where it stopped (it pauses while the headset is off), or go back to the start. A headset lying still for a number of seconds you choose also counts as a new viewer. Expo uses the headset proximity sensor.</p></details>
+<details class="faq"><summary>How does the operator leave Expo mode?</summary><p>Hold the left controller Menu button for 2.5 seconds, which always works, or look at the floor or ceiling. An optional PIN is asked once, until the headset comes off or Expo restarts. The operator menu offers Continue, To library, Settings and Exit app, and shows the zone name and battery.</p></details>
+<details class="faq"><summary>Can Expo mode show a live stream?</summary><p>Yes. Expo plays RTMP, RTSP, HLS, DASH and WebRTC/WHEP streams. Until the stream starts, viewers see &quot;The stream will start soon&quot;. An HD 1920x960 stream at 30 fps was tested stable over Wi-Fi.</p></details>
+<details class="faq"><summary>Which headsets and file formats are supported?</summary><p>Meta Quest 2, Pro, 3 and 3S. Formats are 360, 180 and flat 2D, plus 3D top-bottom and side-by-side, in mp4, mkv, mov, webm, m4v and ts files. H.264 and H.265 work up to 8K within the Quest hardware decoder. The interface is in English and Ukrainian.</p></details>
+<details class="faq"><summary>Can several headsets play the same video in sync?</summary><p>No. Playback is not synchronised across headsets. Synchronised group playback is a different product category, with players controlled from a tablet or PC. Expo is built for independent stations where each visitor starts their own run.</p></details>
+<details class="faq"><summary>Do I need ManageXR or ArborXR to use Expo mode?</summary><p>No. Expo works on its own and is enough when a staffed stand can accept that a visitor might press the Meta button. Add a device-management service only when you need a full lock or remote control of many headsets.</p></details></div>
+</div></section>
+
+<section id="more"><div class="wrap">
+  <h2>Related</h2>
+  <div class="related"><a href="/player/en/vr-for-museums">VR for museums</a><a href="/player/en/vr-for-exhibitions">VR for exhibitions</a><a href="/player/en/vr-for-real-estate-and-tourism">VR for real estate and tourism</a><a href="/player/en/vr-for-education">VR for education</a><a href="/player/en/quest-kiosk-setup">Quest kiosk setup guide</a><a href="/player/en/multiple-headsets-same-video">Same video on many headsets</a><a href="/player/en/keep-visitors-in-video">Keep visitors in the video</a><a href="/player/en/expo-vs-mdm">Expo vs ManageXR and ArborXR</a><a href="/player/en/projects">VR zone projects</a><a href="/player/en/expo-one-pager">Expo one-pager</a></div>
+  <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Get it on Meta Horizon Store</a><a class="btn" href="/player/en/">About ART3M VR Player</a></div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h3 style="color:var(--fg)">Contact</h3>
+  <p><a href="/index_en#contact">Contact 360discoVR</a> · <a href="https://www.instagram.com/360discovr/" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/360discovr" rel="noopener">Facebook</a></p>
+  <p class="footnav"><a href="/player/en/">ART3M VR Player</a><a href="/player/en/expo">Expo kiosk mode</a><a href="/player/en/compare">Compare Quest 360° players</a><a href="/player/en/privacy">Privacy policy</a><a href="/index_en">360discovr.com</a></p>
+  <p>Product names are trademarks of their owners. ART3M VR Player is developed by 360discoVR.</p>
+</div></footer>
+</body>
+</html>
