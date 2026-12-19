@@ -1,0 +1,22 @@
+/* ART3M VR Player (Meta Quest) — comparison pages. Builds on the Quest player stylesheet. */
+@import url("/player/style.css");
+
+h1.title{font-size:clamp(1.9rem,4.6vw,3rem);font-weight:800;letter-spacing:-.015em;margin-top:24px}
+.hero .lead{max-width:70ch}
+.cta .btn.store{padding:16px 24px;font-size:1.04rem}
+.tablebox{margin-top:4px}
+.spec td.us,.spec th.us,.spec tr.us>*{background:var(--accent-soft)}
+.spec.cmp th[scope=row]{width:auto;min-width:130px;color:var(--fg)}
+.spec.cmp td{min-width:170px}
+.lead-list{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px;max-width:78ch}
+.checked{font:600 .82rem/1.4 var(--mono);color:var(--muted)}
+details.faq{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 18px}
+details.faq summary{cursor:pointer;font:700 1rem/1.4 var(--display)}
+details.faq p{margin-top:10px;color:var(--muted);font-size:.95rem}
+.faqs{display:flex;flex-direction:column;gap:10px}
+.related{display:flex;flex-wrap:wrap;gap:8px}
+.related a{font:600 .88rem/1 var(--body);text-decoration:none;padding:9px 13px;border:1px solid var(--line);border-radius:999px;background:var(--surface)}
+.related a:hover{border-color:var(--accent)}
+.sources{margin:0;padding-left:20px;font-size:.9rem;color:var(--muted);display:flex;flex-direction:column;gap:4px;overflow-wrap:anywhere}
+.footnav{display:flex;flex-wrap:wrap;gap:6px 14px}
+@media (max-width:560px){.topbar{flex-wrap:wrap;gap:10px}.topbar .lang{flex-wrap:wrap}}
