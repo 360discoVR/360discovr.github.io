@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Modo quiosco VR para Meta Quest: modo Expo de ART3M</title>
+<meta name="description" content="Convierte Meta Quest en un quiosco para museos y ferias: mosaicos, un vídeo, lista de reproducción o transmisión en directo, salida del operador con PIN, pago único, sin suscripción y sin conexión.">
+<link rel="canonical" href="https://360discovr.com/player/es/expo">
+<link rel="alternate" hreflang="en" href="https://360discovr.com/player/en/expo">
+<link rel="alternate" hreflang="de" href="https://360discovr.com/player/de/expo">
+<link rel="alternate" hreflang="fr" href="https://360discovr.com/player/fr/expo">
+<link rel="alternate" hreflang="es" href="https://360discovr.com/player/es/expo">
+<link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/player/pt-br/expo">
+<link rel="alternate" hreflang="ja" href="https://360discovr.com/player/ja/expo">
+<link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/player/zh/expo">
+<link rel="alternate" hreflang="x-default" href="https://360discovr.com/player/en/expo">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="360discoVR">
+<meta property="og:title" content="Modo quiosco VR para Meta Quest: modo Expo de ART3M">
+<meta property="og:description" content="Convierte Meta Quest en un quiosco para museos y ferias: mosaicos, un vídeo, lista de reproducción o transmisión en directo, salida del operador con PIN, pago único, sin suscripción y sin conexión.">
+<meta property="og:url" content="https://360discovr.com/player/es/expo">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://360discovr.com/player/img/cover.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="ART3M VR Player sobre un panorama de Kiev y el Dniéper">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ART3M VR Player para Meta Quest",
+      "item": "https://360discovr.com/player/es/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Modo quiosco Expo",
+      "item": "https://360discovr.com/player/es/expo"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "ART3M VR Player",
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": "Meta Quest 2, Meta Quest Pro, Meta Quest 3, Meta Quest 3S (Horizon OS)",
+  "description": "Reproductor de vídeo 360° y VR para Meta Quest con un modo Expo (quiosco) para museos, ferias y stands.",
+  "url": "https://360discovr.com/player/es/expo",
+  "downloadUrl": "https://www.meta.com/experiences/art3m-vr-player/29705333819051371/",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "url": "https://www.meta.com/experiences/art3m-vr-player/29705333819051371/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "360discoVR",
+    "url": "https://360discovr.com/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Puede el modo Expo de ART3M bloquear un Meta Quest en una sola app?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No del todo. Expo muestra a los visitantes una imagen limpia, sin menú, pero ninguna app normal puede bloquear el botón Meta ni el gesto de mano de Meta (palma y pellizco). Un quiosco totalmente bloqueado, con inicio automático tras reiniciar y el menú del sistema bloqueado, requiere un servicio de gestión de dispositivos como ManageXR o ArborXR; ART3M puede ser la app que ellos bloqueen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Hay suscripción para el modo Expo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. La app y el modo Simple son gratis. Una única compra dentro de la app, de pago único, desbloquea Pro y Expo a la vez. Está vinculada a tu cuenta de Meta y se restaura tras reinstalar. No hay suscripción, ni cuota por dispositivo, ni cuenta con nosotros, ni anuncios, ni nube."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Funciona el modo Expo sin conexión?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Los vídeos y las fotos se reproducen desde el visor, así que no hace falta red. La red solo se usa para transmisiones en directo y para cargar archivos de una carpeta compartida de un ordenador."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo configuro muchos visores de la misma manera?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Prepara un visor y copia la carpeta Movies/ART3M/expo a los demás con un cable USB. Un archivo de vídeo en la carpeta significa un vídeo en bucle, varios archivos significan mosaicos, y un zone.txt opcional define el nombre de la zona o una lista de reproducción. No hacen falta menús ni red."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo empieza cada visitante nuevo desde el principio?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Elige qué ocurre al ponerse el visor: reproducir el vídeo desde el principio, continuar donde se quedó (se pausa mientras el visor está quitado) o volver al inicio. Un visor que permanece quieto durante los segundos que tú elijas también cuenta como un espectador nuevo. Expo usa el sensor de proximidad del visor."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo sale el operador del modo Expo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mantén pulsado el botón Menu del mando izquierdo durante 2,5 segundos (siempre funciona) o mira al suelo o al techo. Un PIN opcional se pide una sola vez, hasta que se quite el visor o Expo se reinicie. El menú del operador ofrece Continue, To library, Settings y Exit app, y muestra el nombre de la zona y la batería."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puede el modo Expo mostrar una transmisión en directo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Expo reproduce transmisiones RTMP, RTSP, HLS, DASH y WebRTC/WHEP. Hasta que empieza la transmisión, los espectadores ven \"The stream will start soon\". Una transmisión HD de 1920x960 a 30 fps se probó estable por Wi-Fi."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué visores y formatos de archivo son compatibles?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Meta Quest 2, Pro, 3 y 3S. Los formatos son 360, 180 y 2D plano, además de 3D superior/inferior y lado a lado, en archivos mp4, mkv, mov, webm, m4v y ts. H.264 y H.265 funcionan hasta 8K, dentro de lo que permite el decodificador por hardware de Quest. La interfaz está en inglés y ucraniano."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Pueden varios visores reproducir el mismo vídeo sincronizados?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. La reproducción no se sincroniza entre visores. La reproducción grupal sincronizada es otra categoría de producto, con reproductores controlados desde una tablet o un PC. Expo está pensado para puestos independientes, en los que cada visitante inicia su propia sesión."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Necesito ManageXR o ArborXR para usar el modo Expo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Expo funciona por sí solo y basta cuando en un stand atendido se puede aceptar que un visitante pulse el botón Meta. Añade un servicio de gestión de dispositivos solo si necesitas un bloqueo total o el control remoto de muchos visores."
+      }
+    }
+  ]
+}
+</script>
+<link rel="icon" href="/assets/frame-mark.png" type="image/png" sizes="64x64">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="/player/expo.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="/player/es/" aria-label="ART3M VR Player">
+        <svg viewBox="0 0 108 82" aria-hidden="true"><path d="M36 8 L90 41 L36 74 Z" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.30)" stroke-width="1.5" stroke-linejoin="round"/><path d="M24 8 L78 41 L24 74 Z" fill="rgba(255,84,46,.38)" stroke="rgba(255,138,100,.65)" stroke-width="1.5" stroke-linejoin="round"/><path d="M12 8 L66 41 L12 74 Z" fill="rgba(255,255,255,.94)" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        <div class="word">ART<b>3</b>M<small>VR PLAYER</small></div>
+      </a>
+      <nav class="lang" aria-label="Navegación"><a href="/index_en">360discoVR ↗</a><a href="/player/es/">ART3M VR Player</a><a href="/player/en/compare">Comparar</a><a href="/player/es/expo" aria-current="page">Modo Expo</a><!--i18n-langs--><a href="/player/en/expo" hreflang="en" lang="en">EN</a><a href="/player/de/expo" hreflang="de" lang="de">DE</a><a href="/player/fr/expo" hreflang="fr" lang="fr">FR</a><a href="/player/es/expo" hreflang="es" lang="es" aria-current="true">ES</a><a href="/player/pt-br/expo" hreflang="pt-BR" lang="pt-BR">PT</a><a href="/player/ja/expo" hreflang="ja" lang="ja">日本語</a><a href="/player/zh/expo" hreflang="zh-Hans" lang="zh-Hans">中文</a></nav>
+    </div>
+    <h1 class="title">Convierte Meta Quest en un quiosco para museos y ferias</h1>
+    <p class="lead">El modo Expo de ART3M VR Player ofrece a los visitantes una imagen 360° limpia: mosaicos, un vídeo en bucle, una lista de reproducción o una transmisión en directo. El operador sale con un gesto y un PIN opcional, cada espectador nuevo empieza de cero y configuras muchos visores copiando una sola carpeta. Pago único, sin suscripción, funciona sin conexión.</p>
+    <p class="checked">Para Meta Quest 2, Pro, 3 y 3S · Comprobado: diciembre de 2026</p>
+    <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Consíguelo en Meta Horizon Store</a><a class="btn" href="#faq">Preguntas frecuentes</a></div>
+  </div>
+</header>
+
+<main>
+
+<section id="who"><div class="wrap">
+  <span class="eyebrow">Para quién es</span>
+  <h2>Pensado para stands atendidos con unos pocos visores</h2>
+  <div class="prose">
+    <p>El modo Expo convierte un Meta Quest en un puesto que los visitantes pueden usar sin aprender nada. Encaja donde hay una persona cerca y quieres preparar los visores rápido, sin consola en la nube ni cuota mensual:</p>
+    <ul>
+      <li><a href="/player/es/vr-for-museums">Museos y galerías</a> con una película 360° en cada puesto.</li>
+      <li><a href="/player/es/vr-for-exhibitions">Ferias, congresos y stands de marca</a> con cola de visitantes y un solo operador.</li>
+      <li><a href="/player/es/vr-for-real-estate-and-tourism">Oficinas de ventas, hoteles y ferias de turismo</a> que muestran lugares.</li>
+      <li><a href="/player/es/vr-for-education">Aulas</a> donde todos los visores deben mostrar el mismo contenido.</li>
+    </ul>
+    <p>¿Necesitas algo para enseñar a tu director? Abre el <a href="/player/es/expo-one-pager">resumen en una página</a> (disponible en PDF).</p>
+  </div>
+</div></section>
+
+<section id="scenarios"><div class="wrap">
+  <span class="eyebrow">Escenarios</span>
+  <h2>Cuatro formas de llevar el stand</h2>
+  <div class="cards">
+    <article class="card"><span class="num">1</span><h3>Mosaicos</h3><p>Una biblioteca sin cabecera ni botones, que muestra solo el contenido que has elegido. Tras un vídeo, el espectador vuelve a los mosaicos.</p></article>
+    <article class="card"><span class="num">2</span><h3>Un vídeo</h3><p>Un solo vídeo en bucle continuo. El puesto más sencillo: te pones el visor y se reproduce.</p></article>
+    <article class="card"><span class="num">3</span><h3>Lista de reproducción</h3><p>Los vídeos elegidos se reproducen en orden. Los archivos que no se pueden reproducir se omiten.</p></article>
+    <article class="card"><span class="num">4</span><h3>Transmisión en directo</h3><p>RTMP, RTSP, HLS, DASH o WebRTC/WHEP. Hasta que empieza, los espectadores ven "The stream will start soon". Una transmisión HD de 1920x960 a 30 fps se probó estable por Wi-Fi.</p></article>
+  </div>
+  <div class="shots"><figure class="shot"><img src="/player/img/wizard_1_en.jpg" alt="Asistente de Expo, paso 1: elige qué verán los espectadores (Tiles, One video, Playlist o Live stream)" loading="lazy" width="1600" height="1000"><figcaption>Asistente de Expo, paso 1: elige el escenario.</figcaption></figure><figure class="shot"><img src="/player/img/picker_en.jpg" alt="Pantalla de contenido de Tiles con miniaturas de 12 vídeos, fotos y una transmisión en directo; dos están marcados para el quiosco" loading="lazy" width="1600" height="1000"><figcaption>Elige el contenido del stand por miniaturas.</figcaption></figure></div>
+</div></section>
+
+<section id="visitors"><div class="wrap">
+  <span class="eyebrow">Lo que ven los visitantes</span>
+  <h2>Una imagen limpia y un espectador nuevo cada vez</h2>
+  <div class="prose">
+    <p>En Expo no hay paneles, ni punto de mira, ni rayo. El joystick y los botones A y X no hacen nada, y nunca se muestran avisos. Las manos se ignoran (sin rayo ni pellizco); si no hay mando, se usa el control con la mirada. Si un puesto lo necesita, puedes activar el panel de control como opción.</p>
+    <p><strong>Espectador nuevo al ponerse el visor.</strong> Un ajuste llamado "When the headset is put on" decide qué ocurre: reproducir el vídeo desde el principio, continuar (se pausa mientras el visor está quitado) o volver al inicio. Un visor que permanece quieto durante N segundos también cuenta como un espectador nuevo. Se usa el sensor de proximidad del visor, así que el siguiente visitante no cae a mitad de la película de otra persona.</p>
+  </div>
+</div></section>
+
+<section id="operator"><div class="wrap">
+  <span class="eyebrow">Operador</span>
+  <h2>Salida del operador y PIN</h2>
+  <div class="prose">
+    <p>Solo el operador puede salir de la presentación: mantén pulsado el botón Menu del mando izquierdo durante 2,5 segundos (siempre funciona) o mira al suelo o al techo (con la mirada; hay que mantenerla más tiempo durante un vídeo). Un <strong>PIN</strong> es opcional y viene desactivado por defecto; si se define, se pide una sola vez, hasta que se quite el visor o Expo se reinicie. "Start Expo" te avisa si no hay un PIN definido.</p>
+    <p>El menú del operador ofrece <em>Continue</em>, <em>To library</em> (temporal), <em>Settings</em> y <em>Exit app</em>, y muestra el nombre de la zona y el nivel de batería. El asistente tiene un botón "Try now" para probar el gesto de salida antes de abrir el stand.</p>
+  </div>
+  <div class="shots"><figure class="shot"><img src="/player/img/operator_en.jpg" alt="Menú del operador con los botones Continue, To the menu (library), Settings y Quit app, y el nivel de batería" loading="lazy" width="1600" height="1000"><figcaption>El menú del operador: solo el operador puede abrirlo.</figcaption></figure></div>
+</div></section>
+
+<section id="check"><div class="wrap">
+  <span class="eyebrow">Antes de abrir</span>
+  <h2>Stand check, sin necesidad de red</h2>
+  <div class="prose">
+    <p>Stand check revisa el visor e informa de lo que podría estropear una visita: que los archivos existan y se puedan leer, códec, tamaño y frecuencia de fotogramas, si este Quest puede reproducirlos, sonido, formato de imagen, el ajuste de espectador nuevo, el PIN, la batería y el espacio libre. El resultado es uno de tres: <strong>Stand ready</strong>, <strong>Ready with remarks</strong> o <strong>Fix before visitors</strong>. Funciona sin red, así que puedes ejecutarlo en un pabellón sin Wi-Fi.</p>
+  </div>
+</div></section>
+
+<section id="folder"><div class="wrap">
+  <span class="eyebrow">Muchos visores</span>
+  <h2>Configura muchos visores copiando una sola carpeta</h2>
+  <div class="prose">
+    <p>Pon los vídeos y las fotos en <code>Movies/ART3M/expo/</code> en el visor y arrancará en Expo por sí mismo. Un archivo significa un vídeo en bucle; varios archivos significan mosaicos. Un <code>zone.txt</code> opcional lleva el nombre de la zona en la línea 1, y una línea <code>mode=playlist</code> reproduce los archivos en orden. Una carpeta vacía o eliminada significa modo normal.</p>
+  </div>
+<pre class="code"><code>Movies/ART3M/expo/
+  zone.txt
+  welcome-360.mp4
+  gallery-tour-180.mp4
+  night-flight-360.mp4</code></pre>
+<pre class="code"><code># zone.txt
+Hall 2 - Entrance
+mode=playlist</code></pre>
+  <div class="prose">
+    <p>Para que diez visores sean idénticos, prepara uno y copia esta carpeta a cada uno de los demás con un cable USB. No intervienen menús ni red. Paso a paso: <a href="/player/es/multiple-headsets-same-video">el mismo vídeo en muchos visores</a> y la <a href="/player/es/quest-kiosk-setup">guía de configuración de quiosco en Quest</a>.</p>
+  </div>
+</div></section>
+
+<section id="content"><div class="wrap">
+  <span class="eyebrow">Contenido</span>
+  <h2>Cómo llevar el contenido a los visores</h2>
+  <ul class="lead-list">
+    <li><strong>Cable USB:</strong> copia los archivos desde un ordenador.</li>
+    <li><strong>Unidad USB o SD:</strong> conéctala y usa los archivos.</li>
+    <li><strong>Una carpeta compartida en un ordenador Windows o Mac por Wi-Fi (SMB2/3):</strong> mira desde ella o descarga al visor. Para archivos de 4K a 8K en Wi-Fi de 2,4 GHz, usa la descarga.</li>
+  </ul>
+  <h3>Formatos</h3>
+  <p>360, 180 y 2D plano; 3D superior/inferior y lado a lado. Contenedores: mp4, mkv, mov, webm, m4v, ts. H.264 y H.265 hasta 8K, dentro de lo que permite el decodificador por hardware de Quest (unos 8K30 en H.265 en Quest 2; H.264 por encima de 4K solo en Quest 3). Los subtítulos son incrustados o <code>.srt</code> / <code>.vtt</code>. La interfaz está en inglés y ucraniano.</p>
+  <div class="prose"><p>Expo funciona sin conexión: la red solo hace falta para las transmisiones. Modelo de compra: la app y el modo Simple son gratis, y una sola compra dentro de la app, de pago único, desbloquea Pro y Expo a la vez. Sin suscripción y sin cuota por dispositivo.</p></div>
+</div></section>
+
+<section id="limits"><div class="wrap">
+  <div class="limits">
+    <h2>Límites, con franqueza</h2>
+    <ul>
+<li>Un visitante puede pulsar el <strong>botón Meta</strong> o hacer el gesto de mano de Meta (palma y pellizco) y salir de la app. Ninguna app normal puede bloquear ninguno de los dos. En el asistente, ART3M te indica que desactives el seguimiento de manos en los ajustes del visor.</li>
+<li>Tras reiniciar el visor o pulsar el botón Meta, volver a la app es manual. Expo no se inicia solo tras un reinicio.</li>
+<li>La reproducción no está sincronizada entre visores.</li>
+      <li>Sin ojo de pez, sin passthrough, el HDR se muestra como SDR y el sonido ambisonics no sigue los movimientos de la cabeza.</li>
+    </ul>
+    <p><strong>¿Necesitas un bloqueo total?</strong> El inicio automático tras reiniciar y el menú del sistema bloqueado requieren un servicio de gestión de dispositivos como ManageXR o ArborXR, y ART3M puede ser la app que ellos bloqueen. Compara los dos enfoques en <a href="/player/es/expo-vs-mdm">modo Expo frente a gestión de dispositivos</a>. Cómo mantener a los visitantes dentro del vídeo en la práctica: <a href="/player/es/keep-visitors-in-video">mantén a los visitantes en el vídeo</a>.</p>
+  </div>
+</div></section>
+
+<section id="team"><div class="wrap">
+  <span class="eyebrow">Quién lo ha hecho</span>
+  <h2>Creado por un equipo que hace zonas de VR para exposiciones desde 2015</h2>
+  <div class="prose">
+    <p>ART3M VR Player lo desarrolla 360discoVR, un equipo que graba en 360° y construye instalaciones de VR para exposiciones y eventos desde 2015. Conoce los proyectos reales en la <a href="/player/en/projects">página de proyectos</a>.</p>
+  </div>
+</div></section>
+
+
+<section id="faq"><div class="wrap">
+  <span class="eyebrow">Preguntas frecuentes</span>
+  <h2>Preguntas frecuentes</h2>
+  <div class="faqs"><details class="faq"><summary>¿Puede el modo Expo de ART3M bloquear un Meta Quest en una sola app?</summary><p>No del todo. Expo muestra a los visitantes una imagen limpia, sin menú, pero ninguna app normal puede bloquear el botón Meta ni el gesto de mano de Meta (palma y pellizco). Un quiosco totalmente bloqueado, con inicio automático tras reiniciar y el menú del sistema bloqueado, requiere un servicio de gestión de dispositivos como ManageXR o ArborXR; ART3M puede ser la app que ellos bloqueen.</p></details>
+<details class="faq"><summary>¿Hay suscripción para el modo Expo?</summary><p>No. La app y el modo Simple son gratis. Una única compra dentro de la app, de pago único, desbloquea Pro y Expo a la vez. Está vinculada a tu cuenta de Meta y se restaura tras reinstalar. No hay suscripción, ni cuota por dispositivo, ni cuenta con nosotros, ni anuncios, ni nube.</p></details>
+<details class="faq"><summary>¿Funciona el modo Expo sin conexión?</summary><p>Sí. Los vídeos y las fotos se reproducen desde el visor, así que no hace falta red. La red solo se usa para transmisiones en directo y para cargar archivos de una carpeta compartida de un ordenador.</p></details>
+<details class="faq"><summary>¿Cómo configuro muchos visores de la misma manera?</summary><p>Prepara un visor y copia la carpeta Movies/ART3M/expo a los demás con un cable USB. Un archivo de vídeo en la carpeta significa un vídeo en bucle, varios archivos significan mosaicos, y un zone.txt opcional define el nombre de la zona o una lista de reproducción. No hacen falta menús ni red.</p></details>
+<details class="faq"><summary>¿Cómo empieza cada visitante nuevo desde el principio?</summary><p>Elige qué ocurre al ponerse el visor: reproducir el vídeo desde el principio, continuar donde se quedó (se pausa mientras el visor está quitado) o volver al inicio. Un visor que permanece quieto durante los segundos que tú elijas también cuenta como un espectador nuevo. Expo usa el sensor de proximidad del visor.</p></details>
+<details class="faq"><summary>¿Cómo sale el operador del modo Expo?</summary><p>Mantén pulsado el botón Menu del mando izquierdo durante 2,5 segundos (siempre funciona) o mira al suelo o al techo. Un PIN opcional se pide una sola vez, hasta que se quite el visor o Expo se reinicie. El menú del operador ofrece Continue, To library, Settings y Exit app, y muestra el nombre de la zona y la batería.</p></details>
+<details class="faq"><summary>¿Puede el modo Expo mostrar una transmisión en directo?</summary><p>Sí. Expo reproduce transmisiones RTMP, RTSP, HLS, DASH y WebRTC/WHEP. Hasta que empieza la transmisión, los espectadores ven &quot;The stream will start soon&quot;. Una transmisión HD de 1920x960 a 30 fps se probó estable por Wi-Fi.</p></details>
+<details class="faq"><summary>¿Qué visores y formatos de archivo son compatibles?</summary><p>Meta Quest 2, Pro, 3 y 3S. Los formatos son 360, 180 y 2D plano, además de 3D superior/inferior y lado a lado, en archivos mp4, mkv, mov, webm, m4v y ts. H.264 y H.265 funcionan hasta 8K, dentro de lo que permite el decodificador por hardware de Quest. La interfaz está en inglés y ucraniano.</p></details>
+<details class="faq"><summary>¿Pueden varios visores reproducir el mismo vídeo sincronizados?</summary><p>No. La reproducción no se sincroniza entre visores. La reproducción grupal sincronizada es otra categoría de producto, con reproductores controlados desde una tablet o un PC. Expo está pensado para puestos independientes, en los que cada visitante inicia su propia sesión.</p></details>
+<details class="faq"><summary>¿Necesito ManageXR o ArborXR para usar el modo Expo?</summary><p>No. Expo funciona por sí solo y basta cuando en un stand atendido se puede aceptar que un visitante pulse el botón Meta. Añade un servicio de gestión de dispositivos solo si necesitas un bloqueo total o el control remoto de muchos visores.</p></details></div>
+</div></section>
+
+<section id="more"><div class="wrap">
+  <h2>Relacionado</h2>
+  <div class="related"><a href="/player/es/vr-for-museums">VR para museos</a><a href="/player/es/vr-for-exhibitions">VR para ferias y exposiciones</a><a href="/player/es/vr-for-real-estate-and-tourism">VR para inmobiliarias y turismo</a><a href="/player/es/vr-for-education">VR para educación</a><a href="/player/es/quest-kiosk-setup">Guía de quiosco en Quest</a><a href="/player/es/multiple-headsets-same-video">El mismo vídeo en muchos visores</a><a href="/player/es/keep-visitors-in-video">Mantén a los visitantes en el vídeo</a><a href="/player/es/expo-vs-mdm">Expo frente a ManageXR y ArborXR</a><a href="/player/en/projects">Proyectos de zonas VR</a><a href="/player/es/expo-one-pager">Expo en una página</a></div>
+  <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Consíguelo en Meta Horizon Store</a><a class="btn" href="/player/es/">Sobre ART3M VR Player</a></div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h3 style="color:var(--fg)">Contacto</h3>
+  <p><a href="/index_en#contact">Contacto con 360discoVR</a> · <a href="https://www.instagram.com/360discovr/" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/360discovr" rel="noopener">Facebook</a></p>
+  <p class="footnav"><a href="/player/es/">ART3M VR Player</a><a href="/player/es/expo">Modo quiosco Expo</a><a href="/player/en/compare">Comparar reproductores 360° para Quest</a><a href="/player/en/privacy">Política de privacidad</a><a href="/index_en">360discovr.com</a></p>
+  <p>Los nombres de productos son marcas de sus respectivos propietarios. ART3M VR Player lo desarrolla 360discoVR.</p>
+</div></footer>
+</body>
+</html>

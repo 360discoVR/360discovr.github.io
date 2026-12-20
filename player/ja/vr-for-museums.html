@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ミュージアム向け VR ヘッドセット：シンプルな 360° 動画キオスク</title>
+<meta name="description" content="Meta Quest でミュージアムの展示ステーションに 360° 映像を。余計な表示のないクリーンな画面、来場者ごとのループ再生、PIN で守られたスタッフ用の終了操作。オフライン対応で、買い切りです。">
+<link rel="canonical" href="https://360discovr.com/player/ja/vr-for-museums">
+<link rel="alternate" hreflang="en" href="https://360discovr.com/player/en/vr-for-museums">
+<link rel="alternate" hreflang="de" href="https://360discovr.com/player/de/vr-for-museums">
+<link rel="alternate" hreflang="fr" href="https://360discovr.com/player/fr/vr-for-museums">
+<link rel="alternate" hreflang="es" href="https://360discovr.com/player/es/vr-for-museums">
+<link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/player/pt-br/vr-for-museums">
+<link rel="alternate" hreflang="ja" href="https://360discovr.com/player/ja/vr-for-museums">
+<link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/player/zh/vr-for-museums">
+<link rel="alternate" hreflang="x-default" href="https://360discovr.com/player/en/vr-for-museums">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="360discoVR">
+<meta property="og:title" content="ミュージアム向け VR ヘッドセット：シンプルな 360° 動画キオスク">
+<meta property="og:description" content="Meta Quest でミュージアムの展示ステーションに 360° 映像を。余計な表示のないクリーンな画面、来場者ごとのループ再生、PIN で守られたスタッフ用の終了操作。オフライン対応で、買い切りです。">
+<meta property="og:url" content="https://360discovr.com/player/ja/vr-for-museums">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://360discovr.com/player/img/cover.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="キーウとドニプロ川のパノラマに重なる ART3M VR Player">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Meta Quest 向け ART3M VR Player",
+      "item": "https://360discovr.com/player/ja/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Expo キオスクモード",
+      "item": "https://360discovr.com/player/ja/expo"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "ミュージアム向け VR",
+      "item": "https://360discovr.com/player/ja/vr-for-museums"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "ミュージアムで Meta Quest を 360° 動画のキオスクとして使えますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。ART3M VR Player の Expo モードでは、来場者にメニューを見せることなく、1 本の動画のループ再生、プレイリスト、タイル、ライブ配信を表示できます。スタッフはジェスチャーと、必要に応じて PIN で上映を終了します。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "来場者が設定を壊したり、ほかのアプリを開いたりすることはありませんか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Expo ではクリーンな画面が保たれ、サムスティックと A・X ボタンは何も反応しません。ただし、Meta ボタンは通常のアプリではブロックできないため、来場者がアプリを終了してしまう可能性はあります。ヘッドセットの設定でハンドトラッキングをオフにすると、手のジェスチャーによるシステムメニューの誤操作は減りますが、Meta ボタンは引き続き使えます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ミュージアムに Wi-Fi やアカウントは必要ですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "いいえ。動画や写真はヘッドセット内から再生されるため、ネットワークは不要です。当社のアカウントも、広告も、クラウドもありません。ネットワークを使うのは、ライブ配信と、共有したコンピューターのフォルダーからファイルを読み込むときだけです。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ステーションごとに別々の映像を流すには？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "そのヘッドセットの Movies/ART3M/expo/ に動画ファイルを 1 つ入れると、ループ再生されます。複数の映像を扱うステーションなら、複数のファイルを入れると来場者にはタイルが表示されます。zone.txt でステーションの名前を付けられます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ガイド付きのギャラリーでは、来場者ごとに映像を最初から再生すべきですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ステーションによります。ガイドのない展示では「動画を最初から」を選ぶと、新しい来場者は毎回冒頭から見られます。ガイド付きのグループでは「続きから」を選ぶと、ヘッドセットを外している間も再生位置が保たれます。一定時間置かれたままのヘッドセットも、新しい視聴者として扱われます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ほかの言語を話す来場者にはどう対応しますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ART3M のインターフェースは英語とウクライナ語に対応しており、Expo では来場者にメニューは表示されません。それ以外の言語には、ファイルに埋め込んだ字幕、または .srt や .vtt の字幕ファイルで対応してください。"
+      }
+    }
+  ]
+}
+</script>
+<link rel="icon" href="/assets/frame-mark.png" type="image/png" sizes="64x64">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="/player/expo.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="/player/ja/" aria-label="ART3M VR Player">
+        <svg viewBox="0 0 108 82" aria-hidden="true"><path d="M36 8 L90 41 L36 74 Z" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.30)" stroke-width="1.5" stroke-linejoin="round"/><path d="M24 8 L78 41 L24 74 Z" fill="rgba(255,84,46,.38)" stroke="rgba(255,138,100,.65)" stroke-width="1.5" stroke-linejoin="round"/><path d="M12 8 L66 41 L12 74 Z" fill="rgba(255,255,255,.94)" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        <div class="word">ART<b>3</b>M<small>VR PLAYER</small></div>
+      </a>
+      <nav class="lang" aria-label="ナビゲーション"><a href="/index_en">360discoVR ↗</a><a href="/player/ja/">ART3M VR Player</a><a href="/player/en/compare">比較</a><a href="/player/ja/expo">Expo モード</a><!--i18n-langs--><a href="/player/en/vr-for-museums" hreflang="en" lang="en">EN</a><a href="/player/de/vr-for-museums" hreflang="de" lang="de">DE</a><a href="/player/fr/vr-for-museums" hreflang="fr" lang="fr">FR</a><a href="/player/es/vr-for-museums" hreflang="es" lang="es">ES</a><a href="/player/pt-br/vr-for-museums" hreflang="pt-BR" lang="pt-BR">PT</a><a href="/player/ja/vr-for-museums" hreflang="ja" lang="ja" aria-current="true">日本語</a><a href="/player/zh/vr-for-museums" hreflang="zh-Hans" lang="zh-Hans">中文</a></nav>
+    </div>
+    <h1 class="title">ミュージアム向け VR ヘッドセット：シンプルな 360° 動画キオスク</h1>
+    <p class="lead">ミュージアムの展示ステーションに必要なのは、来場者がヘッドセットを着けたら映像が始まること、ただそれだけです。ART3M VR Player の Expo モードなら、Meta Quest でそれを実現できます。メニューもアカウントも月額料金もなく、スタッフはフォルダーを 1 つコピーするだけで全ステーションを設定できます。</p>
+    <p class="checked">Meta Quest 2、Pro、3、3S 対応 · 確認：2026年12月</p>
+    <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Meta Horizon Store で入手</a><a class="btn" href="/player/ja/expo">Expo モードの詳細</a></div>
+  </div>
+</header>
+
+<main>
+
+<section id="problem"><div class="wrap">
+  <span class="eyebrow">課題</span>
+  <h2>通常の VR メニューがギャラリーに向かない理由</h2>
+  <div class="prose">
+    <p>一般的なプレーヤーには、ライブラリやボタン、設定画面があります。来場者はそこに迷い込み、違うファイルを選んだり、操作がわからなくなったりして、スタッフは一日中アプリを立ち上げ直すことになります。ミュージアムの展示ステーションに必要なのは、自動で始まる映像、ループ再生、そして来場者ごとにリセットされる最初からの再生です。</p>
+  </div>
+</div></section>
+
+<section id="solution"><div class="wrap">
+  <span class="eyebrow">Expo の解決策</span>
+  <h2>Expo の各機能がミュージアムにもたらすもの</h2>
+  <div class="cards">
+    <article class="card"><h3>クリーンな画面</h3><p>パネルも、照準点も、レイも表示されません。スティックと A/X ボタンは何も反応せず、ヒントも一切出ません。</p></article>
+    <article class="card"><h3>1 本の動画をループ再生</h3><p>映像が 1 本のステーションならシームレスなループ、複数あるステーションならタイル表示です。</p></article>
+    <article class="card"><h3>新しい来場者は最初から</h3><p>ヘッドセットを着けたら最初から再生します。N 秒間置かれたままのヘッドセットも、新しい視聴者として扱います。</p></article>
+    <article class="card"><h3>スタッフ用の終了操作</h3><p>左の Menu ボタンを 2.5 秒長押しするか、床または天井を見ます。運営者メニューは PIN で保護することもできます。</p></article>
+    <article class="card"><h3>Stand check</h3><p>オープン前に、ファイル、コーデック、音、バッテリー、空き容量を確認し、「Stand ready」または「Fix before visitors」と知らせます。ネットワークは不要です。</p></article>
+    <article class="card"><h3>オフライン対応</h3><p>コンテンツはヘッドセット内から再生されます。ネットワークを使うのはライブ配信のときだけです。</p></article>
+  </div>
+  <div class="shots"><figure class="shot"><img src="/player/img/wizard_1_en.jpg" alt="Expo 設定ウィザードのステップ 1：視聴者に見せる内容（Tiles、One video、Playlist、Live stream）を選択" loading="lazy" width="1600" height="1000"><figcaption>Expo ウィザード、ステップ 1：シナリオを選びます。</figcaption></figure><figure class="shot"><img src="/player/img/operator_en.jpg" alt="Continue、To the menu（ライブラリ）、Settings、Quit app の各ボタンとバッテリー残量が表示された運営者メニュー" loading="lazy" width="1600" height="1000"><figcaption>運営者メニュー：開けるのは運営者だけです。</figcaption></figure></div>
+</div></section>
+
+<section id="setup"><div class="wrap">
+  <span class="eyebrow">おすすめの設定</span>
+  <h2>4 ステップでステーションが完成</h2>
+  <ol class="lead-list">
+    <li><strong>シナリオ：</strong>映像が 1 本のステーションは「One video」、複数を見せるステーションは「Tiles」を選びます。</li>
+    <li><strong>新しい視聴者：</strong>「When the headset is put on」を、動画を最初から再生する設定にします。</li>
+    <li><strong>PIN：</strong>設定しておくと、運営者メニューを開けるのはスタッフだけになります。</li>
+    <li><strong>フォルダーをコピー：</strong>1 台のヘッドセットを設定したら、<code>Movies/ART3M/expo/</code> を USB で残りのヘッドセットにコピーします。<code>zone.txt</code> で各ステーションに名前を付けられます。</li>
+  </ol>
+  <p>詳しい手順：<a href="/player/ja/quest-kiosk-setup">Quest キオスク設定ガイド</a>。</p>
+</div></section>
+
+<section id="tips"><div class="wrap">
+  <span class="eyebrow">運用のヒント</span>
+  <h2>日々のステーション運営のために</h2>
+  <ul class="lead-list">
+    <li><strong>ガイドのないギャラリー：</strong>1 本の動画をループ再生にして、次の来場者のために「動画を最初から」を選びます。複数の映像を見せるステーションならタイルがおすすめです。</li>
+    <li><strong>ガイド付きツアー：</strong>ヘッドセットを着けたときの動作は「続きから」を選びます。グループの誰かがヘッドセットを少し持ち上げても、同じ場所から再開できます（ヘッドセットを外している間は一時停止します）。</li>
+    <li><strong>長時間の開館：</strong>毎朝 Stand check を実行し、運営者メニューでバッテリー残量を確認して、ヘッドセットは交代で充電します（一般的な運用です）。予備のヘッドセットと、コンテンツフォルダーの予備コピーも用意しておきましょう。</li>
+    <li><strong>多言語の来場者：</strong>ART3M のインターフェースは英語とウクライナ語のみで、Expo では来場者にメニューは表示されません。ほかの言語には、動画に埋め込んだ字幕、または .srt や .vtt ファイルの字幕で対応してください。</li>
+    <li><strong>衛生面（一般的な運用）：</strong>フェイスパッドには使い捨てまたは洗えるカバーを使い、来場者が替わるたびにコントローラーを拭きましょう。</li>
+  </ul>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <span class="eyebrow">実績</span>
+  <h2>ART3M のチームは、ミュージアムや展覧会の VR ゾーン向けに撮影してきました</h2>
+  <p class="note">以下は 360discoVR チームのプロジェクトです。これらで ART3M VR Player が使われたという記載はありません。来場者数やヘッドセット台数の数字は公表していません。</p>
+  <div class="proj">
+    <article class="card"><figure class="shot"><img src="/timeline/img/that-day-01.jpg" alt="「That Day」展のための 360° 撮影中、最高会議（ヴェルホーヴナ・ラーダ）の議場にいるチームメンバー" loading="lazy" width="960" height="720"><figcaption>「That Day」展、2026年</figcaption></figure><p>チームは、展覧会の VR ゾーンのために、大統領府と最高会議（ヴェルホーヴナ・ラーダ）の議場を 360° で撮影しました。</p></article>
+    <article class="card"><figure class="shot"><img src="/timeline/img/ze.jpg" alt="「Chornobyl: A Journey」展で、VR ヘッドセットを顔に当てている来場者たち" loading="lazy" width="749" height="500"><figcaption>Chornobyl: A Journey、2021年</figcaption></figure><p>チームは、チョルノービリ原発事故 35 周年のマルチメディア展のために、VR アプリ「鳥の目で見る立入禁止区域」を制作しました。</p></article>
+  </div>
+  <p>詳しくは<a href="/player/en/projects">プロジェクトのページ</a>をご覧ください。</p>
+</div></section>
+
+<section id="limits"><div class="wrap">
+  <div class="limits">
+    <h2>制限事項</h2>
+    <p>Meta ボタンはどのアプリでもブロックできないため、来場者がアプリを終了できる可能性は残ります。詳しくは<a href="/player/ja/keep-visitors-in-video">Expo でロックできること、できないこと</a>をご覧ください。完全にロックしたい場合は、ManageXR や ArborXR を組み合わせ、ART3M をロック対象のアプリとして使います。<a href="/player/ja/expo-vs-mdm">Expo と ManageXR・ArborXR の違い</a>もあわせてご覧ください。</p>
+  </div>
+</div></section>
+
+
+<section id="faq"><div class="wrap">
+  <span class="eyebrow">FAQ</span>
+  <h2>よくあるご質問</h2>
+  <div class="faqs"><details class="faq"><summary>ミュージアムで Meta Quest を 360° 動画のキオスクとして使えますか？</summary><p>はい。ART3M VR Player の Expo モードでは、来場者にメニューを見せることなく、1 本の動画のループ再生、プレイリスト、タイル、ライブ配信を表示できます。スタッフはジェスチャーと、必要に応じて PIN で上映を終了します。</p></details>
+<details class="faq"><summary>来場者が設定を壊したり、ほかのアプリを開いたりすることはありませんか？</summary><p>Expo ではクリーンな画面が保たれ、サムスティックと A・X ボタンは何も反応しません。ただし、Meta ボタンは通常のアプリではブロックできないため、来場者がアプリを終了してしまう可能性はあります。ヘッドセットの設定でハンドトラッキングをオフにすると、手のジェスチャーによるシステムメニューの誤操作は減りますが、Meta ボタンは引き続き使えます。</p></details>
+<details class="faq"><summary>ミュージアムに Wi-Fi やアカウントは必要ですか？</summary><p>いいえ。動画や写真はヘッドセット内から再生されるため、ネットワークは不要です。当社のアカウントも、広告も、クラウドもありません。ネットワークを使うのは、ライブ配信と、共有したコンピューターのフォルダーからファイルを読み込むときだけです。</p></details>
+<details class="faq"><summary>ステーションごとに別々の映像を流すには？</summary><p>そのヘッドセットの Movies/ART3M/expo/ に動画ファイルを 1 つ入れると、ループ再生されます。複数の映像を扱うステーションなら、複数のファイルを入れると来場者にはタイルが表示されます。zone.txt でステーションの名前を付けられます。</p></details>
+<details class="faq"><summary>ガイド付きのギャラリーでは、来場者ごとに映像を最初から再生すべきですか？</summary><p>ステーションによります。ガイドのない展示では「動画を最初から」を選ぶと、新しい来場者は毎回冒頭から見られます。ガイド付きのグループでは「続きから」を選ぶと、ヘッドセットを外している間も再生位置が保たれます。一定時間置かれたままのヘッドセットも、新しい視聴者として扱われます。</p></details>
+<details class="faq"><summary>ほかの言語を話す来場者にはどう対応しますか？</summary><p>ART3M のインターフェースは英語とウクライナ語に対応しており、Expo では来場者にメニューは表示されません。それ以外の言語には、ファイルに埋め込んだ字幕、または .srt や .vtt の字幕ファイルで対応してください。</p></details></div>
+</div></section>
+
+<section id="more"><div class="wrap">
+  <h2>関連ページ</h2>
+  <div class="related"><a href="/player/ja/expo">Expo モード</a><a href="/player/ja/vr-for-exhibitions">展示会向け VR</a><a href="/player/ja/vr-for-real-estate-and-tourism">不動産・観光向け VR</a><a href="/player/ja/vr-for-education">教育向け VR</a><a href="/player/ja/quest-kiosk-setup">Quest キオスク設定ガイド</a><a href="/player/ja/multiple-headsets-same-video">複数のヘッドセットで同じ動画を再生</a><a href="/player/ja/keep-visitors-in-video">来場者を動画の中にとどめる</a><a href="/player/ja/expo-vs-mdm">Expo と ManageXR・ArborXR</a><a href="/player/en/projects">VR ゾーンのプロジェクト</a><a href="/player/ja/expo-one-pager">Expo 1 枚資料</a></div>
+  <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Meta Horizon Store で入手</a><a class="btn" href="/player/ja/">ART3M VR Player について</a></div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h3 style="color:var(--fg)">お問い合わせ</h3>
+  <p><a href="/index_en#contact">360discoVR へのお問い合わせ</a> · <a href="https://www.instagram.com/360discovr/" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/360discovr" rel="noopener">Facebook</a></p>
+  <p class="footnav"><a href="/player/ja/">ART3M VR Player</a><a href="/player/ja/expo">Expo キオスクモード</a><a href="/player/en/compare">Quest 向け 360° プレーヤーの比較</a><a href="/player/en/privacy">プライバシーポリシー</a><a href="/index_en">360discovr.com</a></p>
+  <p>製品名は各所有者の商標です。ART3M VR Player は 360discoVR が開発しています。</p>
+</div></footer>
+</body>
+</html>

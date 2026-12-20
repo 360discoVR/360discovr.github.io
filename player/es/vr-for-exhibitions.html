@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Visores VR para exposiciones y ferias: quiosco Quest</title>
+<meta name="description" content="Gestiona visores Meta Quest en un stand de feria o evento: mosaicos, bucles, listas de reproducción o transmisiones en directo, un comienzo desde cero para cada visitante y una sola carpeta que copiar a todos.">
+<link rel="canonical" href="https://360discovr.com/player/es/vr-for-exhibitions">
+<link rel="alternate" hreflang="en" href="https://360discovr.com/player/en/vr-for-exhibitions">
+<link rel="alternate" hreflang="de" href="https://360discovr.com/player/de/vr-for-exhibitions">
+<link rel="alternate" hreflang="fr" href="https://360discovr.com/player/fr/vr-for-exhibitions">
+<link rel="alternate" hreflang="es" href="https://360discovr.com/player/es/vr-for-exhibitions">
+<link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/player/pt-br/vr-for-exhibitions">
+<link rel="alternate" hreflang="ja" href="https://360discovr.com/player/ja/vr-for-exhibitions">
+<link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/player/zh/vr-for-exhibitions">
+<link rel="alternate" hreflang="x-default" href="https://360discovr.com/player/en/vr-for-exhibitions">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="360discoVR">
+<meta property="og:title" content="Visores VR para exposiciones y ferias: quiosco Quest">
+<meta property="og:description" content="Gestiona visores Meta Quest en un stand de feria o evento: mosaicos, bucles, listas de reproducción o transmisiones en directo, un comienzo desde cero para cada visitante y una sola carpeta que copiar a todos.">
+<meta property="og:url" content="https://360discovr.com/player/es/vr-for-exhibitions">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://360discovr.com/player/img/cover.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="ART3M VR Player sobre un panorama de Kiev y el Dniéper">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ART3M VR Player para Meta Quest",
+      "item": "https://360discovr.com/player/es/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Modo quiosco Expo",
+      "item": "https://360discovr.com/player/es/expo"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "VR para exposiciones",
+      "item": "https://360discovr.com/player/es/vr-for-exhibitions"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Pueden los visores Meta Quest funcionar sin supervisión en un stand de feria?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pueden funcionar con un operador cerca. Expo muestra una imagen limpia y puede reiniciar el vídeo para cada espectador nuevo, pero el botón Meta no puede bloquearlo una aplicación normal, así que conviene que haya una persona cerca."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo preparo diez visores para un evento?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Prepara un visor y copia su carpeta Movies/ART3M/expo a los otros nueve por USB. No hacen falta menús ni red. Pon nombre a cada stand en zone.txt y ejecuta Stand check en cada visor."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo mostrar una transmisión en directo del evento?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Expo reproduce transmisiones RTMP, RTSP, HLS, DASH y WebRTC/WHEP, y los espectadores ven \"The stream will start soon\" hasta que empieza. Una transmisión HD de 1920x960 a 30 fps se probó estable por Wi-Fi. Prueba el Wi-Fi del recinto antes de abrir las puertas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo funciona con una cola de visitantes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Elige \"vídeo desde el principio\" para el momento de ponerse el visor. Así cada visitante nuevo empieza desde el inicio, y un visor que permanece inmóvil durante un número de segundos configurado también cuenta como un espectador nuevo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Y si hay tanto ruido en el pabellón que no se oye la película?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Añade subtítulos al vídeo, incrustados en el archivo o como archivos .srt o .vtt, para que la historia se entienda sin sonido."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Pueden todos los visores reproducir sincronizados?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. La reproducción no está sincronizada entre visores. La reproducción de grupo sincronizada es otra categoría de producto, con reproductores controlados desde una tableta o un PC."
+      }
+    }
+  ]
+}
+</script>
+<link rel="icon" href="/assets/frame-mark.png" type="image/png" sizes="64x64">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="/player/expo.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="/player/es/" aria-label="ART3M VR Player">
+        <svg viewBox="0 0 108 82" aria-hidden="true"><path d="M36 8 L90 41 L36 74 Z" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.30)" stroke-width="1.5" stroke-linejoin="round"/><path d="M24 8 L78 41 L24 74 Z" fill="rgba(255,84,46,.38)" stroke="rgba(255,138,100,.65)" stroke-width="1.5" stroke-linejoin="round"/><path d="M12 8 L66 41 L12 74 Z" fill="rgba(255,255,255,.94)" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        <div class="word">ART<b>3</b>M<small>VR PLAYER</small></div>
+      </a>
+      <nav class="lang" aria-label="Navegación"><a href="/index_en">360discoVR ↗</a><a href="/player/es/">ART3M VR Player</a><a href="/player/en/compare">Comparar</a><a href="/player/es/expo">Modo Expo</a><!--i18n-langs--><a href="/player/en/vr-for-exhibitions" hreflang="en" lang="en">EN</a><a href="/player/de/vr-for-exhibitions" hreflang="de" lang="de">DE</a><a href="/player/fr/vr-for-exhibitions" hreflang="fr" lang="fr">FR</a><a href="/player/es/vr-for-exhibitions" hreflang="es" lang="es" aria-current="true">ES</a><a href="/player/pt-br/vr-for-exhibitions" hreflang="pt-BR" lang="pt-BR">PT</a><a href="/player/ja/vr-for-exhibitions" hreflang="ja" lang="ja">日本語</a><a href="/player/zh/vr-for-exhibitions" hreflang="zh-Hans" lang="zh-Hans">中文</a></nav>
+    </div>
+    <h1 class="title">Visores VR para exposiciones, ferias y eventos</h1>
+    <p class="lead">Un stand tiene una cola, un operador y unos pocos minutos por visitante. El modo Expo de ART3M VR Player convierte cada Meta Quest en una estación 360° autónoma: la siguiente persona empieza desde el principio, el operador mantiene el control con un gesto de salida y un PIN opcional, y diez visores se preparan copiando una sola carpeta.</p>
+    <p class="checked">Para Meta Quest 2, Pro, 3 y 3S · Comprobado: diciembre de 2026</p>
+    <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Consíguelo en Meta Horizon Store</a><a class="btn" href="/player/es/expo">El modo Expo en detalle</a></div>
+  </div>
+</header>
+
+<main>
+
+<section id="problem"><div class="wrap">
+  <span class="eyebrow">El problema</span>
+  <h2>En un stand concurrido no hay tiempo para menús</h2>
+  <div class="prose">
+    <p>En una feria, un congreso o el stand de una marca, los visitantes llegan en un flujo continuo. Si cada uno tiene que buscar la película en un menú, la cola crece y el visor acaba en un estado equivocado. El operador necesita que el visor esté listo para la siguiente persona en el momento en que se lo entrega.</p>
+  </div>
+</div></section>
+
+<section id="solution"><div class="wrap">
+  <span class="eyebrow">Cómo lo resuelve Expo</span>
+  <h2>Qué hace Expo en un stand</h2>
+  <div class="cards">
+    <article class="card"><h3>Mosaicos como menú del stand</h3><p>Solo los vídeos que seleccionaste, elegidos por miniaturas; al terminar la película, el espectador vuelve a los mosaicos.</p></article>
+    <article class="card"><h3>Lista de reproducción o bucle</h3><p>Una lista de reproducción avanza en orden y salta los archivos que no se pueden reproducir. Un vídeo se reproduce en bucle continuo.</p></article>
+    <article class="card"><h3>Transmisión en directo</h3><p>RTMP, RTSP, HLS, DASH o WebRTC/WHEP para eventos emitidos en directo.</p></article>
+    <article class="card"><h3>Comienzo desde cero para cada visitante</h3><p>"Video from start" al ponerse el visor, o un reinicio cuando el visor permanece inmóvil durante N segundos.</p></article>
+    <article class="card"><h3>Control del operador</h3><p>Salida manteniendo pulsado el botón Menu izquierdo 2,5 s o mirando al suelo o al techo, y después un PIN opcional. La batería se muestra en el menú del operador.</p></article>
+    <article class="card"><h3>Una carpeta, muchos visores</h3><p>Copia <code>Movies/ART3M/expo/</code> por USB a cada visor. Sin menús, sin red.</p></article>
+  </div>
+  <div class="shots"><figure class="shot"><img src="/player/img/picker_en.jpg" alt="Pantalla de contenido en mosaicos con miniaturas de 12 vídeos, fotos y una transmisión en directo; dos están marcados para el quiosco" loading="lazy" width="1600" height="1000"><figcaption>Elige el contenido del stand por miniaturas.</figcaption></figure><figure class="shot"><img src="/player/img/operator_en.jpg" alt="Menú del operador con los botones Continue, To the menu (library), Settings y Quit app, y el nivel de batería" loading="lazy" width="1600" height="1000"><figcaption>El menú del operador: solo el operador puede abrirlo.</figcaption></figure></div>
+</div></section>
+
+<section id="setup"><div class="wrap">
+  <span class="eyebrow">Configuración recomendada</span>
+  <h2>Un stand para una cola de visitantes</h2>
+  <ol class="lead-list">
+    <li><strong>Escenario:</strong> "Tiles" si los visitantes eligen entre unas pocas películas; "Playlist" o "One video" para un único showreel; "Live stream" para una emisión.</li>
+    <li><strong>Espectador nuevo:</strong> "video from start" (vídeo desde el principio) al ponerse el visor.</li>
+    <li><strong>PIN:</strong> define uno antes de abrir; Start Expo te avisa si no hay ninguno.</li>
+    <li><strong>Copia la carpeta:</strong> prepara un visor, copia la carpeta <code>expo</code> a los demás y pon nombre a cada stand en <code>zone.txt</code>.</li>
+    <li><strong>Stand check:</strong> ejecútalo en cada visor antes de abrir las puertas.</li>
+  </ol>
+  <p>Consulta también <a href="/player/es/multiple-headsets-same-video">el mismo vídeo en varios visores</a> y <a href="/player/es/keep-visitors-in-video">cómo mantener a los visitantes en el vídeo</a>.</p>
+  <p>La interfaz de ART3M VR Player está disponible en inglés y ucraniano; en Expo, los visitantes no ven ningún menú.</p>
+</div></section>
+
+<section id="tips"><div class="wrap">
+  <span class="eyebrow">Consejos prácticos</span>
+  <h2>Antes y durante el evento</h2>
+  <ul class="lead-list">
+    <li><strong>Poco tiempo de permanencia:</strong> la mayoría de los visitantes dedica unos minutos a un stand (práctica general), así que usa un vídeo corto en bucle continuo y prescinde de los menús.</li>
+    <li><strong>Colas:</strong> elige "vídeo desde el principio" para el momento de ponerse el visor, de modo que cada persona nueva empiece desde el inicio sin tocar ningún menú.</li>
+    <li><strong>Pabellones ruidosos:</strong> el sonido es difícil de seguir en un recinto concurrido (práctica general), así que añade subtítulos al vídeo, incrustados o como archivos .srt o .vtt.</li>
+    <li><strong>Wi-Fi saturado:</strong> prefiere el contenido guardado en el visor y prueba cualquier transmisión en directo en el lugar antes de abrir las puertas.</li>
+    <li><strong>Operadores:</strong> ten a una persona del personal al alcance de cada visor, ya que un visitante puede pulsar el botón Meta. Rota los visores y cárgalos entre sesiones (práctica general); el nivel de batería está en el menú del operador.</li>
+    <li>Guarda una copia de la carpeta de contenido en una unidad USB para sustituir un visor rápidamente.</li>
+  </ul>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <span class="eyebrow">Experiencia</span>
+  <h2>El equipo de ART3M crea zonas de VR para exposiciones desde 2015</h2>
+  <p class="note">Estos son proyectos del equipo de 360discoVR. No se afirma que ART3M VR Player se usara en ellos. No se publican cifras de visitantes ni de visores.</p>
+  <div class="proj">
+    <article class="card"><figure class="shot"><img src="/timeline/img/vrazarium-01.jpg" alt="Un contenedor amarillo con visores de VR en estantes dentro de huecos recortados, el stand de la exposición Vrazarium" loading="lazy" width="960" height="720"><figcaption>Vrazarium by Smile, 2021</figcaption></figure><p>El equipo creó el contenido para las zonas de VR de una exposición interactiva (concepto y exposición de la agencia Gres Todorchuk).</p></article>
+    <article class="card"><figure class="shot"><img src="/timeline/img/ukraine-wow-2025-01.jpg" alt="Un valle de montaña con dos lagos pequeños, de la filmación en 360° para Ukraine WOW 2025" loading="lazy" width="960" height="720"><figcaption>Ukraine WOW, 2025</figcaption></figure><p>El equipo filmó en 360° Drahobrat y Bakota para las zonas de VR de la exposición.</p></article>
+  </div>
+  <p>El equipo también mostró vídeo 360° en visores Gear VR con Samsung en iForum 2016 en Kiev. Más en la <a href="/player/en/projects">página de proyectos</a>.</p>
+</div></section>
+
+<section id="limits"><div class="wrap">
+  <div class="limits">
+    <h2>Límites</h2>
+    <p>Ninguna aplicación puede bloquear el botón Meta, así que un visitante aún puede salir de la aplicación; consulta <a href="/player/es/keep-visitors-in-video">qué bloquea Expo y qué no</a>. Para un bloqueo total, añade ManageXR o ArborXR y usa ART3M como la aplicación que bloquean; consulta <a href="/player/es/expo-vs-mdm">Expo frente a ManageXR y ArborXR</a>.</p>
+  </div>
+</div></section>
+
+
+<section id="faq"><div class="wrap">
+  <span class="eyebrow">FAQ</span>
+  <h2>Preguntas frecuentes</h2>
+  <div class="faqs"><details class="faq"><summary>¿Pueden los visores Meta Quest funcionar sin supervisión en un stand de feria?</summary><p>Pueden funcionar con un operador cerca. Expo muestra una imagen limpia y puede reiniciar el vídeo para cada espectador nuevo, pero el botón Meta no puede bloquearlo una aplicación normal, así que conviene que haya una persona cerca.</p></details>
+<details class="faq"><summary>¿Cómo preparo diez visores para un evento?</summary><p>Prepara un visor y copia su carpeta Movies/ART3M/expo a los otros nueve por USB. No hacen falta menús ni red. Pon nombre a cada stand en zone.txt y ejecuta Stand check en cada visor.</p></details>
+<details class="faq"><summary>¿Puedo mostrar una transmisión en directo del evento?</summary><p>Sí. Expo reproduce transmisiones RTMP, RTSP, HLS, DASH y WebRTC/WHEP, y los espectadores ven "The stream will start soon" hasta que empieza. Una transmisión HD de 1920x960 a 30 fps se probó estable por Wi-Fi. Prueba el Wi-Fi del recinto antes de abrir las puertas.</p></details>
+<details class="faq"><summary>¿Cómo funciona con una cola de visitantes?</summary><p>Elige "vídeo desde el principio" para el momento de ponerse el visor. Así cada visitante nuevo empieza desde el inicio, y un visor que permanece inmóvil durante un número de segundos configurado también cuenta como un espectador nuevo.</p></details>
+<details class="faq"><summary>¿Y si hay tanto ruido en el pabellón que no se oye la película?</summary><p>Añade subtítulos al vídeo, incrustados en el archivo o como archivos .srt o .vtt, para que la historia se entienda sin sonido.</p></details>
+<details class="faq"><summary>¿Pueden todos los visores reproducir sincronizados?</summary><p>No. La reproducción no está sincronizada entre visores. La reproducción de grupo sincronizada es otra categoría de producto, con reproductores controlados desde una tableta o un PC.</p></details></div>
+</div></section>
+
+<section id="more"><div class="wrap">
+  <h2>Relacionado</h2>
+  <div class="related"><a href="/player/es/expo">Modo Expo</a><a href="/player/es/vr-for-museums">VR para museos</a><a href="/player/es/vr-for-real-estate-and-tourism">VR para inmobiliarias y turismo</a><a href="/player/es/vr-for-education">VR para educación</a><a href="/player/es/quest-kiosk-setup">Guía de configuración del quiosco Quest</a><a href="/player/es/multiple-headsets-same-video">El mismo vídeo en varios visores</a><a href="/player/es/keep-visitors-in-video">Mantener a los visitantes en el vídeo</a><a href="/player/es/expo-vs-mdm">Expo frente a ManageXR y ArborXR</a><a href="/player/en/projects">Proyectos de zonas VR</a><a href="/player/es/expo-one-pager">Expo en una página</a></div>
+  <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Consíguelo en Meta Horizon Store</a><a class="btn" href="/player/es/">Sobre ART3M VR Player</a></div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h3 style="color:var(--fg)">Contacto</h3>
+  <p><a href="/index_en#contact">Contacta con 360discoVR</a> · <a href="https://www.instagram.com/360discovr/" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/360discovr" rel="noopener">Facebook</a></p>
+  <p class="footnav"><a href="/player/es/">ART3M VR Player</a><a href="/player/es/expo">Modo quiosco Expo</a><a href="/player/en/compare">Comparar reproductores 360° para Quest</a><a href="/player/en/privacy">Política de privacidad</a><a href="/index_en">360discovr.com</a></p>
+  <p>Los nombres de producto son marcas de sus respectivos propietarios. ART3M VR Player está desarrollado por 360discoVR.</p>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Visores VR para museos: un quiosco de vídeo 360° sencillo</title>
+<meta name="description" content="Muestra películas 360° en las estaciones de un museo con Meta Quest: imagen limpia, bucle para cada visitante, salida del personal protegida con PIN, sin conexión y con pago único.">
+<link rel="canonical" href="https://360discovr.com/player/es/vr-for-museums">
+<link rel="alternate" hreflang="en" href="https://360discovr.com/player/en/vr-for-museums">
+<link rel="alternate" hreflang="de" href="https://360discovr.com/player/de/vr-for-museums">
+<link rel="alternate" hreflang="fr" href="https://360discovr.com/player/fr/vr-for-museums">
+<link rel="alternate" hreflang="es" href="https://360discovr.com/player/es/vr-for-museums">
+<link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/player/pt-br/vr-for-museums">
+<link rel="alternate" hreflang="ja" href="https://360discovr.com/player/ja/vr-for-museums">
+<link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/player/zh/vr-for-museums">
+<link rel="alternate" hreflang="x-default" href="https://360discovr.com/player/en/vr-for-museums">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="360discoVR">
+<meta property="og:title" content="Visores VR para museos: un quiosco de vídeo 360° sencillo">
+<meta property="og:description" content="Muestra películas 360° en las estaciones de un museo con Meta Quest: imagen limpia, bucle para cada visitante, salida del personal protegida con PIN, sin conexión y con pago único.">
+<meta property="og:url" content="https://360discovr.com/player/es/vr-for-museums">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://360discovr.com/player/img/cover.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="ART3M VR Player sobre un panorama de Kiev y el Dniéper">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ART3M VR Player para Meta Quest",
+      "item": "https://360discovr.com/player/es/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Modo quiosco Expo",
+      "item": "https://360discovr.com/player/es/expo"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "VR para museos",
+      "item": "https://360discovr.com/player/es/vr-for-museums"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Puede un museo usar un Meta Quest como quiosco de vídeo 360°?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. El modo Expo de ART3M VR Player muestra un vídeo en bucle, una lista de reproducción, mosaicos o una transmisión en directo, sin menús para el visitante. Un miembro del personal sale de la presentación con un gesto y, si lo configuras, un PIN."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Pueden los visitantes estropear la configuración o abrir otras aplicaciones?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En Expo la imagen está limpia, y el joystick y los botones A y X no hacen nada. Pero el botón Meta no puede bloquearlo ninguna aplicación normal, así que un visitante podría salir de la aplicación. Desactivar el seguimiento de manos en los ajustes del visor reduce las aperturas accidentales del menú del sistema con el gesto de la mano; el botón Meta sigue funcionando."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Necesita el museo Wi-Fi o una cuenta?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Los vídeos y las fotos se reproducen desde el visor, así que no hace falta red. No hay cuenta con nosotros, ni anuncios, ni nube. La red solo se usa para las transmisiones en directo o para cargar archivos desde una carpeta compartida de un ordenador."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo hago que cada estación reproduzca su propia película?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pon un archivo de vídeo en Movies/ART3M/expo/ de ese visor y se reproducirá en bucle. Para una estación con varias películas, pon varios archivos y los visitantes verán mosaicos. Usa zone.txt para dar nombre a la estación."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Debe la película reiniciarse para cada visitante en una galería con visitas guiadas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Depende de la estación. En las estaciones sin guía elige \"vídeo desde el principio\", para que cada visitante nuevo empiece desde el inicio. Para grupos con guía elige \"continuar\", que mantiene el punto de reproducción mientras el visor está apagado. Un visor que permanece inmóvil durante un tiempo configurado también cuenta como un espectador nuevo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Y los visitantes que hablan otros idiomas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La interfaz de ART3M está disponible en inglés y ucraniano, y Expo no muestra menús a los visitantes. Para otros idiomas, añade subtítulos a la película, incrustados en el archivo o como archivos .srt o .vtt."
+      }
+    }
+  ]
+}
+</script>
+<link rel="icon" href="/assets/frame-mark.png" type="image/png" sizes="64x64">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="/player/expo.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="/player/es/" aria-label="ART3M VR Player">
+        <svg viewBox="0 0 108 82" aria-hidden="true"><path d="M36 8 L90 41 L36 74 Z" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.30)" stroke-width="1.5" stroke-linejoin="round"/><path d="M24 8 L78 41 L24 74 Z" fill="rgba(255,84,46,.38)" stroke="rgba(255,138,100,.65)" stroke-width="1.5" stroke-linejoin="round"/><path d="M12 8 L66 41 L12 74 Z" fill="rgba(255,255,255,.94)" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        <div class="word">ART<b>3</b>M<small>VR PLAYER</small></div>
+      </a>
+      <nav class="lang" aria-label="Navegación"><a href="/index_en">360discoVR ↗</a><a href="/player/es/">ART3M VR Player</a><a href="/player/en/compare">Comparar</a><a href="/player/es/expo">Modo Expo</a><!--i18n-langs--><a href="/player/en/vr-for-museums" hreflang="en" lang="en">EN</a><a href="/player/de/vr-for-museums" hreflang="de" lang="de">DE</a><a href="/player/fr/vr-for-museums" hreflang="fr" lang="fr">FR</a><a href="/player/es/vr-for-museums" hreflang="es" lang="es" aria-current="true">ES</a><a href="/player/pt-br/vr-for-museums" hreflang="pt-BR" lang="pt-BR">PT</a><a href="/player/ja/vr-for-museums" hreflang="ja" lang="ja">日本語</a><a href="/player/zh/vr-for-museums" hreflang="zh-Hans" lang="zh-Hans">中文</a></nav>
+    </div>
+    <h1 class="title">Visores VR para museos: un quiosco de vídeo 360° sencillo</h1>
+    <p class="lead">Una estación de museo necesita una sola cosa: que el visitante se ponga el visor y la película se reproduzca. El modo Expo de ART3M VR Player lo hace en Meta Quest, sin menús, sin cuenta y sin cuota mensual, y el personal puede preparar cada estación copiando una sola carpeta.</p>
+    <p class="checked">Para Meta Quest 2, Pro, 3 y 3S · Comprobado: diciembre de 2026</p>
+    <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Consíguelo en Meta Horizon Store</a><a class="btn" href="/player/es/expo">El modo Expo en detalle</a></div>
+  </div>
+</header>
+
+<main>
+
+<section id="problem"><div class="wrap">
+  <span class="eyebrow">El problema</span>
+  <h2>Por qué un menú de VR normal no funciona en una galería</h2>
+  <div class="prose">
+    <p>Un reproductor normal muestra una biblioteca, botones y ajustes. Los visitantes se pierden entre ellos, eligen el archivo equivocado o se desorientan, y el personal acaba reiniciando la aplicación todo el día. Una estación de museo necesita una película que arranque sola, un bucle y un comienzo desde cero para cada visitante.</p>
+  </div>
+</div></section>
+
+<section id="solution"><div class="wrap">
+  <span class="eyebrow">Cómo lo resuelve Expo</span>
+  <h2>Qué aporta cada función de Expo a un museo</h2>
+  <div class="cards">
+    <article class="card"><h3>Imagen limpia</h3><p>Sin paneles, sin punto de mira, sin rayo; el joystick y los botones A/X no hacen nada y nunca se muestran avisos.</p></article>
+    <article class="card"><h3>Un vídeo en bucle</h3><p>Un bucle continuo para una estación con una película, o mosaicos para una estación con varias.</p></article>
+    <article class="card"><h3>Visitante nuevo, comienzo desde cero</h3><p>Al ponerse el visor, la reproducción empieza desde el principio. Un visor que permanece inmóvil durante N segundos también cuenta como un espectador nuevo.</p></article>
+    <article class="card"><h3>Salida del personal</h3><p>Mantén pulsado el botón Menu izquierdo 2,5 s o mira al suelo o al techo; un PIN opcional protege el menú del operador.</p></article>
+    <article class="card"><h3>Stand check</h3><p>Antes de abrir, comprueba archivos, códec, sonido, batería y espacio libre, y dice "Stand ready" o "Fix before visitors". No necesita red.</p></article>
+    <article class="card"><h3>Sin conexión</h3><p>El contenido se reproduce desde el visor; la red solo se usa para las transmisiones en directo.</p></article>
+  </div>
+  <div class="shots"><figure class="shot"><img src="/player/img/wizard_1_en.jpg" alt="Asistente de configuración de Expo, paso 1: elige lo que verán los espectadores: Tiles, One video, Playlist o Live stream" loading="lazy" width="1600" height="1000"><figcaption>Asistente de Expo, paso 1: elige el escenario.</figcaption></figure><figure class="shot"><img src="/player/img/operator_en.jpg" alt="Menú del operador con los botones Continue, To the menu (library), Settings y Quit app, y el nivel de batería" loading="lazy" width="1600" height="1000"><figcaption>El menú del operador: solo el operador puede abrirlo.</figcaption></figure></div>
+</div></section>
+
+<section id="setup"><div class="wrap">
+  <span class="eyebrow">Configuración recomendada</span>
+  <h2>Una estación en cuatro pasos</h2>
+  <ol class="lead-list">
+    <li><strong>Escenario:</strong> "One video" para una estación con una película, "Tiles" si la estación ofrece varias.</li>
+    <li><strong>Espectador nuevo:</strong> ajusta "When the headset is put on" (al ponerse el visor) en vídeo desde el principio.</li>
+    <li><strong>PIN:</strong> define uno, para que solo el personal llegue al menú del operador.</li>
+    <li><strong>Copia la carpeta:</strong> prepara un visor y copia <code>Movies/ART3M/expo/</code> a los demás por USB. Usa <code>zone.txt</code> para dar nombre a cada estación.</li>
+  </ol>
+  <p>Guía completa: <a href="/player/es/quest-kiosk-setup">guía de configuración del quiosco Quest</a>.</p>
+</div></section>
+
+<section id="tips"><div class="wrap">
+  <span class="eyebrow">Consejos prácticos</span>
+  <h2>El día a día de las estaciones</h2>
+  <ul class="lead-list">
+    <li><strong>Galerías sin guía:</strong> usa un vídeo en bucle con "vídeo desde el principio" para el siguiente visitante, o mosaicos si una estación ofrece varias películas.</li>
+    <li><strong>Visitas guiadas:</strong> elige "continuar" para el momento de ponerse el visor, de modo que quien se levante el visor un instante vuelva al mismo punto (se pausa mientras el visor está quitado).</li>
+    <li><strong>Horarios largos:</strong> ejecuta Stand check cada mañana, vigila el nivel de batería en el menú del operador y carga los visores por turnos (práctica general). Ten a mano un visor de repuesto y una copia de repuesto de la carpeta de contenido.</li>
+    <li><strong>Visitantes en varios idiomas:</strong> la interfaz de ART3M solo está en inglés y ucraniano, y en Expo los visitantes no ven menús. Para otros idiomas, añade subtítulos a la película, incrustados o como archivos .srt o .vtt.</li>
+    <li><strong>Higiene (práctica general):</strong> usa fundas desechables o lavables para la almohadilla facial y limpia los mandos entre visitantes.</li>
+  </ul>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <span class="eyebrow">Experiencia</span>
+  <h2>El equipo de ART3M ha filmado para zonas de VR de museos y exposiciones</h2>
+  <p class="note">Estos son proyectos del equipo de 360discoVR. No se afirma que ART3M VR Player se usara en ellos. No se publican cifras de visitantes ni de visores.</p>
+  <div class="proj">
+    <article class="card"><figure class="shot"><img src="/timeline/img/that-day-01.jpg" alt="Un miembro del equipo en la sala de sesiones de la Rada Suprema durante la filmación en 360° para la exposición That Day" loading="lazy" width="960" height="720"><figcaption>Exposición That Day, 2026</figcaption></figure><p>El equipo filmó en 360° la Oficina del Presidente y la sala de sesiones de la Rada Suprema para las zonas de VR de la exposición.</p></article>
+    <article class="card"><figure class="shot"><img src="/timeline/img/ze.jpg" alt="Visitantes de la exposición Chornobyl: A Journey sosteniendo visores de VR ante el rostro" loading="lazy" width="749" height="500"><figcaption>Chornobyl: A Journey, 2021</figcaption></figure><p>El equipo creó la aplicación de VR "Exclusion Zone from a bird's-eye view" para la exposición multimedia del 35.º aniversario del accidente de Chernóbil.</p></article>
+  </div>
+  <p>Más en la <a href="/player/en/projects">página de proyectos</a>.</p>
+</div></section>
+
+<section id="limits"><div class="wrap">
+  <div class="limits">
+    <h2>Límites</h2>
+    <p>Ninguna aplicación puede bloquear el botón Meta, así que un visitante aún puede salir de la aplicación; consulta <a href="/player/es/keep-visitors-in-video">qué bloquea Expo y qué no</a>. Para un bloqueo total, añade ManageXR o ArborXR y usa ART3M como la aplicación que bloquean; consulta <a href="/player/es/expo-vs-mdm">Expo frente a ManageXR y ArborXR</a>.</p>
+  </div>
+</div></section>
+
+
+<section id="faq"><div class="wrap">
+  <span class="eyebrow">Preguntas frecuentes</span>
+  <h2>Preguntas frecuentes</h2>
+  <div class="faqs"><details class="faq"><summary>¿Puede un museo usar un Meta Quest como quiosco de vídeo 360°?</summary><p>Sí. El modo Expo de ART3M VR Player muestra un vídeo en bucle, una lista de reproducción, mosaicos o una transmisión en directo, sin menús para el visitante. Un miembro del personal sale de la presentación con un gesto y, si lo configuras, un PIN.</p></details>
+<details class="faq"><summary>¿Pueden los visitantes estropear la configuración o abrir otras aplicaciones?</summary><p>En Expo la imagen está limpia, y el joystick y los botones A y X no hacen nada. Pero el botón Meta no puede bloquearlo ninguna aplicación normal, así que un visitante podría salir de la aplicación. Desactivar el seguimiento de manos en los ajustes del visor reduce las aperturas accidentales del menú del sistema con el gesto de la mano; el botón Meta sigue funcionando.</p></details>
+<details class="faq"><summary>¿Necesita el museo Wi-Fi o una cuenta?</summary><p>No. Los vídeos y las fotos se reproducen desde el visor, así que no hace falta red. No hay cuenta con nosotros, ni anuncios, ni nube. La red solo se usa para las transmisiones en directo o para cargar archivos desde una carpeta compartida de un ordenador.</p></details>
+<details class="faq"><summary>¿Cómo hago que cada estación reproduzca su propia película?</summary><p>Pon un archivo de vídeo en Movies/ART3M/expo/ de ese visor y se reproducirá en bucle. Para una estación con varias películas, pon varios archivos y los visitantes verán mosaicos. Usa zone.txt para dar nombre a la estación.</p></details>
+<details class="faq"><summary>¿Debe la película reiniciarse para cada visitante en una galería con visitas guiadas?</summary><p>Depende de la estación. En las estaciones sin guía elige "vídeo desde el principio", para que cada visitante nuevo empiece desde el inicio. Para grupos con guía elige "continuar", que mantiene el punto de reproducción mientras el visor está apagado. Un visor que permanece inmóvil durante un tiempo configurado también cuenta como un espectador nuevo.</p></details>
+<details class="faq"><summary>¿Y los visitantes que hablan otros idiomas?</summary><p>La interfaz de ART3M está disponible en inglés y ucraniano, y Expo no muestra menús a los visitantes. Para otros idiomas, añade subtítulos a la película, incrustados en el archivo o como archivos .srt o .vtt.</p></details></div>
+</div></section>
+
+<section id="more"><div class="wrap">
+  <h2>Relacionado</h2>
+  <div class="related"><a href="/player/es/expo">Modo Expo</a><a href="/player/es/vr-for-exhibitions">VR para exposiciones</a><a href="/player/es/vr-for-real-estate-and-tourism">VR para inmobiliarias y turismo</a><a href="/player/es/vr-for-education">VR para educación</a><a href="/player/es/quest-kiosk-setup">Guía de configuración del quiosco Quest</a><a href="/player/es/multiple-headsets-same-video">El mismo vídeo en varios visores</a><a href="/player/es/keep-visitors-in-video">Mantener a los visitantes en el vídeo</a><a href="/player/es/expo-vs-mdm">Expo frente a ManageXR y ArborXR</a><a href="/player/en/projects">Proyectos de zonas VR</a><a href="/player/es/expo-one-pager">Expo en una página</a></div>
+  <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Consíguelo en Meta Horizon Store</a><a class="btn" href="/player/es/">Sobre ART3M VR Player</a></div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h3 style="color:var(--fg)">Contacto</h3>
+  <p><a href="/index_en#contact">Contacta con 360discoVR</a> · <a href="https://www.instagram.com/360discovr/" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/360discovr" rel="noopener">Facebook</a></p>
+  <p class="footnav"><a href="/player/es/">ART3M VR Player</a><a href="/player/es/expo">Modo quiosco Expo</a><a href="/player/en/compare">Comparar reproductores 360° para Quest</a><a href="/player/en/privacy">Política de privacidad</a><a href="/index_en">360discovr.com</a></p>
+  <p>Los nombres de producto son marcas de sus respectivos propietarios. ART3M VR Player está desarrollado por 360discoVR.</p>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ART3M Expo と ManageXR・ArborXR の比較：MDM は必要？</title>
+<meta name="description" content="ART3M Expo はアプリレベルの Quest キオスク、ManageXR と ArborXR はデバイス管理サービスです。キオスクロック、自動起動、リモート配信、料金体系を比較します。">
+<link rel="canonical" href="https://360discovr.com/player/ja/expo-vs-mdm">
+<link rel="alternate" hreflang="en" href="https://360discovr.com/player/en/expo-vs-mdm">
+<link rel="alternate" hreflang="de" href="https://360discovr.com/player/de/expo-vs-mdm">
+<link rel="alternate" hreflang="fr" href="https://360discovr.com/player/fr/expo-vs-mdm">
+<link rel="alternate" hreflang="es" href="https://360discovr.com/player/es/expo-vs-mdm">
+<link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/player/pt-br/expo-vs-mdm">
+<link rel="alternate" hreflang="ja" href="https://360discovr.com/player/ja/expo-vs-mdm">
+<link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/player/zh/expo-vs-mdm">
+<link rel="alternate" hreflang="x-default" href="https://360discovr.com/player/en/expo-vs-mdm">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="360discoVR">
+<meta property="og:title" content="ART3M Expo と ManageXR・ArborXR の比較：MDM は必要？">
+<meta property="og:description" content="ART3M Expo はアプリレベルの Quest キオスク、ManageXR と ArborXR はデバイス管理サービスです。キオスクロック、自動起動、リモート配信、料金体系を比較します。">
+<meta property="og:url" content="https://360discovr.com/player/ja/expo-vs-mdm">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://360discovr.com/player/img/cover.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="キーウとドニプロ川のパノラマに重なる ART3M VR Player">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Meta Quest 向け ART3M VR Player",
+      "item": "https://360discovr.com/player/ja/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Expo モード",
+      "item": "https://360discovr.com/player/ja/expo"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Expo と MDM の比較",
+      "item": "https://360discovr.com/player/ja/expo-vs-mdm"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "ART3M Expo を動かすのに ManageXR や ArborXR は必要ですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不要です。Expo はアカウントもクラウドも使わず、単体で動作します。強力なロック、再起動後の自動起動、複数の拠点、リモートでのコンテンツ更新が必要になったときに、MDM を追加してください。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ART3M Expo を MDM と併用できますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。ART3M は、MDM がヘッドセットを固定するアプリとして使えます。来場者の体験は Expo が、デバイスの管理は MDM が担当します。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Expo の料金は MDM と比べてどうですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Expo はアプリ内課金（買い切り）で、Pro と Expo がまとめて解放されます。ManageXR と ArborXR は、1 台あたり月額の有料サービスです。最新の料金は各サービスの料金ページをご確認ください。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Meta Horizon managed services は今も購入できますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Meta のページによると、新規のお客様への販売は終了しています。既存のお客様へのサポートは 2030 年 1 月 4 日まで続きます。"
+      }
+    }
+  ]
+}
+</script>
+<link rel="icon" href="/assets/frame-mark.png" type="image/png" sizes="64x64">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="/player/guides.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="/player/ja/" aria-label="ART3M VR Player">
+        <svg viewBox="0 0 108 82" aria-hidden="true"><path d="M36 8 L90 41 L36 74 Z" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.30)" stroke-width="1.5" stroke-linejoin="round"/><path d="M24 8 L78 41 L24 74 Z" fill="rgba(255,84,46,.38)" stroke="rgba(255,138,100,.65)" stroke-width="1.5" stroke-linejoin="round"/><path d="M12 8 L66 41 L12 74 Z" fill="rgba(255,255,255,.94)" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        <div class="word">ART<b>3</b>M<small>VR PLAYER</small></div>
+      </a>
+      <nav class="lang" aria-label="ナビゲーション"><a href="/index_en">360discoVR ↗</a><a href="/player/ja/">ART3M VR Player</a><a href="/player/ja/expo">Expo モード</a><a href="/player/en/compare">比較</a><!--i18n-langs--><a href="/player/en/expo-vs-mdm" hreflang="en" lang="en">EN</a><a href="/player/de/expo-vs-mdm" hreflang="de" lang="de">DE</a><a href="/player/fr/expo-vs-mdm" hreflang="fr" lang="fr">FR</a><a href="/player/es/expo-vs-mdm" hreflang="es" lang="es">ES</a><a href="/player/pt-br/expo-vs-mdm" hreflang="pt-BR" lang="pt-BR">PT</a><a href="/player/ja/expo-vs-mdm" hreflang="ja" lang="ja" aria-current="true">日本語</a><a href="/player/zh/expo-vs-mdm" hreflang="zh-Hans" lang="zh-Hans">中文</a></nav>
+    </div>
+    <h1 class="title">ART3M Expo と ManageXR・ArborXR の比較：MDM は必要？</h1>
+    <p class="lead">ART3M Expo、ManageXR、ArborXR は、同じ目的の中でそれぞれ異なる部分を担っています。このページでは、それぞれの役割と、Expo だけで足りる場面、デバイス管理サービスを追加する価値がある場面を比較します。</p>
+    <p class="checked">確認日：2026 年 12 月 · 情報源は、下に挙げた公式ページです</p>
+    <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Meta Horizon Store で入手</a><a class="btn" href="/player/ja/expo">Expo モードについて</a></div>
+  </div>
+</header>
+
+<main>
+<section id="short"><div class="wrap">
+  <span class="eyebrow">概要</span>
+  <h2>結論から</h2>
+  <div class="prose"><p>両者は競合ではなく、補い合う関係です。ART3M Expo はアプリレベルのキオスクで、来場者に何を見せるか、運営者がどう終了するかを決めます。ManageXR と ArborXR はデバイス管理（MDM）サービスで、ヘッドセットを管理し、特定のアプリに固定できます。Expo 単体でも、MDM が固定するアプリとして Expo を使うこともできます。</p><p>アプリのインターフェースは英語とウクライナ語です。</p></div>
+</div></section>
+<section id="table"><div class="wrap">
+  <h2>それぞれの機能</h2>
+  <div class="tablebox"><table class="spec cmp">
+<thead><tr><th scope="col">機能</th><th scope="col" class="us">ART3M Expo</th><th scope="col">ManageXR</th><th scope="col">ArborXR</th></tr></thead>
+<tbody>
+<tr><th scope="row">アプリ内のキオスク（クリーンな画面、運営者の終了方法）</th><td class="us">あり（任意で PIN）</td><td>キオスクモードでヘッドセットを 1 つのアプリに固定（ベンダーのページによる）</td><td>キオスクモードでヘッドセットを 1 つのアプリに固定（ベンダーのページによる）</td></tr>
+<tr><th scope="row">システムメニューのブロック</th><td class="us">不可。Meta ボタンと手のひらとピンチのジェスチャーは、通常のアプリではブロックできません</td><td>ベンダーにご確認ください</td><td>ベンダーにご確認ください</td></tr>
+<tr><th scope="row">再起動後の自動起動</th><td class="us">なし。復帰は手動です</td><td>ベンダーにご確認ください</td><td>ベンダーにご確認ください</td></tr>
+<tr><th scope="row">コンテンツのリモート配信</th><td class="us">なし。USB でフォルダーをコピーするか、USB／SD ドライブやローカル共有を使います</td><td>アプリとファイルのリモート配信。キオスクのコンテンツをリモートで入れ替え可能</td><td>コンテンツ配信（セルフホストを含む）</td></tr>
+<tr><th scope="row">アナリティクス</th><td class="us">なし</td><td>プレミアムプラン</td><td>上位プラン</td></tr>
+<tr><th scope="row">クラウドアカウントの要否</th><td class="us">当社のアカウントもクラウドも不要。購入は Meta アカウントに紐づきます</td><td>必要（クラウドコンソールのアカウント）</td><td>必要（クラウドアカウント）</td></tr>
+<tr><th scope="row">料金体系</th><td class="us">アプリ内課金（買い切り）で Pro と Expo を解放</td><td>1 台あたり月額。30 日間の無料トライアル</td><td>1 台あたり月額（年払い）。無料トライアルあり</td></tr>
+<tr><th scope="row">オフライン動作</th><td class="us">可能。ネットワークはライブ配信のときだけ</td><td>記載なし。デバイスの管理にクラウドアカウントが必要</td><td>記載なし。デバイスの管理にクラウドアカウントが必要</td></tr>
+<tr><th scope="row">対応ヘッドセット</th><td class="us">Meta Quest 2、Pro、3、3S</td><td>多くのヘッドセットブランド</td><td>Quest 3/3S は、Meta の managed services または Shared Mode で登録</td></tr>
+</tbody></table></div>
+  <p class="note">ManageXR と ArborXR の列は、各社の公式ページ（情報源を参照）を要約したものです。プランや機能は変更されることがあるため、ご購入前に各社のページをご確認ください。価格は掲載していません。各サービスの料金ページをご覧ください。</p>
+</div></section>
+<section id="alone"><div class="wrap">
+  <h2>Expo だけで足りる場面</h2>
+  <ul class="lead-list"><li>1 か所に数台のヘッドセットがある。</li><li>ヘッドセットを正しい状態に戻せるスタッフが現場にいる。</li><li>会場にインターネットがない、または頼りたくない。</li><li>フォルダーのコピーでコンテンツを更新できる。</li></ul>
+</div></section>
+<section id="mdm"><div class="wrap">
+  <h2>MDM を追加したほうがよい場面</h2>
+  <ul class="lead-list"><li>ヘッドセットの台数が多い、または拠点が多い。</li><li>1 台ずつ触れずに、リモートでコンテンツを更新したい。</li><li>ヘッドセットを 1 つのアプリに強力に固定したい。再起動後の自動起動とシステムメニューのブロックについては、ベンダーにご確認ください。</li><li>スタッフがいない、手動でアプリに戻れないブース。</li></ul><p class="note">MDM を追加しても、ART3M Expo はそれが固定するアプリとして使えます。来場者の体験（クリーンな画面、新しい視聴者、運営者の終了方法）は Expo が、デバイスの管理は MDM が担当します。</p>
+</div></section>
+<section id="meta"><div class="wrap">
+  <h2>Meta Horizon managed services について</h2>
+  <div class="prose"><p>Meta 自身の Horizon managed services は、Meta のページによると新規のお客様への販売を終了しており、既存のお客様へのサポートは 2030 年 1 月 4 日まで続きます。これらを前提に計画していた場合は、サードパーティの MDM サービスを検討してください。</p></div>
+</div></section>
+<section id="sources"><div class="wrap">
+  <h2>情報源</h2>
+  <p class="note">確認日：2026 年 12 月。ART3M VR Player の開発者が作成しました。ManageXR および ArborXR とは提携していません。</p><ol class="sources"><li><a href="https://www.managexr.com/product/kiosk-mode" rel="noopener nofollow">ManageXR kiosk mode</a> — https://www.managexr.com/product/kiosk-mode</li><li><a href="https://www.managexr.com/pricing/" rel="noopener nofollow">ManageXR pricing</a> — https://www.managexr.com/pricing/</li><li><a href="https://arborxr.com/pricing" rel="noopener nofollow">ArborXR pricing</a> — https://arborxr.com/pricing</li><li><a href="https://www.meta.com/meta-for-work/" rel="noopener nofollow">Meta Horizon managed services</a> — https://www.meta.com/meta-for-work/</li></ol>
+</div></section>
+
+
+<section id="faq"><div class="wrap">
+  <span class="eyebrow">FAQ</span>
+  <h2>よくある質問</h2>
+  <div class="faqs"><details class="faq"><summary>ART3M Expo を動かすのに ManageXR や ArborXR は必要ですか？</summary><p>不要です。Expo はアカウントもクラウドも使わず、単体で動作します。強力なロック、再起動後の自動起動、複数の拠点、リモートでのコンテンツ更新が必要になったときに、MDM を追加してください。</p></details>
+<details class="faq"><summary>ART3M Expo を MDM と併用できますか？</summary><p>はい。ART3M は、MDM がヘッドセットを固定するアプリとして使えます。来場者の体験は Expo が、デバイスの管理は MDM が担当します。</p></details>
+<details class="faq"><summary>Expo の料金は MDM と比べてどうですか？</summary><p>Expo はアプリ内課金（買い切り）で、Pro と Expo がまとめて解放されます。ManageXR と ArborXR は、1 台あたり月額の有料サービスです。最新の料金は各サービスの料金ページをご確認ください。</p></details>
+<details class="faq"><summary>Meta Horizon managed services は今も購入できますか？</summary><p>Meta のページによると、新規のお客様への販売は終了しています。既存のお客様へのサポートは 2030 年 1 月 4 日まで続きます。</p></details></div>
+</div></section>
+
+<section id="more"><div class="wrap">
+  <h2>関連ページ</h2>
+  <div class="related"><a href="/player/ja/expo">Expo モード</a><a href="/player/ja/vr-for-museums">ミュージアム向け VR</a><a href="/player/ja/vr-for-exhibitions">展示会向け VR</a><a href="/player/ja/vr-for-real-estate-and-tourism">不動産・観光向け VR</a><a href="/player/ja/vr-for-education">教育向け VR</a><a href="/player/ja/quest-kiosk-setup">Quest キオスク設定ガイド</a><a href="/player/ja/multiple-headsets-same-video">複数のヘッドセットで同じ動画を再生</a><a href="/player/ja/keep-visitors-in-video">来場者を動画から出さないために</a><a href="/player/en/projects">VR ゾーンのプロジェクト</a><a href="/player/ja/expo-one-pager">Expo 1 ページ概要</a></div>
+  <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Meta Horizon Store で入手</a><a class="btn" href="/player/ja/expo">Expo モードについて</a></div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h3 style="color:var(--fg)">お問い合わせ</h3>
+  <p>Expo モードについてのご質問：<a class="mail" href="mailto:artemkysliakov@gmail.com">artemkysliakov@gmail.com</a></p>
+  <p class="footnav"><a href="/player/ja/">ART3M VR Player</a><a href="/player/ja/expo">Expo モード</a><a href="/player/en/compare">Quest 360° プレーヤーを比較</a><a href="/player/en/privacy">プライバシーポリシー</a><a href="/index_en">360discovr.com</a></p>
+  <p>製品名は各所有者の商標です。ART3M VR Player は 360discoVR が開発しています。</p>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Exiba um vídeo 360° em vários headsets Quest, offline</title>
+<meta name="description" content="Configure vários headsets Quest idênticos com o mesmo vídeo 360° offline: copie uma pasta expo por USB, dê um nome a cada zona e use uma playlist. Sem sincronização.">
+<link rel="canonical" href="https://360discovr.com/player/pt-br/multiple-headsets-same-video">
+<link rel="alternate" hreflang="en" href="https://360discovr.com/player/en/multiple-headsets-same-video">
+<link rel="alternate" hreflang="de" href="https://360discovr.com/player/de/multiple-headsets-same-video">
+<link rel="alternate" hreflang="fr" href="https://360discovr.com/player/fr/multiple-headsets-same-video">
+<link rel="alternate" hreflang="es" href="https://360discovr.com/player/es/multiple-headsets-same-video">
+<link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/player/pt-br/multiple-headsets-same-video">
+<link rel="alternate" hreflang="ja" href="https://360discovr.com/player/ja/multiple-headsets-same-video">
+<link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/player/zh/multiple-headsets-same-video">
+<link rel="alternate" hreflang="x-default" href="https://360discovr.com/player/en/multiple-headsets-same-video">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="360discoVR">
+<meta property="og:title" content="Exiba um vídeo 360° em vários headsets Quest, offline">
+<meta property="og:description" content="Configure vários headsets Quest idênticos com o mesmo vídeo 360° offline: copie uma pasta expo por USB, dê um nome a cada zona e use uma playlist. Sem sincronização.">
+<meta property="og:url" content="https://360discovr.com/player/pt-br/multiple-headsets-same-video">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:image" content="https://360discovr.com/player/img/cover.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="ART3M VR Player sobre um panorama de Kyiv e do rio Dnipro">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ART3M VR Player para Meta Quest",
+      "item": "https://360discovr.com/player/pt-br/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Modo Expo",
+      "item": "https://360discovr.com/player/pt-br/expo"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Um vídeo em vários headsets",
+      "item": "https://360discovr.com/player/pt-br/multiple-headsets-same-video"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "O ART3M consegue reproduzir um vídeo em sincronia em vários headsets Quest?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. Cada headset reproduz por conta própria e começa quando o espectador o coloca. A reprodução sincronizada em grupo é outra categoria de produto."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Como configuro muitos headsets rapidamente?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Configure um headset e depois copie a pasta Movies/ART3M/expo/ dele para os outros por USB. Não são necessários menus nem rede. Em cada cópia, altere apenas o nome da zona no zone.txt."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Os headsets precisam de Wi-Fi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. O Expo funciona offline, com os arquivos armazenados no headset. A rede só é necessária para transmissões ao vivo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Posso reproduzir vários vídeos em sequência?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim. Acrescente a linha mode=playlist ao expo/zone.txt e os arquivos serão reproduzidos em ordem, pulando qualquer arquivo que não possa ser reproduzido."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "Como exibir um vídeo 360° em vários headsets Quest, offline",
+  "description": "Configure vários headsets Quest idênticos com o mesmo vídeo 360° offline: copie uma pasta expo por USB, dê um nome a cada zona e use uma playlist. Sem sincronização.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Configure o primeiro headset",
+      "text": "Instale o ART3M VR Player, libere o Expo e copie seu vídeo para Movies/ART3M/expo/ por USB. Abra o Expo e verifique com o Stand check."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Adicione um zone.txt",
+      "text": "Crie o expo/zone.txt na mesma pasta. A linha 1 é o nome da zona, que o menu do operador mostra. Dê a cada headset o seu próprio nome, por exemplo \"Pavilhão 1, estande 3\", para que a equipe distinga os headsets. Acrescente a linha mode=playlist se a pasta tiver vários arquivos que devem ser reproduzidos em ordem."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Copie a pasta para todos os outros headsets",
+      "text": "Copie a pasta expo pronta para Movies/ART3M/expo/ em cada headset idêntico por USB. Não são necessários menus nem rede; um headset com a pasta expo preenchida inicia no Expo sozinho. Em cada cópia, altere apenas o zone.txt."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Execute o Stand check em cada headset",
+      "text": "Cada headset verifica seus próprios arquivos, bateria e espaço livre e informa \"Stand ready\", \"Ready with remarks\" ou \"Fix before visitors\". Confira também o PIN e o ajuste de novo espectador em cada unidade."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Atualize o conteúdo do mesmo jeito",
+      "text": "Para trocar o vídeo, substitua os arquivos da pasta expo em cada headset e execute o Stand check novamente. Uma pasta vazia ou apagada devolve o headset ao modo normal."
+    }
+  ]
+}
+</script>
+<link rel="icon" href="/assets/frame-mark.png" type="image/png" sizes="64x64">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="/player/guides.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="/player/pt-br/" aria-label="ART3M VR Player">
+        <svg viewBox="0 0 108 82" aria-hidden="true"><path d="M36 8 L90 41 L36 74 Z" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.30)" stroke-width="1.5" stroke-linejoin="round"/><path d="M24 8 L78 41 L24 74 Z" fill="rgba(255,84,46,.38)" stroke="rgba(255,138,100,.65)" stroke-width="1.5" stroke-linejoin="round"/><path d="M12 8 L66 41 L12 74 Z" fill="rgba(255,255,255,.94)" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        <div class="word">ART<b>3</b>M<small>VR PLAYER</small></div>
+      </a>
+      <nav class="lang" aria-label="Navegação"><a href="/index_en">360discoVR ↗</a><a href="/player/pt-br/">ART3M VR Player</a><a href="/player/pt-br/expo">Modo Expo</a><a href="/player/en/compare">Comparar</a><!--i18n-langs--><a href="/player/en/multiple-headsets-same-video" hreflang="en" lang="en">EN</a><a href="/player/de/multiple-headsets-same-video" hreflang="de" lang="de">DE</a><a href="/player/fr/multiple-headsets-same-video" hreflang="fr" lang="fr">FR</a><a href="/player/es/multiple-headsets-same-video" hreflang="es" lang="es">ES</a><a href="/player/pt-br/multiple-headsets-same-video" hreflang="pt-BR" lang="pt-BR" aria-current="true">PT</a><a href="/player/ja/multiple-headsets-same-video" hreflang="ja" lang="ja">日本語</a><a href="/player/zh/multiple-headsets-same-video" hreflang="zh-Hans" lang="zh-Hans">中文</a></nav>
+    </div>
+    <h1 class="title">Como exibir um vídeo 360° em vários headsets Quest, offline</h1>
+    <p class="lead">Configure um headset, copie a pasta Expo dele para os outros por USB, dê um nome de zona a cada um e pronto. Este guia também diz com clareza o que essa configuração não faz: os headsets não ficam sincronizados.</p>
+    <p class="checked">Verificado: dezembro de 2026</p>
+    <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Baixe na Meta Horizon Store</a><a class="btn" href="/player/pt-br/expo">Sobre o modo Expo</a></div>
+  </div>
+</header>
+
+<main>
+<section id="summary"><div class="wrap">
+  <span class="eyebrow">Modo Expo</span>
+  <h2>A resposta curta</h2>
+  <div class="prose"><p>Coloque o mesmo vídeo em <code>Movies/ART3M/expo/</code> em cada headset. Um arquivo significa um vídeo em loop contínuo; vários arquivos significam blocos, ou uma playlist se o zone.txt tiver <code>mode=playlist</code>. Cada headset reproduz por conta própria, offline.</p></div><div class="callout"><h3>Sem sincronização</h3><p>A reprodução não é sincronizada entre os headsets. Cada headset começa quando o espectador o coloca, e um novo espectador em um headset não afeta os outros. Se você precisa que todos os espectadores vejam o mesmo momento ao mesmo tempo, isso é outra categoria de produto: players de reprodução sincronizada em grupo, controlados por um tablet ou PC, como os listados na loja da Meta. Eles combinam com sessões guiadas em grupo. O Expo combina com estandes em que os visitantes vão e vêm.</p></div>
+</div></section>
+<section id="steps"><div class="wrap">
+  <span class="eyebrow">Configuração</span>
+  <h2>Passo a passo</h2>
+  <ol class="steps"><li><h3>Configure o primeiro headset</h3><p>Instale o ART3M VR Player, libere o Expo e copie seu vídeo para Movies/ART3M/expo/ por USB. Abra o Expo e verifique com o Stand check.</p></li>
+<li><h3>Adicione um zone.txt</h3><p>Crie o expo/zone.txt na mesma pasta. A linha 1 é o nome da zona, que o menu do operador mostra. Dê a cada headset o seu próprio nome, por exemplo "Pavilhão 1, estande 3", para que a equipe distinga os headsets. Acrescente a linha mode=playlist se a pasta tiver vários arquivos que devem ser reproduzidos em ordem.</p></li>
+<li><h3>Copie a pasta para todos os outros headsets</h3><p>Copie a pasta expo pronta para Movies/ART3M/expo/ em cada headset idêntico por USB. Não são necessários menus nem rede; um headset com a pasta expo preenchida inicia no Expo sozinho. Em cada cópia, altere apenas o zone.txt.</p></li>
+<li><h3>Execute o Stand check em cada headset</h3><p>Cada headset verifica seus próprios arquivos, bateria e espaço livre e informa "Stand ready", "Ready with remarks" ou "Fix before visitors". Confira também o PIN e o ajuste de novo espectador em cada unidade.</p></li>
+<li><h3>Atualize o conteúdo do mesmo jeito</h3><p>Para trocar o vídeo, substitua os arquivos da pasta expo em cada headset e execute o Stand check novamente. Uma pasta vazia ou apagada devolve o headset ao modo normal.</p></li></ol>
+  <p>A interface do ART3M VR Player está disponível em inglês e ucraniano; por isso os nomes de botões e configurações citados nesta página aparecem em inglês.</p>
+</div></section>
+<section id="content"><div class="wrap">
+  <h2>Outras formas de entregar o conteúdo</h2>
+  <div class="prose"><p>A cópia por cabo USB é a mais rápida para poucos headsets. Um pendrive USB ou cartão SD também serve. Uma pasta compartilhada em um computador Windows ou Mac por Wi-Fi (SMB2/3) permite assistir ou baixar para o headset; para arquivos de 4K a 8K em uma rede de 2,4 GHz, use o download. Para muitos locais ou atualizações remotas, veja <a href="/player/pt-br/expo-vs-mdm">Expo vs ManageXR e ArborXR</a>.</p></div>
+</div></section>
+<section id="limits"><div class="wrap">
+  <h2>Limites</h2>
+  <ul class="lead-list"><li>Sem reprodução sincronizada entre os headsets.</li><li>Use modelos de headset idênticos sempre que possível, para que o mesmo arquivo passe no Stand check em todos. Quest 2, Pro, 3 e 3S diferem no que conseguem decodificar; por exemplo, H.264 acima de 4K só é reproduzido no Quest 3.</li><li>A inicialização automática após reiniciar e o bloqueio total exigem um serviço de gerenciamento de dispositivos.</li><li>Cada headset precisa da sua própria cópia da pasta; não há envio centralizado sem um MDM.</li></ul>
+</div></section>
+
+
+<section id="faq"><div class="wrap">
+  <span class="eyebrow">FAQ</span>
+  <h2>Perguntas frequentes</h2>
+  <div class="faqs"><details class="faq"><summary>O ART3M consegue reproduzir um vídeo em sincronia em vários headsets Quest?</summary><p>Não. Cada headset reproduz por conta própria e começa quando o espectador o coloca. A reprodução sincronizada em grupo é outra categoria de produto.</p></details>
+<details class="faq"><summary>Como configuro muitos headsets rapidamente?</summary><p>Configure um headset e depois copie a pasta Movies/ART3M/expo/ dele para os outros por USB. Não são necessários menus nem rede. Em cada cópia, altere apenas o nome da zona no zone.txt.</p></details>
+<details class="faq"><summary>Os headsets precisam de Wi-Fi?</summary><p>Não. O Expo funciona offline, com os arquivos armazenados no headset. A rede só é necessária para transmissões ao vivo.</p></details>
+<details class="faq"><summary>Posso reproduzir vários vídeos em sequência?</summary><p>Sim. Acrescente a linha mode=playlist ao expo/zone.txt e os arquivos serão reproduzidos em ordem, pulando qualquer arquivo que não possa ser reproduzido.</p></details></div>
+</div></section>
+
+<section id="more"><div class="wrap">
+  <h2>Veja também</h2>
+  <div class="related"><a href="/player/pt-br/expo">Modo Expo</a><a href="/player/pt-br/vr-for-museums">VR para museus</a><a href="/player/pt-br/vr-for-exhibitions">VR para exposições</a><a href="/player/pt-br/vr-for-real-estate-and-tourism">VR para imóveis e turismo</a><a href="/player/pt-br/vr-for-education">VR para educação</a><a href="/player/pt-br/quest-kiosk-setup">Guia de configuração de quiosque no Quest</a><a href="/player/pt-br/keep-visitors-in-video">Mantenha os visitantes no vídeo</a><a href="/player/pt-br/expo-vs-mdm">Expo vs ManageXR e ArborXR</a><a href="/player/en/projects">Projetos de zonas de VR</a><a href="/player/pt-br/expo-one-pager">Resumo do Expo em uma página</a></div>
+  <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Baixe na Meta Horizon Store</a><a class="btn" href="/player/pt-br/expo">Sobre o modo Expo</a></div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h3 style="color:var(--fg)">Contato</h3>
+  <p>Dúvidas sobre o modo Expo: <a class="mail" href="mailto:artemkysliakov@gmail.com">artemkysliakov@gmail.com</a></p>
+  <p class="footnav"><a href="/player/pt-br/">ART3M VR Player</a><a href="/player/pt-br/expo">Modo Expo</a><a href="/player/en/compare">Compare players 360° para Quest</a><a href="/player/en/privacy">Política de privacidade</a><a href="/index_en">360discovr.com</a></p>
+  <p>Os nomes de produtos são marcas registradas de seus respectivos proprietários. O ART3M VR Player é desenvolvido pela 360discoVR.</p>
+</div></footer>
+</body>
+</html>

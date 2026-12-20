@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Configurer un kiosque Meta Quest pour une exposition : pas à pas</title>
+<meta name="description" content="Transformez un Meta Quest en kiosque d'exposition avec le mode Expo d'ART3M VR Player : préparer le casque, copier le contenu, définir un code PIN, lancer le Stand check, tester la sortie.">
+<link rel="canonical" href="https://360discovr.com/player/fr/quest-kiosk-setup">
+<link rel="alternate" hreflang="en" href="https://360discovr.com/player/en/quest-kiosk-setup">
+<link rel="alternate" hreflang="de" href="https://360discovr.com/player/de/quest-kiosk-setup">
+<link rel="alternate" hreflang="fr" href="https://360discovr.com/player/fr/quest-kiosk-setup">
+<link rel="alternate" hreflang="es" href="https://360discovr.com/player/es/quest-kiosk-setup">
+<link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/player/pt-br/quest-kiosk-setup">
+<link rel="alternate" hreflang="ja" href="https://360discovr.com/player/ja/quest-kiosk-setup">
+<link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/player/zh/quest-kiosk-setup">
+<link rel="alternate" hreflang="x-default" href="https://360discovr.com/player/en/quest-kiosk-setup">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="360discoVR">
+<meta property="og:title" content="Configurer un kiosque Meta Quest pour une exposition : pas à pas">
+<meta property="og:description" content="Transformez un Meta Quest en kiosque d'exposition avec le mode Expo d'ART3M VR Player : préparer le casque, copier le contenu, définir un code PIN, lancer le Stand check, tester la sortie.">
+<meta property="og:url" content="https://360discovr.com/player/fr/quest-kiosk-setup">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:image" content="https://360discovr.com/player/img/cover.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="ART3M VR Player sur un panorama de Kyiv et du Dniepr">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ART3M VR Player pour Meta Quest",
+      "item": "https://360discovr.com/player/fr/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Mode Expo",
+      "item": "https://360discovr.com/player/fr/expo"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Configuration d'un kiosque Quest",
+      "item": "https://360discovr.com/player/fr/quest-kiosk-setup"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "ART3M Expo verrouille-t-il complètement le Meta Quest ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non. Expo offre une image épurée et une sortie réservée à l'opérateur dans l'application, mais aucune application ordinaire ne peut bloquer le bouton Meta ni le geste Meta paume-pincement. Un verrouillage complet demande un service de gestion d'appareils comme ManageXR ou ArborXR."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Expo a-t-il besoin d'internet ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non. Expo fonctionne hors ligne avec des fichiers du casque, d'une clé USB ou carte SD, ou d'un partage local. Le réseau n'est nécessaire que pour les flux en direct."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quels casques Expo prend-il en charge ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Meta Quest 2, Pro, 3 et 3S."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Que se passe-t-il après le redémarrage d'un casque ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Après un redémarrage, le retour dans l'application se fait à la main. Le démarrage automatique après un redémarrage demande un service de gestion d'appareils."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "Comment transformer un Meta Quest en kiosque pour une exposition",
+  "description": "Transformez un Meta Quest en kiosque d'exposition avec le mode Expo d'ART3M VR Player : préparer le casque, copier le contenu, définir un code PIN, lancer le Stand check, tester la sortie.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Préparer le casque",
+      "text": "Chargez-le, installez la dernière mise à jour du système bien avant l'événement (pas le jour même) et dégagez l'espace. Ce sont des habitudes générales du Quest, pas une fonction d'ART3M. Gardez un chargeur ou une batterie externe près du stand."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Désactiver le suivi des mains et définir une zone de jeu fixe",
+      "text": "Dans les réglages du casque, désactivez le suivi des mains : cela réduit l'ouverture accidentelle du menu système par le geste de la main, mais le bouton Meta reste actif. Bonne pratique générale sur Quest : utilisez une limite fixe (stationary boundary), pour qu'on ne demande pas aux visiteurs de dessiner une zone de jeu. Vérifiez les noms actuels des options sur votre casque ; Meta les déplace d'une mise à jour à l'autre."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Installer ART3M VR Player et débloquer Expo",
+      "text": "Installez ART3M VR Player depuis le Meta Horizon Store. L'application et le mode Simple sont gratuits. Un seul achat intégré débloque Pro et Expo ensemble, est lié au compte Meta et est restauré après une réinstallation. Pas d'abonnement et pas de compte chez nous."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Copier le contenu",
+      "text": "Connectez le casque à un ordinateur avec un câble USB et copiez vos vidéos ou photos dans Movies/ART3M/expo/. Autres moyens de transmettre les fichiers : une clé USB ou une carte SD, ou un dossier partagé sur un ordinateur Windows ou Mac en Wi-Fi (SMB2/3). Pour des fichiers 4K à 8K sur un réseau 2,4 GHz, téléchargez-les sur le casque plutôt que de les lire en Wi-Fi."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Choisir le scénario Expo",
+      "text": "Utilisez le sélecteur Simple / Pro / Expo dans l'en-tête des réglages. La première fois, un assistant en trois étapes demande ce qu'il faut montrer, vous laisse choisir le contenu à partir de vignettes et montre comment l'opérateur quitte le mode. Les scénarios sont : vignettes (une bibliothèque sans en-tête ni boutons), une vidéo en boucle continue, une playlist ou un flux en direct. Si vous avez copié des fichiers dans le dossier expo, le casque démarre déjà tout seul en mode Expo."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Définir le comportement pour un nouveau spectateur et un code PIN",
+      "text": "Sous « When the headset is put on » (quand le casque est mis), choisissez : la vidéo depuis le début, reprendre (elle reste en pause tant que le casque est retiré) ou retour au début. Un casque posé sans bouger pendant N secondes compte aussi comme un nouveau spectateur. Le code PIN est désactivé par défaut ; définissez-en un si des visiteurs peuvent atteindre la sortie opérateur. Start Expo vous avertit si aucun code PIN n'est défini."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "name": "Lancer le Stand check",
+      "text": "Le Stand check ne nécessite aucun réseau. Il vérifie que les fichiers existent et sont lisibles, le codec, la taille, la fréquence d'images, si ce Quest peut les lire, le son, le format d'image, le réglage du nouveau spectateur, le code PIN, la batterie et l'espace libre. Le résultat est « Stand ready » (stand prêt), « Ready with remarks » (prêt avec remarques) ou « Fix before visitors » (à corriger avant les visiteurs). Corrigez ce dernier cas avant que quiconque ne mette le casque."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 8,
+      "name": "Tester la sortie opérateur",
+      "text": "Maintenez le bouton Menu de la manette gauche pendant 2,5 secondes ; cela fonctionne toujours. Vous pouvez aussi regarder le sol ou le plafond (sortie au regard, maintenue plus longtemps pendant une vidéo). L'assistant propose un bouton « Try now » (essayer maintenant) pour cela. Le menu opérateur propose Continue, To library (temporairement), Settings et Exit app, et affiche le nom de la zone et la batterie."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 9,
+      "name": "Parcourir la liste de contrôle du jour J",
+      "text": "Avant l'ouverture des portes, parcourez la liste de contrôle ci-dessous, puis posez le casque sur son support et laissez le premier visiteur le lancer."
+    }
+  ]
+}
+</script>
+<link rel="icon" href="/assets/frame-mark.png" type="image/png" sizes="64x64">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="/player/guides.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="/player/fr/" aria-label="ART3M VR Player">
+        <svg viewBox="0 0 108 82" aria-hidden="true"><path d="M36 8 L90 41 L36 74 Z" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.30)" stroke-width="1.5" stroke-linejoin="round"/><path d="M24 8 L78 41 L24 74 Z" fill="rgba(255,84,46,.38)" stroke="rgba(255,138,100,.65)" stroke-width="1.5" stroke-linejoin="round"/><path d="M12 8 L66 41 L12 74 Z" fill="rgba(255,255,255,.94)" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        <div class="word">ART<b>3</b>M<small>VR PLAYER</small></div>
+      </a>
+      <nav class="lang" aria-label="Navigation"><a href="/index_en">360discoVR ↗</a><a href="/player/fr/">ART3M VR Player</a><a href="/player/fr/expo">Mode Expo</a><a href="/player/en/compare">Comparer</a><!--i18n-langs--><a href="/player/en/quest-kiosk-setup" hreflang="en" lang="en">EN</a><a href="/player/de/quest-kiosk-setup" hreflang="de" lang="de">DE</a><a href="/player/fr/quest-kiosk-setup" hreflang="fr" lang="fr" aria-current="true">FR</a><a href="/player/es/quest-kiosk-setup" hreflang="es" lang="es">ES</a><a href="/player/pt-br/quest-kiosk-setup" hreflang="pt-BR" lang="pt-BR">PT</a><a href="/player/ja/quest-kiosk-setup" hreflang="ja" lang="ja">日本語</a><a href="/player/zh/quest-kiosk-setup" hreflang="zh-Hans" lang="zh-Hans">中文</a></nav>
+    </div>
+    <h1 class="title">Comment transformer un Meta Quest en kiosque pour une exposition</h1>
+    <p class="lead">Un guide pratique pour monter un stand Meta Quest avec le mode Expo d'ART3M VR Player : préparer le casque, copier votre contenu, choisir un scénario, protéger la sortie par un code PIN et lancer une vérification avant l'arrivée des visiteurs. Il dit aussi clairement ce qu'une application ne peut pas verrouiller.</p>
+    <p class="checked">Vérifié : décembre 2026</p>
+    <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Obtenir sur le Meta Horizon Store</a><a class="btn" href="/player/fr/expo">À propos du mode Expo</a></div>
+  </div>
+</header>
+
+<main>
+<section id="why"><div class="wrap">
+  <span class="eyebrow">Avant de commencer</span>
+  <h2>Ce qu'il vous faut</h2>
+  <div class="prose"><p>Un Meta Quest 2, Pro, 3 ou 3S par stand, ART3M VR Player avec Expo débloqué, et votre contenu. Expo fonctionne hors ligne ; le réseau n'est nécessaire que pour les flux en direct. Ce guide couvre la configuration au niveau de l'application. Un verrouillage au niveau du système d'exploitation est un autre sujet, traité dans <a href="/player/fr/expo-vs-mdm">ART3M Expo ou ManageXR et ArborXR</a>.</p><p>L'interface de l'application est en anglais et en ukrainien.</p></div>
+</div></section>
+<section id="steps"><div class="wrap">
+  <span class="eyebrow">Configuration</span>
+  <h2>Pas à pas</h2>
+  <ol class="steps"><li><h3>Préparer le casque</h3><p>Chargez-le, installez la dernière mise à jour du système bien avant l'événement (pas le jour même) et dégagez l'espace. Ce sont des habitudes générales du Quest, pas une fonction d'ART3M. Gardez un chargeur ou une batterie externe près du stand.</p></li>
+<li><h3>Désactiver le suivi des mains et définir une zone de jeu fixe</h3><p>Dans les réglages du casque, désactivez le suivi des mains : cela réduit l'ouverture accidentelle du menu système par le geste de la main, mais le bouton Meta reste actif. Bonne pratique générale sur Quest : utilisez une limite fixe (stationary boundary), pour qu'on ne demande pas aux visiteurs de dessiner une zone de jeu. Vérifiez les noms actuels des options sur votre casque ; Meta les déplace d'une mise à jour à l'autre.</p></li>
+<li><h3>Installer ART3M VR Player et débloquer Expo</h3><p>Installez ART3M VR Player depuis le Meta Horizon Store. L'application et le mode Simple sont gratuits. Un seul achat intégré débloque Pro et Expo ensemble, est lié au compte Meta et est restauré après une réinstallation. Pas d'abonnement et pas de compte chez nous.</p></li>
+<li><h3>Copier le contenu</h3><p>Connectez le casque à un ordinateur avec un câble USB et copiez vos vidéos ou photos dans Movies/ART3M/expo/. Autres moyens de transmettre les fichiers : une clé USB ou une carte SD, ou un dossier partagé sur un ordinateur Windows ou Mac en Wi-Fi (SMB2/3). Pour des fichiers 4K à 8K sur un réseau 2,4 GHz, téléchargez-les sur le casque plutôt que de les lire en Wi-Fi.</p></li>
+<li><h3>Choisir le scénario Expo</h3><p>Utilisez le sélecteur Simple / Pro / Expo dans l'en-tête des réglages. La première fois, un assistant en trois étapes demande ce qu'il faut montrer, vous laisse choisir le contenu à partir de vignettes et montre comment l'opérateur quitte le mode. Les scénarios sont : vignettes (une bibliothèque sans en-tête ni boutons), une vidéo en boucle continue, une playlist ou un flux en direct. Si vous avez copié des fichiers dans le dossier expo, le casque démarre déjà tout seul en mode Expo.</p></li>
+<li><h3>Définir le comportement pour un nouveau spectateur et un code PIN</h3><p>Sous « When the headset is put on » (quand le casque est mis), choisissez : la vidéo depuis le début, reprendre (elle reste en pause tant que le casque est retiré) ou retour au début. Un casque posé sans bouger pendant N secondes compte aussi comme un nouveau spectateur. Le code PIN est désactivé par défaut ; définissez-en un si des visiteurs peuvent atteindre la sortie opérateur. Start Expo vous avertit si aucun code PIN n'est défini.</p></li>
+<li><h3>Lancer le Stand check</h3><p>Le Stand check ne nécessite aucun réseau. Il vérifie que les fichiers existent et sont lisibles, le codec, la taille, la fréquence d'images, si ce Quest peut les lire, le son, le format d'image, le réglage du nouveau spectateur, le code PIN, la batterie et l'espace libre. Le résultat est « Stand ready » (stand prêt), « Ready with remarks » (prêt avec remarques) ou « Fix before visitors » (à corriger avant les visiteurs). Corrigez ce dernier cas avant que quiconque ne mette le casque.</p></li>
+<li><h3>Tester la sortie opérateur</h3><p>Maintenez le bouton Menu de la manette gauche pendant 2,5 secondes ; cela fonctionne toujours. Vous pouvez aussi regarder le sol ou le plafond (sortie au regard, maintenue plus longtemps pendant une vidéo). L'assistant propose un bouton « Try now » (essayer maintenant) pour cela. Le menu opérateur propose Continue, To library (temporairement), Settings et Exit app, et affiche le nom de la zone et la batterie.</p></li>
+<li><h3>Parcourir la liste de contrôle du jour J</h3><p>Avant l'ouverture des portes, parcourez la liste de contrôle ci-dessous, puis posez le casque sur son support et laissez le premier visiteur le lancer.</p></li></ol>
+</div></section>
+<section id="checklist"><div class="wrap">
+  <h2>Liste de contrôle du jour J</h2>
+  <ul class="checklist"><li>Casque chargé, chargeur ou batterie externe à portée de main.</li><li>Le suivi des mains est désactivé dans les réglages du casque.</li><li>Le Stand check affiche « Stand ready » (ou des remarques que vous acceptez).</li><li>Code PIN défini, et l'opérateur connaît la sortie : maintenir le bouton Menu gauche pendant 2,5 secondes.</li><li>Comportement du nouveau spectateur testé en retirant puis en remettant le casque.</li><li>Lentilles et mousse faciale essuyées, un chiffon propre au stand.</li><li>Un membre du personnel garde le stand à portée de vue.</li><li>Après un redémarrage, ou si un visiteur a appuyé sur le bouton Meta, quelqu'un relance l'application à la main.</li></ul>
+</div></section>
+<section id="limits"><div class="wrap">
+  <h2>Les limites, en toute honnêteté</h2>
+  <div class="callout"><h3>Ce qu'Expo ne peut pas faire</h3><ul><li>Aucune application ordinaire ne peut bloquer le bouton Meta ni le geste Meta de la main (paume et pincement). Désactiver le suivi des mains réduit les ouvertures accidentelles du menu par le geste de la main, et le personnel présent à proximité peut remettre le casque sur la bonne voie.</li><li>Après un redémarrage ou un appui sur le bouton Meta, le retour dans l'application se fait à la main. Expo ne démarre pas automatiquement après un redémarrage.</li><li>La lecture n'est pas synchronisée entre les casques.</li><li>Un kiosque entièrement verrouillé (démarrage automatique après un redémarrage, menu système bloqué) demande un service de gestion d'appareils comme ManageXR ou ArborXR. ART3M peut être l'application qu'ils verrouillent. Voir <a href="/player/fr/expo-vs-mdm">Expo ou MDM</a>.</li></ul></div>
+</div></section>
+<section id="next"><div class="wrap">
+  <h2>La suite</h2>
+  <div class="prose"><p>Vous configurez plusieurs casques ? Lisez <a href="/player/fr/multiple-headsets-same-video">comment diffuser une même vidéo sur plusieurs casques</a>. Vous craignez que des visiteurs quittent la vidéo ? Lisez <a href="/player/fr/keep-visitors-in-video">comment garder les visiteurs dans la vidéo</a>.</p></div>
+</div></section>
+
+
+<section id="faq"><div class="wrap">
+  <span class="eyebrow">FAQ</span>
+  <h2>Questions fréquentes</h2>
+  <div class="faqs"><details class="faq"><summary>ART3M Expo verrouille-t-il complètement le Meta Quest ?</summary><p>Non. Expo offre une image épurée et une sortie réservée à l'opérateur dans l'application, mais aucune application ordinaire ne peut bloquer le bouton Meta ni le geste Meta paume-pincement. Un verrouillage complet demande un service de gestion d'appareils comme ManageXR ou ArborXR.</p></details>
+<details class="faq"><summary>Expo a-t-il besoin d'internet ?</summary><p>Non. Expo fonctionne hors ligne avec des fichiers du casque, d'une clé USB ou carte SD, ou d'un partage local. Le réseau n'est nécessaire que pour les flux en direct.</p></details>
+<details class="faq"><summary>Quels casques Expo prend-il en charge ?</summary><p>Meta Quest 2, Pro, 3 et 3S.</p></details>
+<details class="faq"><summary>Que se passe-t-il après le redémarrage d'un casque ?</summary><p>Après un redémarrage, le retour dans l'application se fait à la main. Le démarrage automatique après un redémarrage demande un service de gestion d'appareils.</p></details></div>
+</div></section>
+
+<section id="more"><div class="wrap">
+  <h2>À lire aussi</h2>
+  <div class="related"><a href="/player/fr/expo">Mode Expo</a><a href="/player/fr/vr-for-museums">La VR pour les musées</a><a href="/player/fr/vr-for-exhibitions">La VR pour les expositions</a><a href="/player/fr/vr-for-real-estate-and-tourism">La VR pour l'immobilier et le tourisme</a><a href="/player/fr/vr-for-education">La VR pour l'éducation</a><a href="/player/fr/multiple-headsets-same-video">La même vidéo sur plusieurs casques</a><a href="/player/fr/keep-visitors-in-video">Garder les visiteurs dans la vidéo</a><a href="/player/fr/expo-vs-mdm">Expo ou ManageXR et ArborXR</a><a href="/player/en/projects">Projets de zones VR</a><a href="/player/fr/expo-one-pager">Expo en une page</a></div>
+  <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Obtenir sur le Meta Horizon Store</a><a class="btn" href="/player/fr/expo">À propos du mode Expo</a></div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h3 style="color:var(--fg)">Contact</h3>
+  <p>Questions sur le mode Expo : <a class="mail" href="mailto:artemkysliakov@gmail.com">artemkysliakov@gmail.com</a></p>
+  <p class="footnav"><a href="/player/fr/">ART3M VR Player</a><a href="/player/fr/expo">Mode Expo</a><a href="/player/en/compare">Comparer les lecteurs 360° pour Quest</a><a href="/player/en/privacy">Politique de confidentialité</a><a href="/index_en">360discovr.com</a></p>
+  <p>Les noms de produits sont des marques de leurs propriétaires. ART3M VR Player est développé par 360discoVR.</p>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>博物馆 VR 头显：简单易用的 360° 视频展台</title>
+<meta name="description" content="用 Meta Quest 在博物馆展位播放 360° 影片：画面干净，每位参观者都有循环播放，工作人员凭 PIN 退出，离线运行，一次性购买。">
+<link rel="canonical" href="https://360discovr.com/player/zh/vr-for-museums">
+<link rel="alternate" hreflang="en" href="https://360discovr.com/player/en/vr-for-museums">
+<link rel="alternate" hreflang="de" href="https://360discovr.com/player/de/vr-for-museums">
+<link rel="alternate" hreflang="fr" href="https://360discovr.com/player/fr/vr-for-museums">
+<link rel="alternate" hreflang="es" href="https://360discovr.com/player/es/vr-for-museums">
+<link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/player/pt-br/vr-for-museums">
+<link rel="alternate" hreflang="ja" href="https://360discovr.com/player/ja/vr-for-museums">
+<link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/player/zh/vr-for-museums">
+<link rel="alternate" hreflang="x-default" href="https://360discovr.com/player/en/vr-for-museums">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="360discoVR">
+<meta property="og:title" content="博物馆 VR 头显：简单易用的 360° 视频展台">
+<meta property="og:description" content="用 Meta Quest 在博物馆展位播放 360° 影片：画面干净，每位参观者都有循环播放，工作人员凭 PIN 退出，离线运行，一次性购买。">
+<meta property="og:url" content="https://360discovr.com/player/zh/vr-for-museums">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://360discovr.com/player/img/cover.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="ART3M VR Player 叠加在基辅与第聂伯河全景之上">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "适用于 Meta Quest 的 ART3M VR Player",
+      "item": "https://360discovr.com/player/zh/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Expo 展台模式",
+      "item": "https://360discovr.com/player/zh/expo"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "博物馆 VR",
+      "item": "https://360discovr.com/player/zh/vr-for-museums"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "博物馆可以把 Meta Quest 当作 360° 视频展台使用吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可以。ART3M VR Player 的 Expo 模式可以循环播放单个视频，也可以播放列表、显示磁贴或播放直播流，参观者看不到任何菜单。工作人员通过手势和可选的 PIN 退出展示。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "参观者会弄乱设置或打开其他应用吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "在 Expo 中画面保持干净，摇杆以及 A、X 键均无任何作用。但任何普通应用都无法屏蔽 Meta 键，因此参观者仍可能退出应用。在头显设置中关闭手势追踪，可以减少因手势误触系统菜单的情况；Meta 键依然有效。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "博物馆需要 Wi-Fi 或账号吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不需要。视频和照片直接从头显播放，无需网络。我们这边没有账号、没有广告，也没有云端。只有播放直播流或从电脑共享文件夹加载文件时才会用到网络。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "如何让每个展位播放各自的影片？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "把一个视频文件放进该头显的 Movies/ART3M/expo/ 文件夹，它就会循环播放。如果展位有多部影片，就放入多个文件，参观者将看到磁贴。可用 zone.txt 为展位命名。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "在有讲解员的展厅里，影片应该为每位参观者重新开始吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "视展位而定。无人讲解的展位请选择“视频从头开始”，每位新参观者都从头观看。有讲解的团队请选择“继续”，头显摘下期间会保留播放位置。头显静置超过设定时间，同样会被视为新观众。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "说其他语言的参观者怎么办？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ART3M 的界面语言为英语和乌克兰语，而 Expo 不会向参观者显示任何菜单。其他语言请为影片配上字幕，可以内嵌在文件中，也可以使用 .srt 或 .vtt 文件。"
+      }
+    }
+  ]
+}
+</script>
+<link rel="icon" href="/assets/frame-mark.png" type="image/png" sizes="64x64">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="/player/expo.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="/player/zh/" aria-label="ART3M VR Player">
+        <svg viewBox="0 0 108 82" aria-hidden="true"><path d="M36 8 L90 41 L36 74 Z" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.30)" stroke-width="1.5" stroke-linejoin="round"/><path d="M24 8 L78 41 L24 74 Z" fill="rgba(255,84,46,.38)" stroke="rgba(255,138,100,.65)" stroke-width="1.5" stroke-linejoin="round"/><path d="M12 8 L66 41 L12 74 Z" fill="rgba(255,255,255,.94)" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        <div class="word">ART<b>3</b>M<small>VR PLAYER</small></div>
+      </a>
+      <nav class="lang" aria-label="导航"><a href="/index_en">360discoVR ↗</a><a href="/player/zh/">ART3M VR Player</a><a href="/player/en/compare">对比</a><a href="/player/zh/expo">Expo 模式</a><!--i18n-langs--><a href="/player/en/vr-for-museums" hreflang="en" lang="en">EN</a><a href="/player/de/vr-for-museums" hreflang="de" lang="de">DE</a><a href="/player/fr/vr-for-museums" hreflang="fr" lang="fr">FR</a><a href="/player/es/vr-for-museums" hreflang="es" lang="es">ES</a><a href="/player/pt-br/vr-for-museums" hreflang="pt-BR" lang="pt-BR">PT</a><a href="/player/ja/vr-for-museums" hreflang="ja" lang="ja">日本語</a><a href="/player/zh/vr-for-museums" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">中文</a></nav>
+    </div>
+    <h1 class="title">博物馆 VR 头显：简单易用的 360° 视频展台</h1>
+    <p class="lead">博物馆展位只需要一件事：参观者戴上头显，影片就开始播放。ART3M VR Player 的 Expo 模式在 Meta Quest 上正是如此——没有菜单，无需账号，没有月费；工作人员只要复制一个文件夹，就能配置好每个展位。</p>
+    <p class="checked">适用于 Meta Quest 2、Pro、3 和 3S · 核对时间：2026年12月</p>
+    <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">前往 Meta Horizon Store 获取</a><a class="btn" href="/player/zh/expo">Expo 模式详解</a></div>
+  </div>
+</header>
+
+<main>
+
+<section id="problem"><div class="wrap">
+  <span class="eyebrow">问题所在</span>
+  <h2>为什么普通的 VR 菜单不适合展厅</h2>
+  <div class="prose">
+    <p>普通播放器会显示媒体库、按钮和设置。参观者会误入其中、选错文件或迷失方向，工作人员整天都在重新启动应用。博物馆展位需要的是：影片自动开始、循环播放，并且每位参观者都从头观看。</p>
+  </div>
+</div></section>
+
+<section id="solution"><div class="wrap">
+  <span class="eyebrow">Expo 如何解决</span>
+  <h2>Expo 的每项功能能为博物馆做什么</h2>
+  <div class="cards">
+    <article class="card"><h3>干净的画面</h3><p>没有面板，没有瞄准点，没有射线；摇杆和 A/X 键均无作用，也不会弹出任何提示。</p></article>
+    <article class="card"><h3>单个视频循环播放</h3><p>只有一部影片的展位无缝循环播放；有多部影片的展位则显示磁贴。</p></article>
+    <article class="card"><h3>新参观者，从头开始</h3><p>戴上头显时从头播放。头显静置 N 秒后，同样会被视为新观众。</p></article>
+    <article class="card"><h3>工作人员退出</h3><p>按住左手 Menu 键 2.5 秒，或看向地板或天花板；可用 PIN 保护操作员菜单。</p></article>
+    <article class="card"><h3>Stand check（展位检查）</h3><p>开放前检查文件、编码、声音、电量和可用空间，并给出“Stand ready”（展位就绪）或“Fix before visitors”（接待参观者前需修复）的结论。无需网络。</p></article>
+    <article class="card"><h3>离线运行</h3><p>内容直接从头显播放；网络只用于直播流。</p></article>
+  </div>
+  <div class="shots"><figure class="shot"><img src="/player/img/wizard_1_en.jpg" alt="Expo 设置向导第 1 步：选择观众将看到的内容——Tiles（磁贴）、One video（单个视频）、Playlist（播放列表）或 Live stream（直播流）" loading="lazy" width="1600" height="1000"><figcaption>Expo 向导，第 1 步：选择使用方式。</figcaption></figure><figure class="shot"><img src="/player/img/operator_en.jpg" alt="操作员菜单，含 Continue、To the menu (library)、Settings 和 Quit app 按钮以及电量显示" loading="lazy" width="1600" height="1000"><figcaption>操作员菜单：只有操作员才能打开。</figcaption></figure></div>
+</div></section>
+
+<section id="setup"><div class="wrap">
+  <span class="eyebrow">推荐设置</span>
+  <h2>四步搭好一个展位</h2>
+  <ol class="lead-list">
+    <li><strong>场景：</strong>只有一部影片的展位选“One video”（单个视频），提供多部影片的展位选“Tiles”（磁贴）。</li>
+    <li><strong>新观众：</strong>把“When the headset is put on”（戴上头显时）设为视频从头开始。</li>
+    <li><strong>PIN：</strong>设置一个 PIN，这样只有工作人员才能进入操作员菜单。</li>
+    <li><strong>复制文件夹：</strong>先配置好一台头显，再通过 USB 把 <code>Movies/ART3M/expo/</code> 复制到其他头显。用 <code>zone.txt</code> 为每个展位命名。</li>
+  </ol>
+  <p>完整步骤：<a href="/player/zh/quest-kiosk-setup">Quest 展台设置指南</a>。</p>
+</div></section>
+
+<section id="tips"><div class="wrap">
+  <span class="eyebrow">实用建议</span>
+  <h2>展位的日常运营</h2>
+  <ul class="lead-list">
+    <li><strong>无人讲解的展厅：</strong>使用单个视频循环播放，并让下一位参观者“视频从头开始”；如果一个展位有多部影片，则使用磁贴。</li>
+    <li><strong>有讲解员的参观团：</strong>戴上头显时选择“continue”（继续），这样团队成员短暂摘下头显后，回来仍在原来的位置（头显摘下期间会暂停）。</li>
+    <li><strong>开放时间长：</strong>每天早上运行 Stand check，在操作员菜单中留意电量，并轮流为头显充电（通用做法）。备好一台备用头显和一份内容文件夹的备份。</li>
+    <li><strong>多语言参观者：</strong>ART3M 的界面只有英语和乌克兰语，而在 Expo 中参观者看不到任何菜单。其他语言请为影片添加字幕，内嵌或使用 .srt、.vtt 文件均可。</li>
+    <li><strong>卫生（通用做法）：</strong>面罩使用一次性或可清洗的护垫，并在参观者之间擦拭手柄。</li>
+  </ul>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <span class="eyebrow">经验</span>
+  <h2>ART3M 背后的团队曾为博物馆和展览的 VR 展区拍摄 360° 影片</h2>
+  <p class="note">以下是 360discoVR 团队的项目。我们并未声明其中使用了 ART3M VR Player。也不公布参观人数和头显数量。</p>
+  <div class="proj">
+    <article class="card"><figure class="shot"><img src="/timeline/img/that-day-01.jpg" alt="团队成员在最高拉达会议大厅，为“That Day”展览拍摄 360° 影片" loading="lazy" width="960" height="720"><figcaption>“That Day”展览，2026 年</figcaption></figure><p>团队为该展览的 VR 展区，以 360° 拍摄了总统办公厅和最高拉达会议大厅。</p></article>
+    <article class="card"><figure class="shot"><img src="/timeline/img/ze.jpg" alt="“切尔诺贝利：旅程”展览上，参观者把 VR 头显举到面前" loading="lazy" width="749" height="500"><figcaption>“切尔诺贝利：旅程”，2021 年</figcaption></figure><p>团队为切尔诺贝利事故 35 周年多媒体展览制作了 VR 应用“鸟瞰隔离区”。</p></article>
+  </div>
+  <p>更多内容见<a href="/player/en/projects">项目页面</a>。</p>
+</div></section>
+
+<section id="limits"><div class="wrap">
+  <div class="limits">
+    <h2>局限</h2>
+    <p>任何应用都无法屏蔽 Meta 键，因此参观者仍可能退出应用；参见<a href="/player/zh/keep-visitors-in-video">Expo 能锁定什么、不能锁定什么</a>。如需彻底锁定，请搭配 ManageXR 或 ArborXR，并把 ART3M 作为它们锁定的应用；参见 <a href="/player/zh/expo-vs-mdm">Expo 与 ManageXR、ArborXR 的对比</a>。</p>
+  </div>
+</div></section>
+
+
+<section id="faq"><div class="wrap">
+  <span class="eyebrow">常见问题</span>
+  <h2>常见问题解答</h2>
+  <div class="faqs"><details class="faq"><summary>博物馆可以把 Meta Quest 当作 360° 视频展台使用吗？</summary><p>可以。ART3M VR Player 的 Expo 模式可以循环播放单个视频，也可以播放列表、显示磁贴或播放直播流，参观者看不到任何菜单。工作人员通过手势和可选的 PIN 退出展示。</p></details>
+<details class="faq"><summary>参观者会弄乱设置或打开其他应用吗？</summary><p>在 Expo 中画面保持干净，摇杆以及 A、X 键均无任何作用。但任何普通应用都无法屏蔽 Meta 键，因此参观者仍可能退出应用。在头显设置中关闭手势追踪，可以减少因手势误触系统菜单的情况；Meta 键依然有效。</p></details>
+<details class="faq"><summary>博物馆需要 Wi-Fi 或账号吗？</summary><p>不需要。视频和照片直接从头显播放，无需网络。我们这边没有账号、没有广告，也没有云端。只有播放直播流或从电脑共享文件夹加载文件时才会用到网络。</p></details>
+<details class="faq"><summary>如何让每个展位播放各自的影片？</summary><p>把一个视频文件放进该头显的 Movies/ART3M/expo/ 文件夹，它就会循环播放。如果展位有多部影片，就放入多个文件，参观者将看到磁贴。可用 zone.txt 为展位命名。</p></details>
+<details class="faq"><summary>在有讲解员的展厅里，影片应该为每位参观者重新开始吗？</summary><p>视展位而定。无人讲解的展位请选择“视频从头开始”，每位新参观者都从头观看。有讲解的团队请选择“继续”，头显摘下期间会保留播放位置。头显静置超过设定时间，同样会被视为新观众。</p></details>
+<details class="faq"><summary>说其他语言的参观者怎么办？</summary><p>ART3M 的界面语言为英语和乌克兰语，而 Expo 不会向参观者显示任何菜单。其他语言请为影片配上字幕，可以内嵌在文件中，也可以使用 .srt 或 .vtt 文件。</p></details></div>
+</div></section>
+
+<section id="more"><div class="wrap">
+  <h2>相关内容</h2>
+  <div class="related"><a href="/player/zh/expo">Expo 模式</a><a href="/player/zh/vr-for-exhibitions">展览 VR</a><a href="/player/zh/vr-for-real-estate-and-tourism">房地产与旅游 VR</a><a href="/player/zh/vr-for-education">教育 VR</a><a href="/player/zh/quest-kiosk-setup">Quest 展台设置指南</a><a href="/player/zh/multiple-headsets-same-video">多台头显播放同一视频</a><a href="/player/zh/keep-visitors-in-video">让参观者留在视频中</a><a href="/player/zh/expo-vs-mdm">Expo 与 ManageXR、ArborXR 对比</a><a href="/player/en/projects">VR 展区项目</a><a href="/player/zh/expo-one-pager">Expo 一页纸简介</a></div>
+  <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">前往 Meta Horizon Store 获取</a><a class="btn" href="/player/zh/">关于 ART3M VR Player</a></div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h3 style="color:var(--fg)">联系</h3>
+  <p><a href="/index_en#contact">联系 360discoVR</a> · <a href="https://www.instagram.com/360discovr/" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/360discovr" rel="noopener">Facebook</a></p>
+  <p class="footnav"><a href="/player/zh/">ART3M VR Player</a><a href="/player/zh/expo">Expo 展台模式</a><a href="/player/en/compare">Quest 360° 播放器对比</a><a href="/player/en/privacy">隐私政策</a><a href="/index_en">360discovr.com</a></p>
+  <p>产品名称为其各自所有者的商标。ART3M VR Player 由 360discoVR 开发。</p>
+</div></footer>
+</body>
+</html>

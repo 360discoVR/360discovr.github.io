@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>展示会向け Meta Quest キオスクのセットアップ：手順ガイド</title>
+<meta name="description" content="ART3M VR Player の Expo モードで、Meta Quest を展示会のキオスクに。ヘッドセットの準備、コンテンツのコピー、PIN の設定、Stand check の実行、終了操作のテストまで。">
+<link rel="canonical" href="https://360discovr.com/player/ja/quest-kiosk-setup">
+<link rel="alternate" hreflang="en" href="https://360discovr.com/player/en/quest-kiosk-setup">
+<link rel="alternate" hreflang="de" href="https://360discovr.com/player/de/quest-kiosk-setup">
+<link rel="alternate" hreflang="fr" href="https://360discovr.com/player/fr/quest-kiosk-setup">
+<link rel="alternate" hreflang="es" href="https://360discovr.com/player/es/quest-kiosk-setup">
+<link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/player/pt-br/quest-kiosk-setup">
+<link rel="alternate" hreflang="ja" href="https://360discovr.com/player/ja/quest-kiosk-setup">
+<link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/player/zh/quest-kiosk-setup">
+<link rel="alternate" hreflang="x-default" href="https://360discovr.com/player/en/quest-kiosk-setup">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="360discoVR">
+<meta property="og:title" content="展示会向け Meta Quest キオスクのセットアップ：手順ガイド">
+<meta property="og:description" content="ART3M VR Player の Expo モードで、Meta Quest を展示会のキオスクに。ヘッドセットの準備、コンテンツのコピー、PIN の設定、Stand check の実行、終了操作のテストまで。">
+<meta property="og:url" content="https://360discovr.com/player/ja/quest-kiosk-setup">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://360discovr.com/player/img/cover.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="キーウとドニプロ川のパノラマに重なる ART3M VR Player">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Meta Quest 向け ART3M VR Player",
+      "item": "https://360discovr.com/player/ja/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Expo モード",
+      "item": "https://360discovr.com/player/ja/expo"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Quest キオスクのセットアップ",
+      "item": "https://360discovr.com/player/ja/quest-kiosk-setup"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "ART3M Expo は Meta Quest を完全にロックしますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "いいえ。Expo はアプリ内で、クリーンな画面と運営者専用の終了操作を提供しますが、通常のアプリでは Meta ボタンも、Meta の手のひらとピンチのジェスチャーもブロックできません。完全なロックには、ManageXR や ArborXR などのデバイス管理サービスが必要です。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Expo にはインターネットが必要ですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "いいえ。Expo は、ヘッドセット内、USB／SD ドライブ、またはローカル共有のファイルを使って、オフラインで動作します。ネットワークが必要なのはライブ配信のときだけです。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Expo はどのヘッドセットに対応していますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Meta Quest 2、Pro、3、3S です。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ヘッドセットを再起動するとどうなりますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "再起動後のアプリへの復帰は手動です。再起動後の自動起動には、デバイス管理サービスが必要です。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "展示会向けに Meta Quest をキオスクにする方法",
+  "description": "ART3M VR Player の Expo モードで、Meta Quest を展示会のキオスクに。ヘッドセットの準備、コンテンツのコピー、PIN の設定、Stand check の実行、終了操作のテストまで。",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "ヘッドセットを準備する",
+      "text": "充電し、最新のシステムアップデートは当日ではなくイベントの十分前に済ませ、周囲のスペースを空けます。これらは Quest の一般的な心がけで、ART3M の機能ではありません。ブースの近くに充電器かモバイルバッテリーを用意しておきましょう。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "ハンドトラッキングをオフにし、座位（固定）の境界を設定する",
+      "text": "ヘッドセットの設定でハンドトラッキングをオフにします。ハンドジェスチャーによるシステムメニューの誤操作は減りますが、Meta ボタンは引き続き有効です。Quest の一般的な運用として、座位（固定）の境界を使うと、来場者にプレイエリアの描画を求めずに済みます。オプション名は Meta がアップデートのたびに移動するため、お使いのヘッドセットで現在の名称をご確認ください。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "ART3M VR Player をインストールし、Expo を解放する",
+      "text": "Meta Horizon Store から ART3M VR Player をインストールします。アプリと Simple モードは無料です。アプリ内課金を 1 回行うと Pro と Expo がまとめて解放され、購入は Meta アカウントに紐づき、再インストール後も復元されます。サブスクリプションも、当社のアカウントも不要です。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "コンテンツをコピーする",
+      "text": "ヘッドセットを USB ケーブルでコンピューターに接続し、動画や写真を Movies/ART3M/expo/ にコピーします。ほかの方法として、USB／SD ドライブや、Wi‑Fi 経由の Windows または Mac の共有フォルダー（SMB2/3）でもファイルを渡せます。2.4 GHz のネットワークで 4K〜8K のファイルを扱うときは、Wi‑Fi 越しに視聴せず、ヘッドセットにダウンロードしてください。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Expo のシナリオを選ぶ",
+      "text": "Settings 上部の Simple / Pro / Expo スイッチを使います。初回は 3 ステップのウィザードが、何を見せるかを尋ね、サムネイルでコンテンツを選ばせ、運営者の終了方法を示します。シナリオは、タイル（ヘッダーやボタンのないライブラリ）、シームレスにループする 1 本の動画、プレイリスト、ライブ配信の 4 つです。expo フォルダーにファイルをコピー済みなら、ヘッドセットはすでに自動で Expo として起動します。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "新しい視聴者の動作と PIN を設定する",
+      "text": "「When the headset is put on（ヘッドセットを装着したとき）」で、動画を最初から再生する、続きから再生する（ヘッドセットを外している間は一時停止）、最初に戻る、のいずれかを選びます。ヘッドセットが N 秒間動かずに置かれた場合も、新しい視聴者として扱われます。PIN は初期設定ではオフです。来場者が運営者の終了操作に触れる可能性がある場合は設定してください。PIN が未設定のまま Start Expo を押すと、警告が表示されます。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "name": "Stand check を実行する",
+      "text": "Stand check にネットワークは不要です。ファイルの有無と読み込み、コーデック、サイズ、フレームレート、その Quest で再生できるか、音声、フレーム形式、新しい視聴者の設定、PIN、バッテリー、空き容量を確認します。結果は「Stand ready」「Ready with remarks」「Fix before visitors」のいずれかです。「Fix before visitors」は、誰かがヘッドセットをかぶる前に必ず直してください。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 8,
+      "name": "運営者の終了操作をテストする",
+      "text": "左コントローラーの Menu ボタンを 2.5 秒間長押しします（常に有効）。床または天井を見る方法（視線による終了。動画の再生中は、より長く見続ける必要があります）もあります。ウィザードには、そのための「Try now」ボタンがあります。運営者メニューには Continue、To library（一時的）、Settings、Exit app があり、ゾーン名とバッテリー残量も表示されます。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 9,
+      "name": "当日のチェックリストを確認する",
+      "text": "開場前に下のチェックリストを確認し、ヘッドセットをスタンドに置いて、最初の来場者に始めてもらいます。"
+    }
+  ]
+}
+</script>
+<link rel="icon" href="/assets/frame-mark.png" type="image/png" sizes="64x64">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="/player/guides.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="/player/ja/" aria-label="ART3M VR Player">
+        <svg viewBox="0 0 108 82" aria-hidden="true"><path d="M36 8 L90 41 L36 74 Z" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.30)" stroke-width="1.5" stroke-linejoin="round"/><path d="M24 8 L78 41 L24 74 Z" fill="rgba(255,84,46,.38)" stroke="rgba(255,138,100,.65)" stroke-width="1.5" stroke-linejoin="round"/><path d="M12 8 L66 41 L12 74 Z" fill="rgba(255,255,255,.94)" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        <div class="word">ART<b>3</b>M<small>VR PLAYER</small></div>
+      </a>
+      <nav class="lang" aria-label="ナビゲーション"><a href="/index_en">360discoVR ↗</a><a href="/player/ja/">ART3M VR Player</a><a href="/player/ja/expo">Expo モード</a><a href="/player/en/compare">比較</a><!--i18n-langs--><a href="/player/en/quest-kiosk-setup" hreflang="en" lang="en">EN</a><a href="/player/de/quest-kiosk-setup" hreflang="de" lang="de">DE</a><a href="/player/fr/quest-kiosk-setup" hreflang="fr" lang="fr">FR</a><a href="/player/es/quest-kiosk-setup" hreflang="es" lang="es">ES</a><a href="/player/pt-br/quest-kiosk-setup" hreflang="pt-BR" lang="pt-BR">PT</a><a href="/player/ja/quest-kiosk-setup" hreflang="ja" lang="ja" aria-current="true">日本語</a><a href="/player/zh/quest-kiosk-setup" hreflang="zh-Hans" lang="zh-Hans">中文</a></nav>
+    </div>
+    <h1 class="title">展示会向けに Meta Quest をキオスクにする方法</h1>
+    <p class="lead">ART3M VR Player の Expo モードで Meta Quest のブースを作るための実践ガイドです。ヘッドセットの準備、コンテンツのコピー、シナリオの選択、PIN による終了操作の保護、来場者が来る前のチェックまでを順に説明します。アプリではロックできない部分も、率直にお伝えします。</p>
+    <p class="checked">確認日：2026 年 12 月</p>
+    <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Meta Horizon Store で入手</a><a class="btn" href="/player/ja/expo">Expo モードについて</a></div>
+  </div>
+</header>
+
+<main>
+<section id="why"><div class="wrap">
+  <span class="eyebrow">はじめる前に</span>
+  <h2>必要なもの</h2>
+  <div class="prose"><p>ブース 1 つにつき Meta Quest 2、Pro、3、3S のいずれか 1 台、Expo を解放した ART3M VR Player、そしてコンテンツです。Expo はオフラインで動作し、ネットワークが必要なのはライブ配信のときだけです。このガイドで扱うのはアプリレベルの設定です。OS レベルのロックは別の仕事で、<a href="/player/ja/expo-vs-mdm">ART3M Expo と ManageXR・ArborXR の比較</a>で説明しています。</p><p>アプリのインターフェースは英語とウクライナ語です。</p></div>
+</div></section>
+<section id="steps"><div class="wrap">
+  <span class="eyebrow">セットアップ</span>
+  <h2>手順ガイド</h2>
+  <ol class="steps"><li><h3>ヘッドセットを準備する</h3><p>充電し、最新のシステムアップデートは当日ではなくイベントの十分前に済ませ、周囲のスペースを空けます。これらは Quest の一般的な心がけで、ART3M の機能ではありません。ブースの近くに充電器かモバイルバッテリーを用意しておきましょう。</p></li>
+<li><h3>ハンドトラッキングをオフにし、座位（固定）の境界を設定する</h3><p>ヘッドセットの設定でハンドトラッキングをオフにします。ハンドジェスチャーによるシステムメニューの誤操作は減りますが、Meta ボタンは引き続き有効です。Quest の一般的な運用として、座位（固定）の境界を使うと、来場者にプレイエリアの描画を求めずに済みます。オプション名は Meta がアップデートのたびに移動するため、お使いのヘッドセットで現在の名称をご確認ください。</p></li>
+<li><h3>ART3M VR Player をインストールし、Expo を解放する</h3><p>Meta Horizon Store から ART3M VR Player をインストールします。アプリと Simple モードは無料です。アプリ内課金を 1 回行うと Pro と Expo がまとめて解放され、購入は Meta アカウントに紐づき、再インストール後も復元されます。サブスクリプションも、当社のアカウントも不要です。</p></li>
+<li><h3>コンテンツをコピーする</h3><p>ヘッドセットを USB ケーブルでコンピューターに接続し、動画や写真を Movies/ART3M/expo/ にコピーします。ほかの方法として、USB／SD ドライブや、Wi‑Fi 経由の Windows または Mac の共有フォルダー（SMB2/3）でもファイルを渡せます。2.4 GHz のネットワークで 4K〜8K のファイルを扱うときは、Wi‑Fi 越しに視聴せず、ヘッドセットにダウンロードしてください。</p></li>
+<li><h3>Expo のシナリオを選ぶ</h3><p>Settings 上部の Simple / Pro / Expo スイッチを使います。初回は 3 ステップのウィザードが、何を見せるかを尋ね、サムネイルでコンテンツを選ばせ、運営者の終了方法を示します。シナリオは、タイル（ヘッダーやボタンのないライブラリ）、シームレスにループする 1 本の動画、プレイリスト、ライブ配信の 4 つです。expo フォルダーにファイルをコピー済みなら、ヘッドセットはすでに自動で Expo として起動します。</p></li>
+<li><h3>新しい視聴者の動作と PIN を設定する</h3><p>「When the headset is put on（ヘッドセットを装着したとき）」で、動画を最初から再生する、続きから再生する（ヘッドセットを外している間は一時停止）、最初に戻る、のいずれかを選びます。ヘッドセットが N 秒間動かずに置かれた場合も、新しい視聴者として扱われます。PIN は初期設定ではオフです。来場者が運営者の終了操作に触れる可能性がある場合は設定してください。PIN が未設定のまま Start Expo を押すと、警告が表示されます。</p></li>
+<li><h3>Stand check を実行する</h3><p>Stand check にネットワークは不要です。ファイルの有無と読み込み、コーデック、サイズ、フレームレート、その Quest で再生できるか、音声、フレーム形式、新しい視聴者の設定、PIN、バッテリー、空き容量を確認します。結果は「Stand ready」「Ready with remarks」「Fix before visitors」のいずれかです。「Fix before visitors」は、誰かがヘッドセットをかぶる前に必ず直してください。</p></li>
+<li><h3>運営者の終了操作をテストする</h3><p>左コントローラーの Menu ボタンを 2.5 秒間長押しします（常に有効）。床または天井を見る方法（視線による終了。動画の再生中は、より長く見続ける必要があります）もあります。ウィザードには、そのための「Try now」ボタンがあります。運営者メニューには Continue、To library（一時的）、Settings、Exit app があり、ゾーン名とバッテリー残量も表示されます。</p></li>
+<li><h3>当日のチェックリストを確認する</h3><p>開場前に下のチェックリストを確認し、ヘッドセットをスタンドに置いて、最初の来場者に始めてもらいます。</p></li></ol>
+</div></section>
+<section id="checklist"><div class="wrap">
+  <h2>当日のチェックリスト</h2>
+  <ul class="checklist"><li>ヘッドセットが充電済みで、充電器かモバイルバッテリーが手の届くところにある。</li><li>ヘッドセットの設定で、ハンドトラッキングがオフになっている。</li><li>Stand check が「Stand ready」（または、許容できる注意事項）になっている。</li><li>PIN を設定し、運営者が終了方法を把握している：左の Menu ボタンを 2.5 秒間長押し。</li><li>ヘッドセットを外して、また着けることで、新しい視聴者の動作を確認した。</li><li>レンズとフェイスクッションを拭き、ブースにきれいな布を用意した。</li><li>スタッフがブースを見渡せる位置にいる。</li><li>再起動後や、来場者が Meta ボタンを押した場合は、誰かが手動でアプリに戻す。</li></ul>
+</div></section>
+<section id="limits"><div class="wrap">
+  <h2>正直にお伝えする制限</h2>
+  <div class="callout"><h3>Expo にできないこと</h3><ul><li>通常のアプリでは、Meta ボタンも、Meta の手のひらとピンチのハンドジェスチャーもブロックできません。ハンドトラッキングをオフにするとハンドジェスチャーによるメニューの誤操作は減り、近くのスタッフがヘッドセットを正しい状態に戻せます。</li><li>再起動や Meta ボタンの押下のあと、アプリへの復帰は手動です。Expo は再起動後に自動起動しません。</li><li>ヘッドセット間の再生は同期されません。</li><li>完全にロックされたキオスク（再起動後の自動起動、システムメニューのブロック）には、ManageXR や ArborXR などのデバイス管理サービスが必要です。ART3M は、それらが固定するアプリとして使えます。<a href="/player/ja/expo-vs-mdm">Expo と MDM の比較</a>をご覧ください。</li></ul></div>
+</div></section>
+<section id="next"><div class="wrap">
+  <h2>次のステップ</h2>
+  <div class="prose"><p>複数のヘッドセットを設定しますか？ <a href="/player/ja/multiple-headsets-same-video">多数のヘッドセットで 1 本の動画を再生する方法</a>をご覧ください。来場者が動画から出てしまわないか心配ですか？ <a href="/player/ja/keep-visitors-in-video">来場者を動画から出さない方法</a>をご覧ください。</p></div>
+</div></section>
+
+
+<section id="faq"><div class="wrap">
+  <span class="eyebrow">FAQ</span>
+  <h2>よくある質問</h2>
+  <div class="faqs"><details class="faq"><summary>ART3M Expo は Meta Quest を完全にロックしますか？</summary><p>いいえ。Expo はアプリ内で、クリーンな画面と運営者専用の終了操作を提供しますが、通常のアプリでは Meta ボタンも、Meta の手のひらとピンチのジェスチャーもブロックできません。完全なロックには、ManageXR や ArborXR などのデバイス管理サービスが必要です。</p></details>
+<details class="faq"><summary>Expo にはインターネットが必要ですか？</summary><p>いいえ。Expo は、ヘッドセット内、USB／SD ドライブ、またはローカル共有のファイルを使って、オフラインで動作します。ネットワークが必要なのはライブ配信のときだけです。</p></details>
+<details class="faq"><summary>Expo はどのヘッドセットに対応していますか？</summary><p>Meta Quest 2、Pro、3、3S です。</p></details>
+<details class="faq"><summary>ヘッドセットを再起動するとどうなりますか？</summary><p>再起動後のアプリへの復帰は手動です。再起動後の自動起動には、デバイス管理サービスが必要です。</p></details></div>
+</div></section>
+
+<section id="more"><div class="wrap">
+  <h2>関連ページ</h2>
+  <div class="related"><a href="/player/ja/expo">Expo モード</a><a href="/player/ja/vr-for-museums">ミュージアム向け VR</a><a href="/player/ja/vr-for-exhibitions">展示会向け VR</a><a href="/player/ja/vr-for-real-estate-and-tourism">不動産・観光向け VR</a><a href="/player/ja/vr-for-education">教育向け VR</a><a href="/player/ja/multiple-headsets-same-video">複数のヘッドセットで同じ動画を再生</a><a href="/player/ja/keep-visitors-in-video">来場者を動画から出さないために</a><a href="/player/ja/expo-vs-mdm">Expo と ManageXR・ArborXR の比較</a><a href="/player/en/projects">VR ゾーンのプロジェクト</a><a href="/player/ja/expo-one-pager">Expo 1 ページ概要</a></div>
+  <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Meta Horizon Store で入手</a><a class="btn" href="/player/ja/expo">Expo モードについて</a></div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h3 style="color:var(--fg)">お問い合わせ</h3>
+  <p>Expo モードについてのご質問：<a class="mail" href="mailto:artemkysliakov@gmail.com">artemkysliakov@gmail.com</a></p>
+  <p class="footnav"><a href="/player/ja/">ART3M VR Player</a><a href="/player/ja/expo">Expo モード</a><a href="/player/en/compare">Quest 360° プレーヤーを比較</a><a href="/player/en/privacy">プライバシーポリシー</a><a href="/index_en">360discovr.com</a></p>
+  <p>製品名は各所有者の商標です。ART3M VR Player は 360discoVR が開発しています。</p>
+</div></footer>
+</body>
+</html>

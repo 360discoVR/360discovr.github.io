@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Meta Quest で来場者を動画の中にとどめるには</title>
+<meta name="description" content="ART3M Expo がアプリ内でロックするもの、通常のアプリではブロックできないもの（Meta ボタン、手のひらとピンチのジェスチャー）、そして設定、スタッフ、MDM でその隙間を埋める方法。">
+<link rel="canonical" href="https://360discovr.com/player/ja/keep-visitors-in-video">
+<link rel="alternate" hreflang="en" href="https://360discovr.com/player/en/keep-visitors-in-video">
+<link rel="alternate" hreflang="de" href="https://360discovr.com/player/de/keep-visitors-in-video">
+<link rel="alternate" hreflang="fr" href="https://360discovr.com/player/fr/keep-visitors-in-video">
+<link rel="alternate" hreflang="es" href="https://360discovr.com/player/es/keep-visitors-in-video">
+<link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/player/pt-br/keep-visitors-in-video">
+<link rel="alternate" hreflang="ja" href="https://360discovr.com/player/ja/keep-visitors-in-video">
+<link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/player/zh/keep-visitors-in-video">
+<link rel="alternate" hreflang="x-default" href="https://360discovr.com/player/en/keep-visitors-in-video">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="360discoVR">
+<meta property="og:title" content="Meta Quest で来場者を動画の中にとどめるには">
+<meta property="og:description" content="ART3M Expo がアプリ内でロックするもの、通常のアプリではブロックできないもの（Meta ボタン、手のひらとピンチのジェスチャー）、そして設定、スタッフ、MDM でその隙間を埋める方法。">
+<meta property="og:url" content="https://360discovr.com/player/ja/keep-visitors-in-video">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://360discovr.com/player/img/cover.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="キーウとドニプロ川のパノラマに重なる ART3M VR Player">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Meta Quest 向け ART3M VR Player",
+      "item": "https://360discovr.com/player/ja/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Expo モード",
+      "item": "https://360discovr.com/player/ja/expo"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "来場者を動画から出さないために",
+      "item": "https://360discovr.com/player/ja/keep-visitors-in-video"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Expo モードで、来場者は動画から抜け出せますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "アプリの中では抜け出せません。画面はクリーンで、ボタンは無効、ハンドは無視され、終了できるのは運営者だけです。ただし、Meta ボタンと Meta の手のひらとピンチのジェスチャーは、通常のアプリではブロックできません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Meta のハンドジェスチャーでメニューが開くのを止められますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "通常のアプリではブロックできません。ヘッドセットの設定でハンドトラッキングをオフにすると、ハンドジェスチャーによるシステムメニューの誤操作は減りますが、Meta ボタンは引き続き有効です。Expo もアプリ内ではハンドを無視します。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "運営者は Expo をどうやって終了しますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "左コントローラーの Menu ボタンを 2.5 秒間長押しするか、床または天井を見ます。PIN を設定している場合は、1 回だけ求められます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "新しい視聴者には何が表示されますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "動画を最初から再生する、止まった位置から続ける（ヘッドセットを外している間は一時停止）、最初に戻る、のいずれかを選べます。Expo はヘッドセットの近接センサーを使い、指定した時間動かずに置かれたヘッドセットも、新しい視聴者として扱います。"
+      }
+    }
+  ]
+}
+</script>
+<link rel="icon" href="/assets/frame-mark.png" type="image/png" sizes="64x64">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="/player/guides.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="/player/ja/" aria-label="ART3M VR Player">
+        <svg viewBox="0 0 108 82" aria-hidden="true"><path d="M36 8 L90 41 L36 74 Z" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.30)" stroke-width="1.5" stroke-linejoin="round"/><path d="M24 8 L78 41 L24 74 Z" fill="rgba(255,84,46,.38)" stroke="rgba(255,138,100,.65)" stroke-width="1.5" stroke-linejoin="round"/><path d="M12 8 L66 41 L12 74 Z" fill="rgba(255,255,255,.94)" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        <div class="word">ART<b>3</b>M<small>VR PLAYER</small></div>
+      </a>
+      <nav class="lang" aria-label="ナビゲーション"><a href="/index_en">360discoVR ↗</a><a href="/player/ja/">ART3M VR Player</a><a href="/player/ja/expo">Expo モード</a><a href="/player/en/compare">比較</a><!--i18n-langs--><a href="/player/en/keep-visitors-in-video" hreflang="en" lang="en">EN</a><a href="/player/de/keep-visitors-in-video" hreflang="de" lang="de">DE</a><a href="/player/fr/keep-visitors-in-video" hreflang="fr" lang="fr">FR</a><a href="/player/es/keep-visitors-in-video" hreflang="es" lang="es">ES</a><a href="/player/pt-br/keep-visitors-in-video" hreflang="pt-BR" lang="pt-BR">PT</a><a href="/player/ja/keep-visitors-in-video" hreflang="ja" lang="ja" aria-current="true">日本語</a><a href="/player/zh/keep-visitors-in-video" hreflang="zh-Hans" lang="zh-Hans">中文</a></nav>
+    </div>
+    <h1 class="title">来場者を動画の中にとどめるには：Expo がロックするもの、できないこと</h1>
+    <p class="lead">Expo モードは来場者にクリーンな画面を見せ、アプリの中からは来場者が動画を抜け出す手段を残しません。Meta ボタンと Meta のハンドジェスチャーはシステムのもので、通常のアプリではブロックできません。ここでは、何がカバーされ、何がカバーされないか、そしてその隙間にどう備えるかを説明します。</p>
+    <p class="checked">確認日：2026 年 12 月</p>
+    <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Meta Horizon Store で入手</a><a class="btn" href="/player/ja/expo">Expo モードについて</a></div>
+  </div>
+</header>
+
+<main>
+<section id="what"><div class="wrap">
+  <span class="eyebrow">アプリの中で</span>
+  <h2>Expo がアプリ内でしていること</h2>
+  <ul class="lead-list"><li><strong>クリーンな画面：</strong>パネルも、照準点も、レイもありません。スティックと A・X ボタンは何も起こさず、ヒントも表示されません。</li><li><strong>ハンドは無視：</strong>Expo にはハンドのレイもピンチもありません。コントローラーがないときは、視線操作になります。</li><li><strong>運営者専用の終了操作：</strong>左コントローラーの Menu ボタンを 2.5 秒間長押しする（常に有効）か、床または天井を見ます（動画の再生中は、より長く見続ける必要があります）。</li><li><strong>任意の PIN：</strong>初期設定ではオフ。ヘッドセットを外すか Expo を再起動するまでのあいだ、1 回だけ求められます。</li><li><strong>新しい視聴者への対応：</strong>ヘッドセットの近接センサーで、ヘッドセットが外されたことを Expo が把握します。動画を最初から再生する、続きから再生する、最初に戻る、のいずれかを選べます。ヘッドセットが N 秒間動かずに置かれた場合も、新しい視聴者として扱われます。</li></ul>
+</div></section>
+<section id="cannot"><div class="wrap">
+  <h2>通常のアプリにはできないこと</h2>
+  <div class="callout"><h3>Meta ボタンと、手のひらとピンチのジェスチャー</h3><p>Meta ボタンと Meta のハンドジェスチャー（手のひらを上に向けてピンチ）はシステムのものです。ART3M を含め、通常のアプリではブロックできません。来場者が Meta ボタンを押すとアプリから離れてしまい、その後の復帰は手動です。Expo のセットアップウィザードもその旨を伝え、ヘッドセットの設定でハンドトラッキングをオフにするようご案内します。</p></div>
+</div></section>
+<section id="mitigations"><div class="wrap">
+  <h2>リスクを減らす方法</h2>
+  <ul class="lead-list"><li><strong>ハンドトラッキングをオフにする：</strong>ヘッドセットの設定で行います。ハンドジェスチャーによるシステムメニューの誤操作は減りますが、Meta ボタンは引き続き有効です。</li><li><strong>スタッフが近くにいる：</strong>ブースを見渡せる位置にスタッフがいれば、ヘッドセットを正しい状態に戻せます。</li><li><strong>座位（固定）の境界を使う</strong>（Quest の一般的な運用）：来場者にプレイエリアの描画を求めずに済みます。</li><li><strong>デバイス管理によるロックを追加する</strong>（ManageXR または ArborXR）：強力なロックや再起動後の自動起動が必要なときに。ART3M は、それらが固定するアプリとして使えます。<a href="/player/ja/expo-vs-mdm">Expo と ManageXR・ArborXR の比較</a>をご覧ください。</li><li><strong>毎日、Stand check を実行する</strong>（ネットワークは不要）：<a href="/player/ja/quest-kiosk-setup">セットアップガイド</a>をご覧ください。</li></ul>
+</div></section>
+<section id="summary"><div class="wrap">
+  <h2>まとめ</h2>
+  <div class="prose"><p>Expo は、アプリの中で来場者が操作できるものを動画だけにします。アプリの外では、Meta ボタンでシステムメニューに届いてしまいます。設定、スタッフ、そして必要に応じて MDM で備えてください。</p><p>アプリのインターフェースは英語とウクライナ語です。</p></div>
+</div></section>
+
+
+<section id="faq"><div class="wrap">
+  <span class="eyebrow">FAQ</span>
+  <h2>よくある質問</h2>
+  <div class="faqs"><details class="faq"><summary>Expo モードで、来場者は動画から抜け出せますか？</summary><p>アプリの中では抜け出せません。画面はクリーンで、ボタンは無効、ハンドは無視され、終了できるのは運営者だけです。ただし、Meta ボタンと Meta の手のひらとピンチのジェスチャーは、通常のアプリではブロックできません。</p></details>
+<details class="faq"><summary>Meta のハンドジェスチャーでメニューが開くのを止められますか？</summary><p>通常のアプリではブロックできません。ヘッドセットの設定でハンドトラッキングをオフにすると、ハンドジェスチャーによるシステムメニューの誤操作は減りますが、Meta ボタンは引き続き有効です。Expo もアプリ内ではハンドを無視します。</p></details>
+<details class="faq"><summary>運営者は Expo をどうやって終了しますか？</summary><p>左コントローラーの Menu ボタンを 2.5 秒間長押しするか、床または天井を見ます。PIN を設定している場合は、1 回だけ求められます。</p></details>
+<details class="faq"><summary>新しい視聴者には何が表示されますか？</summary><p>動画を最初から再生する、止まった位置から続ける（ヘッドセットを外している間は一時停止）、最初に戻る、のいずれかを選べます。Expo はヘッドセットの近接センサーを使い、指定した時間動かずに置かれたヘッドセットも、新しい視聴者として扱います。</p></details></div>
+</div></section>
+
+<section id="more"><div class="wrap">
+  <h2>関連ページ</h2>
+  <div class="related"><a href="/player/ja/expo">Expo モード</a><a href="/player/ja/vr-for-museums">ミュージアム向け VR</a><a href="/player/ja/vr-for-exhibitions">展示会向け VR</a><a href="/player/ja/vr-for-real-estate-and-tourism">不動産・観光向け VR</a><a href="/player/ja/vr-for-education">教育向け VR</a><a href="/player/ja/quest-kiosk-setup">Quest キオスク設定ガイド</a><a href="/player/ja/multiple-headsets-same-video">複数のヘッドセットで同じ動画を再生</a><a href="/player/ja/expo-vs-mdm">Expo と ManageXR・ArborXR の比較</a><a href="/player/en/projects">VR ゾーンのプロジェクト</a><a href="/player/ja/expo-one-pager">Expo 1 ページ概要</a></div>
+  <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Meta Horizon Store で入手</a><a class="btn" href="/player/ja/expo">Expo モードについて</a></div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h3 style="color:var(--fg)">お問い合わせ</h3>
+  <p>Expo モードについてのご質問：<a class="mail" href="mailto:artemkysliakov@gmail.com">artemkysliakov@gmail.com</a></p>
+  <p class="footnav"><a href="/player/ja/">ART3M VR Player</a><a href="/player/ja/expo">Expo モード</a><a href="/player/en/compare">Quest 360° プレーヤーを比較</a><a href="/player/en/privacy">プライバシーポリシー</a><a href="/index_en">360discovr.com</a></p>
+  <p>製品名は各所有者の商標です。ART3M VR Player は 360discoVR が開発しています。</p>
+</div></footer>
+</body>
+</html>

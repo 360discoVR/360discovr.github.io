@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cómo mantener a los visitantes dentro del vídeo en Meta Quest</title>
+<meta name="description" content="Qué bloquea ART3M Expo dentro de la app, qué no puede bloquear ninguna app normal (botón Meta, gesto de palma y pellizco) y cómo cubrir ese hueco con ajustes, personal o un MDM.">
+<link rel="canonical" href="https://360discovr.com/player/es/keep-visitors-in-video">
+<link rel="alternate" hreflang="en" href="https://360discovr.com/player/en/keep-visitors-in-video">
+<link rel="alternate" hreflang="de" href="https://360discovr.com/player/de/keep-visitors-in-video">
+<link rel="alternate" hreflang="fr" href="https://360discovr.com/player/fr/keep-visitors-in-video">
+<link rel="alternate" hreflang="es" href="https://360discovr.com/player/es/keep-visitors-in-video">
+<link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/player/pt-br/keep-visitors-in-video">
+<link rel="alternate" hreflang="ja" href="https://360discovr.com/player/ja/keep-visitors-in-video">
+<link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/player/zh/keep-visitors-in-video">
+<link rel="alternate" hreflang="x-default" href="https://360discovr.com/player/en/keep-visitors-in-video">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="360discoVR">
+<meta property="og:title" content="Cómo mantener a los visitantes dentro del vídeo en Meta Quest">
+<meta property="og:description" content="Qué bloquea ART3M Expo dentro de la app, qué no puede bloquear ninguna app normal (botón Meta, gesto de palma y pellizco) y cómo cubrir ese hueco con ajustes, personal o un MDM.">
+<meta property="og:url" content="https://360discovr.com/player/es/keep-visitors-in-video">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://360discovr.com/player/img/cover.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="ART3M VR Player sobre un panorama de Kiev y el Dniéper">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ART3M VR Player para Meta Quest",
+      "item": "https://360discovr.com/player/es/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Modo Expo",
+      "item": "https://360discovr.com/player/es/expo"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Mantén a los visitantes en el vídeo",
+      "item": "https://360discovr.com/player/es/keep-visitors-in-video"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Pueden los visitantes salir del vídeo en el modo Expo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dentro de la app, no: la imagen está limpia, los botones están inactivos, las manos se ignoran y la salida es solo para el operador. Pero el botón Meta y el gesto de palma y pellizco de Meta no los puede bloquear ninguna app normal."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo evitar que el gesto de mano de Meta abra el menú?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ninguna app normal puede bloquearlo. Desactivar el seguimiento de manos en los ajustes del visor reduce que el gesto de mano abra por accidente el menú del sistema; el botón Meta sigue funcionando. Expo también ignora las manos dentro de la app."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo sale el operador de Expo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mantén pulsado el botón Menu del mando izquierdo durante 2,5 segundos, o mira al suelo o al techo. Si hay un PIN definido, se pide una sola vez."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué ve un espectador nuevo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tú eliges: el vídeo desde el principio, continuar donde se quedó (se pausa mientras el visor está quitado) o volver al inicio. Expo usa el sensor de proximidad del visor y también trata como espectador nuevo un visor que permanece quieto durante un tiempo definido."
+      }
+    }
+  ]
+}
+</script>
+<link rel="icon" href="/assets/frame-mark.png" type="image/png" sizes="64x64">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="/player/guides.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="/player/es/" aria-label="ART3M VR Player">
+        <svg viewBox="0 0 108 82" aria-hidden="true"><path d="M36 8 L90 41 L36 74 Z" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.30)" stroke-width="1.5" stroke-linejoin="round"/><path d="M24 8 L78 41 L24 74 Z" fill="rgba(255,84,46,.38)" stroke="rgba(255,138,100,.65)" stroke-width="1.5" stroke-linejoin="round"/><path d="M12 8 L66 41 L12 74 Z" fill="rgba(255,255,255,.94)" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        <div class="word">ART<b>3</b>M<small>VR PLAYER</small></div>
+      </a>
+      <nav class="lang" aria-label="Navegación"><a href="/index_en">360discoVR ↗</a><a href="/player/es/">ART3M VR Player</a><a href="/player/es/expo">Modo Expo</a><a href="/player/en/compare">Comparar</a><!--i18n-langs--><a href="/player/en/keep-visitors-in-video" hreflang="en" lang="en">EN</a><a href="/player/de/keep-visitors-in-video" hreflang="de" lang="de">DE</a><a href="/player/fr/keep-visitors-in-video" hreflang="fr" lang="fr">FR</a><a href="/player/es/keep-visitors-in-video" hreflang="es" lang="es" aria-current="true">ES</a><a href="/player/pt-br/keep-visitors-in-video" hreflang="pt-BR" lang="pt-BR">PT</a><a href="/player/ja/keep-visitors-in-video" hreflang="ja" lang="ja">日本語</a><a href="/player/zh/keep-visitors-in-video" hreflang="zh-Hans" lang="zh-Hans">中文</a></nav>
+    </div>
+    <h1 class="title">Mantener a los visitantes en el vídeo: lo que Expo bloquea y lo que no</h1>
+    <p class="lead">El modo Expo ofrece a los visitantes una imagen limpia y ninguna forma de salir del vídeo desde dentro de la app. El botón Meta y el gesto de mano de Meta pertenecen al sistema, y ninguna app normal puede bloquearlos. Aquí tienes lo que está cubierto, lo que no y qué hacer con ese hueco.</p>
+    <p class="checked">Comprobado: diciembre de 2026</p>
+    <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Consíguelo en Meta Horizon Store</a><a class="btn" href="/player/es/expo">Sobre el modo Expo</a></div>
+    <p class="checked">La interfaz de la app está en inglés y ucraniano.</p>
+  </div>
+</header>
+
+<main>
+<section id="what"><div class="wrap">
+  <span class="eyebrow">Dentro de la app</span>
+  <h2>Qué hace Expo dentro de la app</h2>
+  <ul class="lead-list"><li><strong>Una imagen limpia:</strong> sin paneles, sin punto de mira y sin rayo. El joystick y los botones A y X no hacen nada. Nunca se muestran avisos.</li><li><strong>Las manos se ignoran:</strong> en Expo no hay rayo de mano ni pellizco. Si no hay mando, se usa el control con la mirada.</li><li><strong>Salida solo para el operador:</strong> mantén pulsado el botón Menu del mando izquierdo durante 2,5 segundos (siempre funciona) o mira al suelo o al techo (hay que mantenerla más tiempo durante un vídeo).</li><li><strong>PIN opcional:</strong> desactivado por defecto; se pide una sola vez, hasta que se quite el visor o Expo se reinicie.</li><li><strong>Gestión del espectador nuevo:</strong> el sensor de proximidad del visor le indica a Expo cuándo se quitó el visor. Tú eliges si reiniciar el vídeo, continuarlo o volver al inicio. Un visor que permanece quieto durante N segundos también cuenta como un espectador nuevo.</li></ul>
+</div></section>
+<section id="cannot"><div class="wrap">
+  <h2>Lo que ninguna app normal puede hacer</h2>
+  <div class="callout"><h3>El botón Meta y el gesto de palma y pellizco</h3><p>El botón Meta y el gesto de mano de Meta (palma hacia arriba y pellizco) pertenecen al sistema. Ninguna app normal, tampoco ART3M, puede bloquearlos. Un visitante que pulsa el botón Meta sale de la app y, después, volver es manual. El asistente de configuración de Expo lo avisa y aconseja desactivar el seguimiento de manos en los ajustes del visor.</p></div>
+</div></section>
+<section id="mitigations"><div class="wrap">
+  <h2>Formas de reducir el riesgo</h2>
+  <ul class="lead-list"><li><strong>Desactiva el seguimiento de manos</strong> en los ajustes del visor. Reduce que el gesto de mano abra por accidente el menú del sistema; el botón Meta sigue funcionando.</li><li><strong>Ten personal cerca.</strong> Un miembro del equipo a la vista del stand puede devolver el visor a su sitio.</li><li><strong>Usa un límite estacionario</strong> (práctica general en Quest), para que no se pida a los visitantes dibujar una zona de juego.</li><li><strong>Añade un bloqueo con gestión de dispositivos</strong> (ManageXR o ArborXR) cuando necesites un bloqueo total o inicio automático tras reiniciar. ART3M puede ser la app que ellos bloqueen. Consulta <a href="/player/es/expo-vs-mdm">Expo frente a ManageXR y ArborXR</a>.</li><li><strong>Ejecuta el Stand check</strong> cada día antes de abrir (no necesita red); consulta <a href="/player/es/quest-kiosk-setup">la guía de configuración</a>.</li></ul>
+</div></section>
+<section id="summary"><div class="wrap">
+  <h2>En resumen</h2>
+  <div class="prose"><p>Expo hace que el vídeo sea lo único con lo que los visitantes pueden interactuar dentro de la app. Fuera de la app, el menú del sistema sigue al alcance del botón Meta. Prevéelo con ajustes, personal y, cuando haga falta, un MDM.</p></div>
+</div></section>
+
+
+<section id="faq"><div class="wrap">
+  <span class="eyebrow">Preguntas frecuentes</span>
+  <h2>Preguntas frecuentes</h2>
+  <div class="faqs"><details class="faq"><summary>¿Pueden los visitantes salir del vídeo en el modo Expo?</summary><p>Dentro de la app, no: la imagen está limpia, los botones están inactivos, las manos se ignoran y la salida es solo para el operador. Pero el botón Meta y el gesto de palma y pellizco de Meta no los puede bloquear ninguna app normal.</p></details>
+<details class="faq"><summary>¿Puedo evitar que el gesto de mano de Meta abra el menú?</summary><p>Ninguna app normal puede bloquearlo. Desactivar el seguimiento de manos en los ajustes del visor reduce que el gesto de mano abra por accidente el menú del sistema; el botón Meta sigue funcionando. Expo también ignora las manos dentro de la app.</p></details>
+<details class="faq"><summary>¿Cómo sale el operador de Expo?</summary><p>Mantén pulsado el botón Menu del mando izquierdo durante 2,5 segundos, o mira al suelo o al techo. Si hay un PIN definido, se pide una sola vez.</p></details>
+<details class="faq"><summary>¿Qué ve un espectador nuevo?</summary><p>Tú eliges: el vídeo desde el principio, continuar donde se quedó (se pausa mientras el visor está quitado) o volver al inicio. Expo usa el sensor de proximidad del visor y también trata como espectador nuevo un visor que permanece quieto durante un tiempo definido.</p></details></div>
+</div></section>
+
+<section id="more"><div class="wrap">
+  <h2>Relacionado</h2>
+  <div class="related"><a href="/player/es/expo">Modo Expo</a><a href="/player/es/vr-for-museums">VR para museos</a><a href="/player/es/vr-for-exhibitions">VR para ferias y exposiciones</a><a href="/player/es/vr-for-real-estate-and-tourism">VR para inmobiliarias y turismo</a><a href="/player/es/vr-for-education">VR para educación</a><a href="/player/es/quest-kiosk-setup">Guía de quiosco en Quest</a><a href="/player/es/multiple-headsets-same-video">El mismo vídeo en muchos visores</a><a href="/player/es/expo-vs-mdm">Expo frente a ManageXR y ArborXR</a><a href="/player/en/projects">Proyectos de zonas VR</a><a href="/player/es/expo-one-pager">Expo en una página</a></div>
+  <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Consíguelo en Meta Horizon Store</a><a class="btn" href="/player/es/expo">Sobre el modo Expo</a></div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h3 style="color:var(--fg)">Contacto</h3>
+  <p>Preguntas sobre el modo Expo: <a class="mail" href="mailto:artemkysliakov@gmail.com">artemkysliakov@gmail.com</a></p>
+  <p class="footnav"><a href="/player/es/">ART3M VR Player</a><a href="/player/es/expo">Modo Expo</a><a href="/player/en/compare">Comparar reproductores 360° para Quest</a><a href="/player/en/privacy">Política de privacidad</a><a href="/index_en">360discovr.com</a></p>
+  <p>Los nombres de productos son marcas de sus respectivos propietarios. ART3M VR Player lo desarrolla 360discoVR.</p>
+</div></footer>
+</body>
+</html>

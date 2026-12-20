@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mostrar un vídeo 360° en varios visores Quest sin conexión</title>
+<meta name="description" content="Prepara varios visores Quest idénticos con el mismo vídeo 360° sin conexión: copia una carpeta expo por USB, pon nombre a cada zona y usa una lista de reproducción. Sin sincronización.">
+<link rel="canonical" href="https://360discovr.com/player/es/multiple-headsets-same-video">
+<link rel="alternate" hreflang="en" href="https://360discovr.com/player/en/multiple-headsets-same-video">
+<link rel="alternate" hreflang="de" href="https://360discovr.com/player/de/multiple-headsets-same-video">
+<link rel="alternate" hreflang="fr" href="https://360discovr.com/player/fr/multiple-headsets-same-video">
+<link rel="alternate" hreflang="es" href="https://360discovr.com/player/es/multiple-headsets-same-video">
+<link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/player/pt-br/multiple-headsets-same-video">
+<link rel="alternate" hreflang="ja" href="https://360discovr.com/player/ja/multiple-headsets-same-video">
+<link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/player/zh/multiple-headsets-same-video">
+<link rel="alternate" hreflang="x-default" href="https://360discovr.com/player/en/multiple-headsets-same-video">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="360discoVR">
+<meta property="og:title" content="Mostrar un vídeo 360° en varios visores Quest sin conexión">
+<meta property="og:description" content="Prepara varios visores Quest idénticos con el mismo vídeo 360° sin conexión: copia una carpeta expo por USB, pon nombre a cada zona y usa una lista de reproducción. Sin sincronización.">
+<meta property="og:url" content="https://360discovr.com/player/es/multiple-headsets-same-video">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://360discovr.com/player/img/cover.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="ART3M VR Player sobre un panorama de Kiev y el Dniéper">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ART3M VR Player para Meta Quest",
+      "item": "https://360discovr.com/player/es/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Modo Expo",
+      "item": "https://360discovr.com/player/es/expo"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Un vídeo en varios visores",
+      "item": "https://360discovr.com/player/es/multiple-headsets-same-video"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Puede ART3M reproducir un vídeo sincronizado en varios visores Quest?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Cada visor reproduce por su cuenta y empieza cuando su espectador se lo pone. La reproducción de grupo sincronizada es otra categoría de producto."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo preparo muchos visores con rapidez?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Configura un visor y copia su carpeta Movies/ART3M/expo/ a los demás por USB. No hacen falta menús ni red. En cada copia, cambia solo el nombre de la zona en zone.txt."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Necesitan Wi-Fi los visores?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Expo funciona sin conexión con los archivos guardados en el visor. La red solo hace falta para las transmisiones en directo."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo reproducir varios vídeos en orden?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Añade la línea mode=playlist a expo/zone.txt y los archivos se reproducirán en orden, saltando cualquier archivo que no se pueda reproducir."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "Cómo mostrar un vídeo 360° en varios visores Quest sin conexión",
+  "description": "Prepara varios visores Quest idénticos con el mismo vídeo 360° sin conexión: copia una carpeta expo por USB, pon nombre a cada zona y usa una lista de reproducción. Sin sincronización.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Configura el primer visor",
+      "text": "Instala ART3M VR Player, desbloquea Expo y copia tu vídeo en Movies/ART3M/expo/ por USB. Abre Expo y compruébalo con el Stand check."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Añade un zone.txt",
+      "text": "Crea expo/zone.txt en la misma carpeta. La línea 1 es el nombre de la zona, que muestra el menú del operador. Da a cada visor su propio nombre, por ejemplo \"Sala 1, stand 3\", para que el personal distinga los visores. Añade la línea mode=playlist si la carpeta contiene varios archivos que deben reproducirse en orden."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Copia la carpeta a todos los demás visores",
+      "text": "Copia la carpeta expo terminada a Movies/ART3M/expo/ en cada visor idéntico por USB. No hacen falta menús ni red; un visor con la carpeta expo rellena arranca solo en Expo. En cada copia, cambia solo zone.txt."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Ejecuta el Stand check en cada visor",
+      "text": "Cada visor comprueba sus propios archivos, su batería y su espacio libre, e informa \"Stand ready\", \"Ready with remarks\" o \"Fix before visitors\". Comprueba también el PIN y el ajuste de espectador nuevo en cada unidad."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Actualiza el contenido del mismo modo",
+      "text": "Para cambiar el vídeo, sustituye los archivos de la carpeta expo de cada visor y vuelve a ejecutar el Stand check. Una carpeta vacía o eliminada devuelve el visor al modo normal."
+    }
+  ]
+}
+</script>
+<link rel="icon" href="/assets/frame-mark.png" type="image/png" sizes="64x64">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="/player/guides.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="/player/es/" aria-label="ART3M VR Player">
+        <svg viewBox="0 0 108 82" aria-hidden="true"><path d="M36 8 L90 41 L36 74 Z" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.30)" stroke-width="1.5" stroke-linejoin="round"/><path d="M24 8 L78 41 L24 74 Z" fill="rgba(255,84,46,.38)" stroke="rgba(255,138,100,.65)" stroke-width="1.5" stroke-linejoin="round"/><path d="M12 8 L66 41 L12 74 Z" fill="rgba(255,255,255,.94)" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        <div class="word">ART<b>3</b>M<small>VR PLAYER</small></div>
+      </a>
+      <nav class="lang" aria-label="Navegación"><a href="/index_en">360discoVR ↗</a><a href="/player/es/">ART3M VR Player</a><a href="/player/es/expo">Modo Expo</a><a href="/player/en/compare">Comparar</a><!--i18n-langs--><a href="/player/en/multiple-headsets-same-video" hreflang="en" lang="en">EN</a><a href="/player/de/multiple-headsets-same-video" hreflang="de" lang="de">DE</a><a href="/player/fr/multiple-headsets-same-video" hreflang="fr" lang="fr">FR</a><a href="/player/es/multiple-headsets-same-video" hreflang="es" lang="es" aria-current="true">ES</a><a href="/player/pt-br/multiple-headsets-same-video" hreflang="pt-BR" lang="pt-BR">PT</a><a href="/player/ja/multiple-headsets-same-video" hreflang="ja" lang="ja">日本語</a><a href="/player/zh/multiple-headsets-same-video" hreflang="zh-Hans" lang="zh-Hans">中文</a></nav>
+    </div>
+    <h1 class="title">Cómo mostrar un vídeo 360° en varios visores Quest sin conexión</h1>
+    <p class="lead">Configura un visor, copia su carpeta de Expo a los demás por USB, dale un nombre de zona a cada uno y listo. Esta guía también dice con claridad lo que esta configuración no hace: los visores no están sincronizados.</p>
+    <p class="checked">Comprobado: diciembre de 2026</p>
+    <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Consíguelo en Meta Horizon Store</a><a class="btn" href="/player/es/expo">Sobre el modo Expo</a></div>
+  </div>
+</header>
+
+<main>
+<section id="summary"><div class="wrap">
+  <span class="eyebrow">Modo Expo</span>
+  <h2>La respuesta corta</h2>
+  <div class="prose"><p>Pon el mismo vídeo en <code>Movies/ART3M/expo/</code> en cada visor. Un archivo significa un vídeo en bucle continuo; varios archivos significan mosaicos, o una lista de reproducción si zone.txt dice <code>mode=playlist</code>. Cada visor reproduce por su cuenta, sin conexión.</p></div><div class="callout"><h3>Sin sincronización</h3><p>La reproducción no está sincronizada entre visores. Cada visor empieza cuando su espectador se lo pone, y un espectador nuevo en un visor no afecta a los demás. Si necesitas que todos los espectadores vean el mismo momento a la vez, eso es otra categoría de producto: reproductores de grupo sincronizados que se controlan desde una tableta o un PC, como los que aparecen en la tienda de Meta. Son adecuados para sesiones guiadas en grupo. Expo es adecuado para stands donde los visitantes van y vienen.</p></div>
+</div></section>
+<section id="steps"><div class="wrap">
+  <span class="eyebrow">Configuración</span>
+  <h2>Paso a paso</h2>
+  <ol class="steps"><li><h3>Configura el primer visor</h3><p>Instala ART3M VR Player, desbloquea Expo y copia tu vídeo en Movies/ART3M/expo/ por USB. Abre Expo y compruébalo con el Stand check.</p></li>
+<li><h3>Añade un zone.txt</h3><p>Crea expo/zone.txt en la misma carpeta. La línea 1 es el nombre de la zona, que muestra el menú del operador. Da a cada visor su propio nombre, por ejemplo "Sala 1, stand 3", para que el personal distinga los visores. Añade la línea mode=playlist si la carpeta contiene varios archivos que deben reproducirse en orden.</p></li>
+<li><h3>Copia la carpeta a todos los demás visores</h3><p>Copia la carpeta expo terminada a Movies/ART3M/expo/ en cada visor idéntico por USB. No hacen falta menús ni red; un visor con la carpeta expo rellena arranca solo en Expo. En cada copia, cambia solo zone.txt.</p></li>
+<li><h3>Ejecuta el Stand check en cada visor</h3><p>Cada visor comprueba sus propios archivos, su batería y su espacio libre, e informa "Stand ready", "Ready with remarks" o "Fix before visitors". Comprueba también el PIN y el ajuste de espectador nuevo en cada unidad.</p></li>
+<li><h3>Actualiza el contenido del mismo modo</h3><p>Para cambiar el vídeo, sustituye los archivos de la carpeta expo de cada visor y vuelve a ejecutar el Stand check. Una carpeta vacía o eliminada devuelve el visor al modo normal.</p></li></ol>
+</div></section>
+<section id="content"><div class="wrap">
+  <h2>Otras formas de entregar el contenido</h2>
+  <div class="prose"><p>Copiar con un cable USB es lo más rápido para unos pocos visores. Una unidad USB o SD también sirve. Una carpeta compartida en un ordenador con Windows o Mac por Wi-Fi (SMB2/3) permite ver el contenido o descargarlo al visor; para archivos de 4K a 8K en una red de 2,4 GHz, usa la descarga. Para muchas sedes o actualizaciones remotas, consulta <a href="/player/es/expo-vs-mdm">Expo frente a ManageXR y ArborXR</a>.</p><p>La interfaz de ART3M VR Player está disponible en inglés y ucraniano; en Expo, los visitantes no ven ningún menú.</p></div>
+</div></section>
+<section id="limits"><div class="wrap">
+  <h2>Límites</h2>
+  <ul class="lead-list"><li>No hay reproducción sincronizada entre visores.</li><li>Usa modelos de visor idénticos cuando puedas, para que el mismo archivo pase el Stand check en todos. Quest 2, Pro, 3 y 3S difieren en lo que pueden decodificar; por ejemplo, el H.264 por encima de 4K solo se reproduce en Quest 3.</li><li>El arranque automático tras un reinicio y el bloqueo total requieren un servicio de gestión de dispositivos.</li><li>Cada visor necesita su propia copia de la carpeta; sin un MDM no hay envío centralizado.</li></ul>
+</div></section>
+
+
+<section id="faq"><div class="wrap">
+  <span class="eyebrow">FAQ</span>
+  <h2>Preguntas frecuentes</h2>
+  <div class="faqs"><details class="faq"><summary>¿Puede ART3M reproducir un vídeo sincronizado en varios visores Quest?</summary><p>No. Cada visor reproduce por su cuenta y empieza cuando su espectador se lo pone. La reproducción de grupo sincronizada es otra categoría de producto.</p></details>
+<details class="faq"><summary>¿Cómo preparo muchos visores con rapidez?</summary><p>Configura un visor y copia su carpeta Movies/ART3M/expo/ a los demás por USB. No hacen falta menús ni red. En cada copia, cambia solo el nombre de la zona en zone.txt.</p></details>
+<details class="faq"><summary>¿Necesitan Wi-Fi los visores?</summary><p>No. Expo funciona sin conexión con los archivos guardados en el visor. La red solo hace falta para las transmisiones en directo.</p></details>
+<details class="faq"><summary>¿Puedo reproducir varios vídeos en orden?</summary><p>Sí. Añade la línea mode=playlist a expo/zone.txt y los archivos se reproducirán en orden, saltando cualquier archivo que no se pueda reproducir.</p></details></div>
+</div></section>
+
+<section id="more"><div class="wrap">
+  <h2>Relacionado</h2>
+  <div class="related"><a href="/player/es/expo">Modo Expo</a><a href="/player/es/vr-for-museums">VR para museos</a><a href="/player/es/vr-for-exhibitions">VR para exposiciones</a><a href="/player/es/vr-for-real-estate-and-tourism">VR para inmobiliarias y turismo</a><a href="/player/es/vr-for-education">VR para educación</a><a href="/player/es/quest-kiosk-setup">Guía de configuración del quiosco Quest</a><a href="/player/es/keep-visitors-in-video">Mantener a los visitantes en el vídeo</a><a href="/player/es/expo-vs-mdm">Expo frente a ManageXR y ArborXR</a><a href="/player/en/projects">Proyectos de zonas VR</a><a href="/player/es/expo-one-pager">Expo en una página</a></div>
+  <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Consíguelo en Meta Horizon Store</a><a class="btn" href="/player/es/expo">Sobre el modo Expo</a></div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h3 style="color:var(--fg)">Contacto</h3>
+  <p>Preguntas sobre el modo Expo: <a class="mail" href="mailto:artemkysliakov@gmail.com">artemkysliakov@gmail.com</a></p>
+  <p class="footnav"><a href="/player/es/">ART3M VR Player</a><a href="/player/es/expo">Modo Expo</a><a href="/player/en/compare">Comparar reproductores 360° para Quest</a><a href="/player/en/privacy">Política de privacidad</a><a href="/index_en">360discovr.com</a></p>
+  <p>Los nombres de producto son marcas de sus respectivos propietarios. ART3M VR Player está desarrollado por 360discoVR.</p>
+</div></footer>
+</body>
+</html>

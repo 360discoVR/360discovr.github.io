@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>複数の Quest ヘッドセットで同じ 360° 動画をオフライン再生する方法</title>
+<meta name="description" content="同じ機種の Quest ヘッドセットを複数台、同じ 360° 動画でオフライン運用する方法。expo フォルダーを USB で 1 つコピーし、ゾーンに名前を付け、プレイリストも使えます。同期再生ではありません。">
+<link rel="canonical" href="https://360discovr.com/player/ja/multiple-headsets-same-video">
+<link rel="alternate" hreflang="en" href="https://360discovr.com/player/en/multiple-headsets-same-video">
+<link rel="alternate" hreflang="de" href="https://360discovr.com/player/de/multiple-headsets-same-video">
+<link rel="alternate" hreflang="fr" href="https://360discovr.com/player/fr/multiple-headsets-same-video">
+<link rel="alternate" hreflang="es" href="https://360discovr.com/player/es/multiple-headsets-same-video">
+<link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/player/pt-br/multiple-headsets-same-video">
+<link rel="alternate" hreflang="ja" href="https://360discovr.com/player/ja/multiple-headsets-same-video">
+<link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/player/zh/multiple-headsets-same-video">
+<link rel="alternate" hreflang="x-default" href="https://360discovr.com/player/en/multiple-headsets-same-video">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="360discoVR">
+<meta property="og:title" content="複数の Quest ヘッドセットで同じ 360° 動画をオフライン再生する方法">
+<meta property="og:description" content="同じ機種の Quest ヘッドセットを複数台、同じ 360° 動画でオフライン運用する方法。expo フォルダーを USB で 1 つコピーし、ゾーンに名前を付け、プレイリストも使えます。同期再生ではありません。">
+<meta property="og:url" content="https://360discovr.com/player/ja/multiple-headsets-same-video">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://360discovr.com/player/img/cover.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="キーウとドニプロ川のパノラマに重なる ART3M VR Player">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Meta Quest 向け ART3M VR Player",
+      "item": "https://360discovr.com/player/ja/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Expo モード",
+      "item": "https://360discovr.com/player/ja/expo"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "複数のヘッドセットで 1 本の動画を再生",
+      "item": "https://360discovr.com/player/ja/multiple-headsets-same-video"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "ART3M で、複数の Quest ヘッドセットに同期して 1 本の動画を再生できますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "いいえ。各ヘッドセットは単独で再生し、視聴者が装着したときに始まります。同期したグループ再生は、別カテゴリーの製品になります。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "多数のヘッドセットをすばやく設定するには？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "まず 1 台を設定し、その Movies/ART3M/expo/ フォルダーを USB で残りのヘッドセットにコピーします。メニュー操作もネットワークも不要です。コピーしたあとは、各ヘッドセットの zone.txt にあるゾーン名だけを変更してください。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ヘッドセットに Wi-Fi は必要ですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "いいえ。Expo は、ヘッドセット内に保存したファイルでオフライン動作します。ネットワークが必要なのは、ライブ配信のときだけです。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "複数の動画を順番に再生できますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。expo/zone.txt に mode=playlist という行を追加すると、ファイルが順番に再生されます。再生できないファイルはスキップされます。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "複数の Quest ヘッドセットで同じ 360° 動画をオフライン再生する方法",
+  "description": "同じ機種の Quest ヘッドセットを複数台、同じ 360° 動画でオフライン運用する方法。expo フォルダーを USB で 1 つコピーし、ゾーンに名前を付け、プレイリストも使えます。同期再生ではありません。",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "最初のヘッドセットを設定する",
+      "text": "ART3M VR Player をインストールして Expo を解放し、USB で動画を Movies/ART3M/expo/ にコピーします。Expo を開いて、Stand check で確認してください。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "zone.txt を追加する",
+      "text": "同じフォルダーに expo/zone.txt を作成します。1 行目はゾーン名で、運営者メニューに表示されます。スタッフがヘッドセットを見分けられるよう、「ホール 1、ブース 3」のように、ヘッドセットごとに別の名前を付けてください。フォルダーに複数のファイルがあり、順番に再生したい場合は、mode=playlist という行を追加します。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "ほかのすべてのヘッドセットにフォルダーをコピーする",
+      "text": "完成した expo フォルダーを、USB で同じ機種の各ヘッドセットの Movies/ART3M/expo/ にコピーします。メニュー操作もネットワークも不要で、expo フォルダーにファイルが入ったヘッドセットは自動的に Expo で起動します。コピーしたあとは、各ヘッドセットの zone.txt だけを変更してください。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "各ヘッドセットで Stand check を実行する",
+      "text": "各ヘッドセットが自身のファイル、バッテリー、空き容量を確認し、「Stand ready」「Ready with remarks」「Fix before visitors」のいずれかを表示します。PIN と新しい視聴者の設定も、台ごとに確認してください。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "コンテンツも同じ方法で更新する",
+      "text": "動画を変更するには、各ヘッドセットの expo フォルダー内のファイルを入れ替え、もう一度 Stand check を実行します。フォルダーを空にするか削除すると、ヘッドセットは通常モードに戻ります。"
+    }
+  ]
+}
+</script>
+<link rel="icon" href="/assets/frame-mark.png" type="image/png" sizes="64x64">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="/player/guides.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="/player/ja/" aria-label="ART3M VR Player">
+        <svg viewBox="0 0 108 82" aria-hidden="true"><path d="M36 8 L90 41 L36 74 Z" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.30)" stroke-width="1.5" stroke-linejoin="round"/><path d="M24 8 L78 41 L24 74 Z" fill="rgba(255,84,46,.38)" stroke="rgba(255,138,100,.65)" stroke-width="1.5" stroke-linejoin="round"/><path d="M12 8 L66 41 L12 74 Z" fill="rgba(255,255,255,.94)" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        <div class="word">ART<b>3</b>M<small>VR PLAYER</small></div>
+      </a>
+      <nav class="lang" aria-label="ナビゲーション"><a href="/index_en">360discoVR ↗</a><a href="/player/ja/">ART3M VR Player</a><a href="/player/ja/expo">Expo モード</a><a href="/player/en/compare">比較</a><!--i18n-langs--><a href="/player/en/multiple-headsets-same-video" hreflang="en" lang="en">EN</a><a href="/player/de/multiple-headsets-same-video" hreflang="de" lang="de">DE</a><a href="/player/fr/multiple-headsets-same-video" hreflang="fr" lang="fr">FR</a><a href="/player/es/multiple-headsets-same-video" hreflang="es" lang="es">ES</a><a href="/player/pt-br/multiple-headsets-same-video" hreflang="pt-BR" lang="pt-BR">PT</a><a href="/player/ja/multiple-headsets-same-video" hreflang="ja" lang="ja" aria-current="true">日本語</a><a href="/player/zh/multiple-headsets-same-video" hreflang="zh-Hans" lang="zh-Hans">中文</a></nav>
+    </div>
+    <h1 class="title">複数の Quest ヘッドセットで同じ 360° 動画をオフライン再生する方法</h1>
+    <p class="lead">1 台のヘッドセットを設定し、その Expo フォルダーを USB で残りにコピーして、それぞれにゾーン名を付ければ完了です。このガイドでは、この構成でできないことも明記しています。ヘッドセット同士は同期しません。</p>
+    <p class="checked">確認：2026年12月</p>
+    <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Meta Horizon Store で入手</a><a class="btn" href="/player/ja/expo">Expo モードについて</a></div>
+  </div>
+</header>
+
+<main>
+<section id="summary"><div class="wrap">
+  <span class="eyebrow">Expo モード</span>
+  <h2>結論から</h2>
+  <div class="prose"><p>すべてのヘッドセットの <code>Movies/ART3M/expo/</code> に、同じ動画を入れます。ファイルが 1 つなら 1 本の動画のシームレスなループ、複数ならタイル表示で、zone.txt に <code>mode=playlist</code> と書けばプレイリストになります。各ヘッドセットは、オフラインで単独で再生します。</p></div><div class="callout"><h3>同期再生ではありません</h3><p>ヘッドセット間の再生は同期されません。各ヘッドセットは、視聴者が装着したときに始まり、あるヘッドセットで新しい視聴者が始めても、ほかのヘッドセットには影響しません。全員に同じ瞬間を一緒に見せたい場合は、別カテゴリーの製品が必要です。Meta ストアに並んでいるような、タブレットや PC から制御する同期型のグループ再生プレーヤーがそれにあたります。ガイド付きのグループセッションには、そうした製品が向いています。Expo は、来場者が出入りするブース向けです。</p></div>
+</div></section>
+<section id="steps"><div class="wrap">
+  <span class="eyebrow">セットアップ</span>
+  <h2>ステップごとの手順</h2>
+  <ol class="steps"><li><h3>最初のヘッドセットを設定する</h3><p>ART3M VR Player をインストールして Expo を解放し、USB で動画を Movies/ART3M/expo/ にコピーします。Expo を開いて、Stand check で確認してください。</p></li>
+<li><h3>zone.txt を追加する</h3><p>同じフォルダーに expo/zone.txt を作成します。1 行目はゾーン名で、運営者メニューに表示されます。スタッフがヘッドセットを見分けられるよう、「ホール 1、ブース 3」のように、ヘッドセットごとに別の名前を付けてください。フォルダーに複数のファイルがあり、順番に再生したい場合は、mode=playlist という行を追加します。</p></li>
+<li><h3>ほかのすべてのヘッドセットにフォルダーをコピーする</h3><p>完成した expo フォルダーを、USB で同じ機種の各ヘッドセットの Movies/ART3M/expo/ にコピーします。メニュー操作もネットワークも不要で、expo フォルダーにファイルが入ったヘッドセットは自動的に Expo で起動します。コピーしたあとは、各ヘッドセットの zone.txt だけを変更してください。</p></li>
+<li><h3>各ヘッドセットで Stand check を実行する</h3><p>各ヘッドセットが自身のファイル、バッテリー、空き容量を確認し、「Stand ready」「Ready with remarks」「Fix before visitors」のいずれかを表示します。PIN と新しい視聴者の設定も、台ごとに確認してください。</p></li>
+<li><h3>コンテンツも同じ方法で更新する</h3><p>動画を変更するには、各ヘッドセットの expo フォルダー内のファイルを入れ替え、もう一度 Stand check を実行します。フォルダーを空にするか削除すると、ヘッドセットは通常モードに戻ります。</p></li></ol>
+</div></section>
+<section id="content"><div class="wrap">
+  <h2>コンテンツを届けるその他の方法</h2>
+  <div class="prose"><p>数台なら、USB ケーブルでのコピーがいちばん手早い方法です。USB ドライブや SD ドライブも使えます。Windows や Mac の共有フォルダーを Wi-Fi 経由（SMB2/3）で使うと、視聴することも、ヘッドセットにダウンロードすることもできます。2.4 GHz のネットワークで 4K〜8K のファイルを扱う場合は、ダウンロードをご利用ください。多数の拠点や遠隔での更新については、<a href="/player/ja/expo-vs-mdm">Expo と ManageXR・ArborXR の違い</a>をご覧ください。</p></div>
+  <p>アプリのインターフェースは英語とウクライナ語です。Expo では来場者にメニューは表示されません。</p>
+</div></section>
+<section id="limits"><div class="wrap">
+  <h2>制限事項</h2>
+  <ul class="lead-list"><li>ヘッドセット間の同期再生はできません。</li><li>可能であれば同じ機種のヘッドセットをそろえると、同じファイルがどの台でも Stand check を通ります。Quest 2、Pro、3、3S はデコードできる形式が異なり、たとえば 4K を超える H.264 は Quest 3 でのみ再生できます。</li><li>再起動後の自動起動と完全なロックには、デバイス管理サービスが必要です。</li><li>フォルダーは各ヘッドセットに個別にコピーする必要があります。MDM がなければ、一括配信はできません。</li></ul>
+</div></section>
+
+
+<section id="faq"><div class="wrap">
+  <span class="eyebrow">FAQ</span>
+  <h2>よくあるご質問</h2>
+  <div class="faqs"><details class="faq"><summary>ART3M で、複数の Quest ヘッドセットに同期して 1 本の動画を再生できますか？</summary><p>いいえ。各ヘッドセットは単独で再生し、視聴者が装着したときに始まります。同期したグループ再生は、別カテゴリーの製品になります。</p></details>
+<details class="faq"><summary>多数のヘッドセットをすばやく設定するには？</summary><p>まず 1 台を設定し、その Movies/ART3M/expo/ フォルダーを USB で残りのヘッドセットにコピーします。メニュー操作もネットワークも不要です。コピーしたあとは、各ヘッドセットの zone.txt にあるゾーン名だけを変更してください。</p></details>
+<details class="faq"><summary>ヘッドセットに Wi-Fi は必要ですか？</summary><p>いいえ。Expo は、ヘッドセット内に保存したファイルでオフライン動作します。ネットワークが必要なのは、ライブ配信のときだけです。</p></details>
+<details class="faq"><summary>複数の動画を順番に再生できますか？</summary><p>はい。expo/zone.txt に mode=playlist という行を追加すると、ファイルが順番に再生されます。再生できないファイルはスキップされます。</p></details></div>
+</div></section>
+
+<section id="more"><div class="wrap">
+  <h2>関連ページ</h2>
+  <div class="related"><a href="/player/ja/expo">Expo モード</a><a href="/player/ja/vr-for-museums">ミュージアム向け VR</a><a href="/player/ja/vr-for-exhibitions">展示会向け VR</a><a href="/player/ja/vr-for-real-estate-and-tourism">不動産・観光向け VR</a><a href="/player/ja/vr-for-education">教育向け VR</a><a href="/player/ja/quest-kiosk-setup">Quest キオスク設定ガイド</a><a href="/player/ja/keep-visitors-in-video">来場者を動画の中にとどめる</a><a href="/player/ja/expo-vs-mdm">Expo と ManageXR・ArborXR</a><a href="/player/en/projects">VR ゾーンのプロジェクト</a><a href="/player/ja/expo-one-pager">Expo 1 枚資料</a></div>
+  <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Meta Horizon Store で入手</a><a class="btn" href="/player/ja/expo">Expo モードについて</a></div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h3 style="color:var(--fg)">お問い合わせ</h3>
+  <p>Expo モードについてのご質問：<a class="mail" href="mailto:artemkysliakov@gmail.com">artemkysliakov@gmail.com</a></p>
+  <p class="footnav"><a href="/player/ja/">ART3M VR Player</a><a href="/player/ja/expo">Expo モード</a><a href="/player/en/compare">Quest 向け 360° プレーヤーの比較</a><a href="/player/en/privacy">プライバシーポリシー</a><a href="/index_en">360discovr.com</a></p>
+  <p>製品名は各所有者の商標です。ART3M VR Player は 360discoVR が開発しています。</p>
+</div></footer>
+</body>
+</html>
