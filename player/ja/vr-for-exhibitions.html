@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>展示会・トレードショー向け VR ヘッドセット：Quest キオスク</title>
+<meta name="description" content="Meta Quest をトレードショーやイベントのブースで運用。タイル、ループ再生、プレイリスト、ライブ配信に対応し、来場者ごとに最初から再生。フォルダーを 1 つコピーするだけで全台に展開できます。">
+<link rel="canonical" href="https://360discovr.com/player/ja/vr-for-exhibitions">
+<link rel="alternate" hreflang="en" href="https://360discovr.com/player/en/vr-for-exhibitions">
+<link rel="alternate" hreflang="de" href="https://360discovr.com/player/de/vr-for-exhibitions">
+<link rel="alternate" hreflang="fr" href="https://360discovr.com/player/fr/vr-for-exhibitions">
+<link rel="alternate" hreflang="es" href="https://360discovr.com/player/es/vr-for-exhibitions">
+<link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/player/pt-br/vr-for-exhibitions">
+<link rel="alternate" hreflang="ja" href="https://360discovr.com/player/ja/vr-for-exhibitions">
+<link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/player/zh/vr-for-exhibitions">
+<link rel="alternate" hreflang="x-default" href="https://360discovr.com/player/en/vr-for-exhibitions">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="360discoVR">
+<meta property="og:title" content="展示会・トレードショー向け VR ヘッドセット：Quest キオスク">
+<meta property="og:description" content="Meta Quest をトレードショーやイベントのブースで運用。タイル、ループ再生、プレイリスト、ライブ配信に対応し、来場者ごとに最初から再生。フォルダーを 1 つコピーするだけで全台に展開できます。">
+<meta property="og:url" content="https://360discovr.com/player/ja/vr-for-exhibitions">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://360discovr.com/player/img/cover.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="キーウとドニプロ川のパノラマに重なる ART3M VR Player">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Meta Quest 向け ART3M VR Player",
+      "item": "https://360discovr.com/player/ja/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Expo キオスクモード",
+      "item": "https://360discovr.com/player/ja/expo"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "展示会向け VR",
+      "item": "https://360discovr.com/player/ja/vr-for-exhibitions"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Meta Quest をトレードショーのブースで無人運用できますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "近くに運営者がいる状態であれば運用できます。Expo はクリーンな画面を表示し、新しい視聴者ごとに動画を最初から再生できますが、Meta ボタンは通常のアプリではブロックできないため、スタッフが近くにいることをおすすめします。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "イベント用に 10 台のヘッドセットを準備するには？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "まず 1 台を設定し、その Movies/ART3M/expo フォルダーを USB で残りの 9 台にコピーします。メニュー操作もネットワークも不要です。zone.txt で各ブースに名前を付け、各ヘッドセットで Stand check を実行してください。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "イベントのライブ配信を表示できますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。Expo は RTMP、RTSP、HLS、DASH、WebRTC/WHEP の配信を再生でき、配信が始まるまでは「The stream will start soon」と表示されます。Wi-Fi 経由で、30 fps の HD（1920x960）配信が安定して再生できることを確認済みです。開場前に会場の Wi-Fi をテストしてください。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "来場者の行列には、どのように対応しますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ヘッドセットを着けたときの動作を「動画を最初から」に設定します。新しい来場者は毎回冒頭から見ることができ、一定の秒数置かれたままのヘッドセットも、新しい視聴者として扱われます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "会場が騒がしくて映像の音が聞こえない場合は？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ファイルに埋め込んだ字幕、または .srt や .vtt の字幕ファイルを動画に追加すると、音がなくても内容が伝わります。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "すべてのヘッドセットを同期して再生できますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "いいえ。ヘッドセット間の再生は同期されません。同期したグループ再生は、タブレットや PC からプレーヤーを制御する、別カテゴリーの製品になります。"
+      }
+    }
+  ]
+}
+</script>
+<link rel="icon" href="/assets/frame-mark.png" type="image/png" sizes="64x64">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="/player/expo.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="/player/ja/" aria-label="ART3M VR Player">
+        <svg viewBox="0 0 108 82" aria-hidden="true"><path d="M36 8 L90 41 L36 74 Z" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.30)" stroke-width="1.5" stroke-linejoin="round"/><path d="M24 8 L78 41 L24 74 Z" fill="rgba(255,84,46,.38)" stroke="rgba(255,138,100,.65)" stroke-width="1.5" stroke-linejoin="round"/><path d="M12 8 L66 41 L12 74 Z" fill="rgba(255,255,255,.94)" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        <div class="word">ART<b>3</b>M<small>VR PLAYER</small></div>
+      </a>
+      <nav class="lang" aria-label="ナビゲーション"><a href="/index_en">360discoVR ↗</a><a href="/player/ja/">ART3M VR Player</a><a href="/player/en/compare">比較</a><a href="/player/ja/expo">Expo モード</a><!--i18n-langs--><a href="/player/en/vr-for-exhibitions" hreflang="en" lang="en">EN</a><a href="/player/de/vr-for-exhibitions" hreflang="de" lang="de">DE</a><a href="/player/fr/vr-for-exhibitions" hreflang="fr" lang="fr">FR</a><a href="/player/es/vr-for-exhibitions" hreflang="es" lang="es">ES</a><a href="/player/pt-br/vr-for-exhibitions" hreflang="pt-BR" lang="pt-BR">PT</a><a href="/player/ja/vr-for-exhibitions" hreflang="ja" lang="ja" aria-current="true">日本語</a><a href="/player/zh/vr-for-exhibitions" hreflang="zh-Hans" lang="zh-Hans">中文</a></nav>
+    </div>
+    <h1 class="title">展示会・トレードショー・イベント向け VR ヘッドセット</h1>
+    <p class="lead">ブースには行列があり、運営者は 1 人、来場者 1 人あたりの時間はわずか数分。ART3M VR Player の Expo モードは、Meta Quest の 1 台 1 台を自走する 360° ステーションに変えます。次の人は必ず最初から始まり、運営者は終了ジェスチャーと任意の PIN で主導権を保ち、10 台のヘッドセットもフォルダーを 1 つコピーするだけで準備できます。</p>
+    <p class="checked">Meta Quest 2、Pro、3、3S 対応 · 確認：2026年12月</p>
+    <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Meta Horizon Store で入手</a><a class="btn" href="/player/ja/expo">Expo モードの詳細</a></div>
+  </div>
+</header>
+
+<main>
+
+<section id="problem"><div class="wrap">
+  <span class="eyebrow">課題</span>
+  <h2>忙しいブースに、メニュー操作の時間はありません</h2>
+  <div class="prose">
+    <p>トレードショーやカンファレンス、ブランドのブースでは、来場者が途切れなく訪れます。一人ひとりがメニューから映像を探していたら行列は伸び、ヘッドセットも想定外の状態になってしまいます。運営者に必要なのは、ヘッドセットを渡した瞬間に、次の人のための準備が整っていることです。</p>
+  </div>
+</div></section>
+
+<section id="solution"><div class="wrap">
+  <span class="eyebrow">Expo の解決策</span>
+  <h2>ブースで Expo ができること</h2>
+  <div class="cards">
+    <article class="card"><h3>ブースのメニューとしてのタイル</h3><p>選んだ動画だけをサムネイルで選択。再生が終わると、視聴者はタイル画面に戻ります。</p></article>
+    <article class="card"><h3>プレイリストまたはループ</h3><p>プレイリストは順番に再生し、再生できないファイルはスキップします。1 本の動画はシームレスにループ再生します。</p></article>
+    <article class="card"><h3>ライブ配信</h3><p>ライブ配信するイベントには、RTMP、RTSP、HLS、DASH、WebRTC/WHEP に対応します。</p></article>
+    <article class="card"><h3>来場者ごとに最初から</h3><p>装着時に「Video from start」、またはヘッドセットが N 秒間置かれたままのときにリセットします。</p></article>
+    <article class="card"><h3>運営者によるコントロール</h3><p>左の Menu ボタンを 2.5 秒長押しするか、床または天井を見て終了し、必要に応じて PIN を入力します。バッテリー残量は運営者メニューに表示されます。</p></article>
+    <article class="card"><h3>フォルダー 1 つで複数台に展開</h3><p><code>Movies/ART3M/expo/</code> を USB で各ヘッドセットにコピーするだけ。メニュー操作もネットワークも不要です。</p></article>
+  </div>
+  <div class="shots"><figure class="shot"><img src="/player/img/picker_en.jpg" alt="動画 12 本、写真、ライブ配信のサムネイルが並ぶ Tiles のコンテンツ画面。キオスク用に 2 つにチェックが入っている" loading="lazy" width="1600" height="1000"><figcaption>ブースのコンテンツをサムネイルで選びます。</figcaption></figure><figure class="shot"><img src="/player/img/operator_en.jpg" alt="Continue、To the menu（ライブラリ）、Settings、Quit app の各ボタンとバッテリー残量が表示された運営者メニュー" loading="lazy" width="1600" height="1000"><figcaption>運営者メニュー：開けるのは運営者だけです。</figcaption></figure></div>
+</div></section>
+
+<section id="setup"><div class="wrap">
+  <span class="eyebrow">おすすめの設定</span>
+  <h2>行列ができるブースのための設定</h2>
+  <ol class="lead-list">
+    <li><strong>シナリオ：</strong>来場者が数本から選ぶなら「Tiles」、ショーリールを 1 つ流すなら「Playlist」または「One video」、配信なら「Live stream」。</li>
+    <li><strong>新しい視聴者：</strong>ヘッドセットを着けたときは「video from start」。</li>
+    <li><strong>PIN：</strong>開場前に設定してください。未設定のまま Start Expo を押すと警告が出ます。</li>
+    <li><strong>フォルダーをコピー：</strong>1 台を設定したら <code>expo</code> フォルダーを残りにコピーし、<code>zone.txt</code> で各ブースに名前を付けます。</li>
+    <li><strong>Stand check：</strong>開場前に、すべてのヘッドセットで実行します。</li>
+  </ol>
+  <p>あわせて、<a href="/player/ja/multiple-headsets-same-video">複数のヘッドセットで同じ動画を再生</a>と<a href="/player/ja/keep-visitors-in-video">来場者を動画の中にとどめる</a>もご覧ください。</p>
+  <p>アプリのインターフェースは英語とウクライナ語です。Expo では来場者にメニューは表示されません。</p>
+</div></section>
+
+<section id="tips"><div class="wrap">
+  <span class="eyebrow">運用のヒント</span>
+  <h2>イベントの前と最中に</h2>
+  <ul class="lead-list">
+    <li><strong>滞在時間は短い：</strong>多くの来場者がブースに立ち寄るのは数分程度（一般的な傾向）です。短い動画を 1 本、シームレスなループで流し、メニューは省きましょう。</li>
+    <li><strong>行列：</strong>ヘッドセットを着けたときは「動画を最初から」に設定すると、誰もメニューを操作しなくても、新しい人は毎回冒頭から見られます。</li>
+    <li><strong>騒がしい会場：</strong>人が多いフロアでは音が聞き取りにくいため（一般的な傾向）、埋め込みまたは .srt、.vtt ファイルの字幕を動画に追加しましょう。</li>
+    <li><strong>混雑した Wi-Fi：</strong>コンテンツはヘッドセット内に保存しておくのがおすすめです。ライブ配信は、開場前に現地でテストしてください。</li>
+    <li><strong>運営者：</strong>来場者が Meta ボタンを押す可能性があるため、スタッフはすべてのヘッドセットの手の届く範囲に配置しましょう。ヘッドセットはローテーションして、セッションの合間に充電します（一般的な運用）。バッテリー残量は運営者メニューで確認できます。</li>
+    <li>すぐに交換できるよう、コンテンツフォルダーのコピーを USB ドライブに保管しておきましょう。</li>
+  </ul>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <span class="eyebrow">実績</span>
+  <h2>ART3M のチームは、2015年から展覧会向けの VR ゾーンを手がけてきました</h2>
+  <p class="note">以下は 360discoVR チームのプロジェクトです。これらで ART3M VR Player が使われたという記載はありません。来場者数やヘッドセット台数の数字は公表していません。</p>
+  <div class="proj">
+    <article class="card"><figure class="shot"><img src="/timeline/img/vrazarium-01.jpg" alt="棚の切り欠きに VR ヘッドセットが並ぶ黄色いコンテナ。Vrazarium の展示ブース" loading="lazy" width="960" height="720"><figcaption>Vrazarium by Smile、2021年</figcaption></figure><p>チームは、インタラクティブ展の VR ゾーン向けコンテンツを制作しました（コンセプトと展示構成はエージェンシー Gres Todorchuk）。</p></article>
+    <article class="card"><figure class="shot"><img src="/timeline/img/ukraine-wow-2025-01.jpg" alt="Ukraine WOW 2025 のための 360° 撮影から、2 つの小さな湖がある山の谷" loading="lazy" width="960" height="720"><figcaption>Ukraine WOW、2025年</figcaption></figure><p>チームは、展覧会の VR ゾーンのために、ドラホブラートとバコタを 360° で撮影しました。</p></article>
+  </div>
+  <p>チームはこのほか、2016年にキーウで開かれた iForum で、Samsung とともに Gear VR ヘッドセットで 360° 動画を上映しました。詳しくは<a href="/player/en/projects">プロジェクトのページ</a>をご覧ください。</p>
+</div></section>
+
+<section id="limits"><div class="wrap">
+  <div class="limits">
+    <h2>制限事項</h2>
+    <p>Meta ボタンはどのアプリでもブロックできないため、来場者がアプリを終了できる可能性は残ります。詳しくは<a href="/player/ja/keep-visitors-in-video">Expo でロックできること、できないこと</a>をご覧ください。完全にロックしたい場合は、ManageXR や ArborXR を組み合わせ、ART3M をロック対象のアプリとして使います。<a href="/player/ja/expo-vs-mdm">Expo と ManageXR・ArborXR の違い</a>もあわせてご覧ください。</p>
+  </div>
+</div></section>
+
+
+<section id="faq"><div class="wrap">
+  <span class="eyebrow">FAQ</span>
+  <h2>よくあるご質問</h2>
+  <div class="faqs"><details class="faq"><summary>Meta Quest をトレードショーのブースで無人運用できますか？</summary><p>近くに運営者がいる状態であれば運用できます。Expo はクリーンな画面を表示し、新しい視聴者ごとに動画を最初から再生できますが、Meta ボタンは通常のアプリではブロックできないため、スタッフが近くにいることをおすすめします。</p></details>
+<details class="faq"><summary>イベント用に 10 台のヘッドセットを準備するには？</summary><p>まず 1 台を設定し、その Movies/ART3M/expo フォルダーを USB で残りの 9 台にコピーします。メニュー操作もネットワークも不要です。zone.txt で各ブースに名前を付け、各ヘッドセットで Stand check を実行してください。</p></details>
+<details class="faq"><summary>イベントのライブ配信を表示できますか？</summary><p>はい。Expo は RTMP、RTSP、HLS、DASH、WebRTC/WHEP の配信を再生でき、配信が始まるまでは「The stream will start soon」と表示されます。Wi-Fi 経由で、30 fps の HD（1920x960）配信が安定して再生できることを確認済みです。開場前に会場の Wi-Fi をテストしてください。</p></details>
+<details class="faq"><summary>来場者の行列には、どのように対応しますか？</summary><p>ヘッドセットを着けたときの動作を「動画を最初から」に設定します。新しい来場者は毎回冒頭から見ることができ、一定の秒数置かれたままのヘッドセットも、新しい視聴者として扱われます。</p></details>
+<details class="faq"><summary>会場が騒がしくて映像の音が聞こえない場合は？</summary><p>ファイルに埋め込んだ字幕、または .srt や .vtt の字幕ファイルを動画に追加すると、音がなくても内容が伝わります。</p></details>
+<details class="faq"><summary>すべてのヘッドセットを同期して再生できますか？</summary><p>いいえ。ヘッドセット間の再生は同期されません。同期したグループ再生は、タブレットや PC からプレーヤーを制御する、別カテゴリーの製品になります。</p></details></div>
+</div></section>
+
+<section id="more"><div class="wrap">
+  <h2>関連ページ</h2>
+  <div class="related"><a href="/player/ja/expo">Expo モード</a><a href="/player/ja/vr-for-museums">ミュージアム向け VR</a><a href="/player/ja/vr-for-real-estate-and-tourism">不動産・観光向け VR</a><a href="/player/ja/vr-for-education">教育向け VR</a><a href="/player/ja/quest-kiosk-setup">Quest キオスク設定ガイド</a><a href="/player/ja/multiple-headsets-same-video">複数のヘッドセットで同じ動画を再生</a><a href="/player/ja/keep-visitors-in-video">来場者を動画の中にとどめる</a><a href="/player/ja/expo-vs-mdm">Expo と ManageXR・ArborXR</a><a href="/player/en/projects">VR ゾーンのプロジェクト</a><a href="/player/ja/expo-one-pager">Expo 1 枚資料</a></div>
+  <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Meta Horizon Store で入手</a><a class="btn" href="/player/ja/">ART3M VR Player について</a></div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h3 style="color:var(--fg)">お問い合わせ</h3>
+  <p><a href="/index_en#contact">360discoVR へのお問い合わせ</a> · <a href="https://www.instagram.com/360discovr/" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/360discovr" rel="noopener">Facebook</a></p>
+  <p class="footnav"><a href="/player/ja/">ART3M VR Player</a><a href="/player/ja/expo">Expo キオスクモード</a><a href="/player/en/compare">Quest 向け 360° プレーヤーの比較</a><a href="/player/en/privacy">プライバシーポリシー</a><a href="/index_en">360discovr.com</a></p>
+  <p>製品名は各所有者の商標です。ART3M VR Player は 360discoVR が開発しています。</p>
+</div></footer>
+</body>
+</html>

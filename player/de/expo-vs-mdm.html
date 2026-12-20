@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ART3M Expo vs. ManageXR und ArborXR: Brauchen Sie ein MDM?</title>
+<meta name="description" content="ART3M Expo ist ein Quest-Kiosk auf App-Ebene; ManageXR und ArborXR sind Dienste zur Geräteverwaltung. Vergleich von Kiosk-Sperre, Autostart, Fernverteilung und Preismodell.">
+<link rel="canonical" href="https://360discovr.com/player/de/expo-vs-mdm">
+<link rel="alternate" hreflang="en" href="https://360discovr.com/player/en/expo-vs-mdm">
+<link rel="alternate" hreflang="de" href="https://360discovr.com/player/de/expo-vs-mdm">
+<link rel="alternate" hreflang="fr" href="https://360discovr.com/player/fr/expo-vs-mdm">
+<link rel="alternate" hreflang="es" href="https://360discovr.com/player/es/expo-vs-mdm">
+<link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/player/pt-br/expo-vs-mdm">
+<link rel="alternate" hreflang="ja" href="https://360discovr.com/player/ja/expo-vs-mdm">
+<link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/player/zh/expo-vs-mdm">
+<link rel="alternate" hreflang="x-default" href="https://360discovr.com/player/en/expo-vs-mdm">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="360discoVR">
+<meta property="og:title" content="ART3M Expo vs. ManageXR und ArborXR: Brauchen Sie ein MDM?">
+<meta property="og:description" content="ART3M Expo ist ein Quest-Kiosk auf App-Ebene; ManageXR und ArborXR sind Dienste zur Geräteverwaltung. Vergleich von Kiosk-Sperre, Autostart, Fernverteilung und Preismodell.">
+<meta property="og:url" content="https://360discovr.com/player/de/expo-vs-mdm">
+<meta property="og:locale" content="de_DE">
+<meta property="og:image" content="https://360discovr.com/player/img/cover.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="ART3M VR Player über einem Panorama von Kiew und dem Dnipro">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ART3M VR Player für Meta Quest",
+      "item": "https://360discovr.com/player/de/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Expo-Modus",
+      "item": "https://360discovr.com/player/de/expo"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Expo vs. MDM",
+      "item": "https://360discovr.com/player/de/expo-vs-mdm"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Brauche ich ManageXR oder ArborXR, um ART3M Expo zu betreiben?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nein. Expo funktioniert eigenständig, ohne Konto und ohne Cloud. Ergänzen Sie ein MDM, wenn Sie eine harte Sperre, Autostart nach einem Neustart, viele Standorte oder Inhalts-Updates aus der Ferne brauchen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kann ich ART3M Expo zusammen mit einem MDM nutzen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja. ART3M kann die App sein, auf die das MDM die Brille sperrt. Expo kümmert sich dann um das Besuchererlebnis und das MDM um das Gerät."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie ist Expo im Vergleich zu einem MDM bepreist?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Expo ist ein einmaliger In-App-Kauf, der Pro und Expo gemeinsam freischaltet. ManageXR und ArborXR werden pro Gerät und Monat bezahlt. Aktuelle Preise finden Sie auf deren Preisseiten."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kann man die Meta Horizon Managed Services noch kaufen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Laut der Seite von Meta werden sie nicht mehr an Neukunden verkauft. Bestandskunden werden bis zum 4. Januar 2030 unterstützt."
+      }
+    }
+  ]
+}
+</script>
+<link rel="icon" href="/assets/frame-mark.png" type="image/png" sizes="64x64">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="/player/guides.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="/player/de/" aria-label="ART3M VR Player">
+        <svg viewBox="0 0 108 82" aria-hidden="true"><path d="M36 8 L90 41 L36 74 Z" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.30)" stroke-width="1.5" stroke-linejoin="round"/><path d="M24 8 L78 41 L24 74 Z" fill="rgba(255,84,46,.38)" stroke="rgba(255,138,100,.65)" stroke-width="1.5" stroke-linejoin="round"/><path d="M12 8 L66 41 L12 74 Z" fill="rgba(255,255,255,.94)" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        <div class="word">ART<b>3</b>M<small>VR PLAYER</small></div>
+      </a>
+      <nav class="lang" aria-label="Navigation"><a href="/index_en">360discoVR ↗</a><a href="/player/de/">ART3M VR Player</a><a href="/player/de/expo">Expo-Modus</a><a href="/player/en/compare">Vergleich</a><!--i18n-langs--><a href="/player/en/expo-vs-mdm" hreflang="en" lang="en">EN</a><a href="/player/de/expo-vs-mdm" hreflang="de" lang="de" aria-current="true">DE</a><a href="/player/fr/expo-vs-mdm" hreflang="fr" lang="fr">FR</a><a href="/player/es/expo-vs-mdm" hreflang="es" lang="es">ES</a><a href="/player/pt-br/expo-vs-mdm" hreflang="pt-BR" lang="pt-BR">PT</a><a href="/player/ja/expo-vs-mdm" hreflang="ja" lang="ja">日本語</a><a href="/player/zh/expo-vs-mdm" hreflang="zh-Hans" lang="zh-Hans">中文</a></nav>
+    </div>
+    <h1 class="title">ART3M Expo vs. ManageXR und ArborXR: Brauchen Sie ein MDM?</h1>
+    <p class="lead">ART3M Expo, ManageXR und ArborXR lösen unterschiedliche Teile derselben Aufgabe. Diese Seite vergleicht, was jede Lösung leistet, wann Expo allein genügt und wann sich ein Dienst zur Geräteverwaltung lohnt.</p>
+    <p class="checked">Geprüft: Dezember 2026 · Quellen sind die unten aufgeführten offiziellen Seiten</p>
+    <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Im Meta Horizon Store holen</a><a class="btn" href="/player/de/expo">Über den Expo-Modus</a></div>
+  </div>
+</header>
+
+<main>
+<section id="short"><div class="wrap">
+  <span class="eyebrow">Überblick</span>
+  <h2>Die kurze Antwort</h2>
+  <div class="prose"><p>Sie ergänzen sich, sie konkurrieren nicht. ART3M Expo ist ein Kiosk auf App-Ebene: Er bestimmt, was ein Besucher sieht und wie der Betreuer aussteigt. ManageXR und ArborXR sind Dienste zur Geräteverwaltung (MDM): Sie verwalten Brillen und können sie auf eine App sperren. Sie können Expo allein einsetzen oder Expo als die App, auf die ein MDM sperrt.</p>
+  <p>Die App-Oberfläche gibt es auf Englisch und Ukrainisch.</p></div>
+</div></section>
+<section id="table"><div class="wrap">
+  <h2>Was jede Lösung leistet</h2>
+  <div class="tablebox"><table class="spec cmp">
+<thead><tr><th scope="col">Funktion</th><th scope="col" class="us">ART3M Expo</th><th scope="col">ManageXR</th><th scope="col">ArborXR</th></tr></thead>
+<tbody>
+<tr><th scope="row">Kiosk in der App (sauberes Bild, Ausstieg für den Betreuer)</th><td class="us">Ja, mit optionaler PIN</td><td>Der Kiosk-Modus sperrt die Brille auf eine App (laut Seite des Anbieters)</td><td>Der Kiosk-Modus sperrt die Brille auf eine App (laut Seite des Anbieters)</td></tr>
+<tr><th scope="row">Blockiert das Systemmenü</th><td class="us">Nein. Die Meta-Taste und die Handgeste mit Handfläche und Pinch kann eine gewöhnliche App nicht blockieren</td><td>Beim Anbieter nachfragen</td><td>Beim Anbieter nachfragen</td></tr>
+<tr><th scope="row">Autostart nach einem Neustart</th><td class="us">Nein, die Rückkehr erfolgt manuell</td><td>Beim Anbieter nachfragen</td><td>Beim Anbieter nachfragen</td></tr>
+<tr><th scope="row">Inhalte aus der Ferne verteilen</th><td class="us">Nein. Einen Ordner per USB kopieren oder ein USB-/SD-Laufwerk bzw. eine lokale Freigabe nutzen</td><td>Apps und Dateien aus der Ferne verteilen; Kiosk-Inhalte aus der Ferne austauschen</td><td>Inhaltsverteilung, auch selbst gehostet</td></tr>
+<tr><th scope="row">Analytik</th><td class="us">Nein</td><td>Premium-Tarif</td><td>Höhere Tarife</td></tr>
+<tr><th scope="row">Cloud-Konto nötig</th><td class="us">Kein Konto bei uns, keine Cloud. Der Kauf ist an das Meta-Konto gebunden</td><td>Ja, ein Konto für die Cloud-Konsole</td><td>Ja, ein Cloud-Konto</td></tr>
+<tr><th scope="row">Preismodell</th><td class="us">Einmaliger In-App-Kauf (schaltet Pro und Expo frei)</td><td>Pro Gerät und Monat; 30 Tage kostenlos testen</td><td>Pro Gerät und Monat, jährlich abgerechnet; kostenlose Testphase</td></tr>
+<tr><th scope="row">Funktioniert offline</th><td class="us">Ja; ein Netzwerk nur für Streams</td><td>Nicht angegeben; zur Geräteverwaltung ist ein Cloud-Konto nötig</td><td>Nicht angegeben; zur Geräteverwaltung ist ein Cloud-Konto nötig</td></tr>
+<tr><th scope="row">Brillen</th><td class="us">Meta Quest 2, Pro, 3, 3S</td><td>Viele Brillenmarken</td><td>Quest 3/3S werden über die Managed Services von Meta oder den Shared Mode eingebunden</td></tr>
+</tbody></table></div>
+  <p class="note">Die Spalten zu ManageXR und ArborXR fassen deren offizielle Seiten zusammen (siehe Quellen). Tarife und Funktionen ändern sich; prüfen Sie deren Seiten vor dem Kauf. Wir nennen keine Preise: Sie finden sie auf der Preisseite des jeweiligen Dienstes.</p>
+</div></section>
+<section id="alone"><div class="wrap">
+  <h2>Wann Expo allein genügt</h2>
+  <ul class="lead-list"><li>Einige Brillen an einem Ort.</li><li>Personal vor Ort, das eine Brille wieder auf Kurs bringen kann.</li><li>Kein Internet am Veranstaltungsort oder keines, auf das Sie sich verlassen wollen.</li><li>Sie können Inhalte aktualisieren, indem Sie einen Ordner kopieren.</li></ul>
+</div></section>
+<section id="mdm"><div class="wrap">
+  <h2>Wann Sie ein MDM ergänzen sollten</h2>
+  <ul class="lead-list"><li>Viele Brillen oder viele Standorte.</li><li>Inhalts-Updates aus der Ferne, ohne jede Brille anzufassen.</li><li>Eine harte Sperre der Brille auf eine App. Fragen Sie den Anbieter nach Autostart nach einem Neustart und einem blockierten Systemmenü.</li><li>Unbetreute Stände, an denen niemand von Hand in die App zurückkehren kann.</li></ul><p class="note">Wenn Sie ein MDM ergänzen, kann ART3M Expo weiterhin die App sein, auf die es sperrt. Expo kümmert sich dann um das Besuchererlebnis (sauberes Bild, neuer Zuschauer, Ausstieg für den Betreuer) und das MDM um das Gerät.</p>
+</div></section>
+<section id="meta"><div class="wrap">
+  <h2>Ein Hinweis zu den Meta Horizon Managed Services</h2>
+  <div class="prose"><p>Metas eigene Horizon Managed Services sind laut Seite von Meta nicht mehr für Neukunden erhältlich; Bestandskunden werden bis zum 4. Januar 2030 unterstützt. Wenn Sie damit geplant hatten, schauen Sie sich stattdessen MDM-Dienste von Drittanbietern an.</p></div>
+</div></section>
+<section id="sources"><div class="wrap">
+  <h2>Quellen</h2>
+  <p class="note">Geprüft: Dezember 2026. Geschrieben vom Entwickler des ART3M VR Player; wir sind nicht mit ManageXR oder ArborXR verbunden.</p><ol class="sources"><li><a href="https://www.managexr.com/product/kiosk-mode" rel="noopener nofollow">ManageXR Kiosk-Modus</a> — https://www.managexr.com/product/kiosk-mode</li><li><a href="https://www.managexr.com/pricing/" rel="noopener nofollow">ManageXR-Preise</a> — https://www.managexr.com/pricing/</li><li><a href="https://arborxr.com/pricing" rel="noopener nofollow">ArborXR-Preise</a> — https://arborxr.com/pricing</li><li><a href="https://www.meta.com/meta-for-work/" rel="noopener nofollow">Meta Horizon Managed Services</a> — https://www.meta.com/meta-for-work/</li></ol>
+</div></section>
+
+
+<section id="faq"><div class="wrap">
+  <span class="eyebrow">FAQ</span>
+  <h2>Häufig gestellte Fragen</h2>
+  <div class="faqs"><details class="faq"><summary>Brauche ich ManageXR oder ArborXR, um ART3M Expo zu betreiben?</summary><p>Nein. Expo funktioniert eigenständig, ohne Konto und ohne Cloud. Ergänzen Sie ein MDM, wenn Sie eine harte Sperre, Autostart nach einem Neustart, viele Standorte oder Inhalts-Updates aus der Ferne brauchen.</p></details>
+<details class="faq"><summary>Kann ich ART3M Expo zusammen mit einem MDM nutzen?</summary><p>Ja. ART3M kann die App sein, auf die das MDM die Brille sperrt. Expo kümmert sich dann um das Besuchererlebnis und das MDM um das Gerät.</p></details>
+<details class="faq"><summary>Wie ist Expo im Vergleich zu einem MDM bepreist?</summary><p>Expo ist ein einmaliger In-App-Kauf, der Pro und Expo gemeinsam freischaltet. ManageXR und ArborXR werden pro Gerät und Monat bezahlt. Aktuelle Preise finden Sie auf deren Preisseiten.</p></details>
+<details class="faq"><summary>Kann man die Meta Horizon Managed Services noch kaufen?</summary><p>Laut der Seite von Meta werden sie nicht mehr an Neukunden verkauft. Bestandskunden werden bis zum 4. Januar 2030 unterstützt.</p></details></div>
+</div></section>
+
+<section id="more"><div class="wrap">
+  <h2>Weiterführend</h2>
+  <div class="related"><a href="/player/de/expo">Expo-Modus</a><a href="/player/de/vr-for-museums">VR für Museen</a><a href="/player/de/vr-for-exhibitions">VR für Ausstellungen</a><a href="/player/de/vr-for-real-estate-and-tourism">VR für Immobilien und Tourismus</a><a href="/player/de/vr-for-education">VR für Bildung</a><a href="/player/de/quest-kiosk-setup">Anleitung zur Quest-Kiosk-Einrichtung</a><a href="/player/de/multiple-headsets-same-video">Dasselbe Video auf vielen Brillen</a><a href="/player/de/keep-visitors-in-video">Besucher im Video halten</a><a href="/player/en/projects">VR-Zonen-Projekte</a><a href="/player/de/expo-one-pager">Expo auf einer Seite</a></div>
+  <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Im Meta Horizon Store holen</a><a class="btn" href="/player/de/expo">Über den Expo-Modus</a></div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h3 style="color:var(--fg)">Kontakt</h3>
+  <p>Fragen zum Expo-Modus: <a class="mail" href="mailto:artemkysliakov@gmail.com">artemkysliakov@gmail.com</a></p>
+  <p class="footnav"><a href="/player/de/">ART3M VR Player</a><a href="/player/de/expo">Expo-Modus</a><a href="/player/en/compare">360°-Player für Quest im Vergleich</a><a href="/player/en/privacy">Datenschutzerklärung</a><a href="/index_en">360discovr.com</a></p>
+  <p>Produktnamen sind Marken ihrer jeweiligen Inhaber. ART3M VR Player wird von 360discoVR entwickelt.</p>
+</div></footer>
+</body>
+</html>

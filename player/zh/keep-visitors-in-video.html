@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>让参观者留在 Meta Quest 的视频中</title>
+<meta name="description" content="ART3M Expo 在应用内能锁定什么、普通应用无法屏蔽什么（Meta 键、手掌加捏合手势），以及如何通过设置、工作人员或 MDM 弥补这一缺口。">
+<link rel="canonical" href="https://360discovr.com/player/zh/keep-visitors-in-video">
+<link rel="alternate" hreflang="en" href="https://360discovr.com/player/en/keep-visitors-in-video">
+<link rel="alternate" hreflang="de" href="https://360discovr.com/player/de/keep-visitors-in-video">
+<link rel="alternate" hreflang="fr" href="https://360discovr.com/player/fr/keep-visitors-in-video">
+<link rel="alternate" hreflang="es" href="https://360discovr.com/player/es/keep-visitors-in-video">
+<link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/player/pt-br/keep-visitors-in-video">
+<link rel="alternate" hreflang="ja" href="https://360discovr.com/player/ja/keep-visitors-in-video">
+<link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/player/zh/keep-visitors-in-video">
+<link rel="alternate" hreflang="x-default" href="https://360discovr.com/player/en/keep-visitors-in-video">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="360discoVR">
+<meta property="og:title" content="让参观者留在 Meta Quest 的视频中">
+<meta property="og:description" content="ART3M Expo 在应用内能锁定什么、普通应用无法屏蔽什么（Meta 键、手掌加捏合手势），以及如何通过设置、工作人员或 MDM 弥补这一缺口。">
+<meta property="og:url" content="https://360discovr.com/player/zh/keep-visitors-in-video">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://360discovr.com/player/img/cover.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="ART3M VR Player 叠加在基辅与第聂伯河全景之上">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "适用于 Meta Quest 的 ART3M VR Player",
+      "item": "https://360discovr.com/player/zh/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Expo 模式",
+      "item": "https://360discovr.com/player/zh/expo"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "让参观者留在视频中",
+      "item": "https://360discovr.com/player/zh/keep-visitors-in-video"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Expo 模式下，参观者能退出视频吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "在应用内不能：画面干净，按钮不起作用，手势被忽略，退出仅限操作员。但 Meta 键和 Meta 的手掌加捏合手势，任何普通应用都无法屏蔽。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "能阻止 Meta 手势打开菜单吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "任何普通应用都无法屏蔽它。在头显设置中关闭手势追踪，可减少手势误开系统菜单的情况；Meta 键依然有效。Expo 在应用内也会忽略手势。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "操作员如何退出 Expo？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "按住左手柄的 Menu 键 2.5 秒，或看向地板或天花板。如果设置了 PIN，只需输入一次。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "新观众会看到什么？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "由你选择：从头播放视频、从停下的位置继续（摘下头显时会暂停），或回到起点。Expo 使用头显的接近传感器，并且把静置不动达到设定时间的头显也视为新观众。"
+      }
+    }
+  ]
+}
+</script>
+<link rel="icon" href="/assets/frame-mark.png" type="image/png" sizes="64x64">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="/player/guides.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="/player/zh/" aria-label="ART3M VR Player">
+        <svg viewBox="0 0 108 82" aria-hidden="true"><path d="M36 8 L90 41 L36 74 Z" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.30)" stroke-width="1.5" stroke-linejoin="round"/><path d="M24 8 L78 41 L24 74 Z" fill="rgba(255,84,46,.38)" stroke="rgba(255,138,100,.65)" stroke-width="1.5" stroke-linejoin="round"/><path d="M12 8 L66 41 L12 74 Z" fill="rgba(255,255,255,.94)" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        <div class="word">ART<b>3</b>M<small>VR PLAYER</small></div>
+      </a>
+      <nav class="lang" aria-label="导航"><a href="/index_en">360discoVR ↗</a><a href="/player/zh/">ART3M VR Player</a><a href="/player/zh/expo">Expo 模式</a><a href="/player/en/compare">对比</a><!--i18n-langs--><a href="/player/en/keep-visitors-in-video" hreflang="en" lang="en">EN</a><a href="/player/de/keep-visitors-in-video" hreflang="de" lang="de">DE</a><a href="/player/fr/keep-visitors-in-video" hreflang="fr" lang="fr">FR</a><a href="/player/es/keep-visitors-in-video" hreflang="es" lang="es">ES</a><a href="/player/pt-br/keep-visitors-in-video" hreflang="pt-BR" lang="pt-BR">PT</a><a href="/player/ja/keep-visitors-in-video" hreflang="ja" lang="ja">日本語</a><a href="/player/zh/keep-visitors-in-video" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">中文</a></nav>
+    </div>
+    <h1 class="title">让参观者留在视频中：Expo 能锁定什么，不能锁定什么</h1>
+    <p class="lead">Expo 模式为参观者呈现干净的画面，参观者在应用内无法离开视频。Meta 键和 Meta 手势属于系统，任何普通应用都无法屏蔽。下面说明哪些已覆盖、哪些没有，以及如何弥补这一缺口。</p>
+    <p class="checked">核对时间：2026年12月</p>
+    <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">前往 Meta Horizon Store 获取</a><a class="btn" href="/player/zh/expo">了解 Expo 模式</a></div>
+  </div>
+</header>
+
+<main>
+<section id="what"><div class="wrap">
+  <span class="eyebrow">应用内</span>
+  <h2>Expo 在应用内做了什么</h2>
+  <ul class="lead-list"><li><strong>干净的画面：</strong>没有面板，没有瞄准点，也没有射线。摇杆以及 A、X 键均不起作用，也从不显示提示。</li><li><strong>忽略手势：</strong>在 Expo 中没有手部射线或捏合。没有手柄时，则使用凝视操作。</li><li><strong>仅限操作员退出：</strong>按住左手柄的 Menu 键 2.5 秒（始终有效），或看向地板或天花板（播放视频时需注视更久）。</li><li><strong>可选的 PIN：</strong>默认关闭；只需输入一次，直到头显被摘下或 Expo 重新启动。</li><li><strong>新观众处理：</strong>头显的接近传感器会告诉 Expo 头显何时被摘下。你可以选择重新开始视频、继续播放，或回到起点。头显静置不动 N 秒同样视为新观众。</li></ul>
+</div></section>
+<section id="cannot"><div class="wrap">
+  <h2>任何普通应用都做不到的事</h2>
+  <div class="callout"><h3>Meta 键和手掌加捏合手势</h3><p>Meta 键和 Meta 手势（手掌朝上加捏合）属于系统。包括 ART3M 在内的任何普通应用都无法屏蔽它们。参观者一按 Meta 键就会离开应用，之后只能手动返回。Expo 的设置向导会如实提示这一点，并建议在头显设置中关闭手势追踪。</p></div>
+</div></section>
+<section id="mitigations"><div class="wrap">
+  <h2>降低风险的办法</h2>
+  <ul class="lead-list"><li><strong>关闭手势追踪</strong>（在头显设置中）。这可减少手势误开系统菜单的情况；Meta 键依然有效。</li><li><strong>安排工作人员在附近。</strong>在展位视线范围内的工作人员可以让头显恢复正常。</li><li><strong>使用固定位置边界</strong>（Quest 的通用做法），这样就不会提示参观者绘制活动区域。</li><li><strong>加上设备管理锁定</strong>（ManageXR 或 ArborXR），当你需要强制锁定或重启后自动启动时。ART3M 可以作为被它们锁定的应用。详见 <a href="/player/zh/expo-vs-mdm">Expo 与 ManageXR、ArborXR 对比</a>。</li><li><strong>每天开放前运行 Stand check</strong>（无需网络）；见<a href="/player/zh/quest-kiosk-setup">设置指南</a>。</li></ul>
+</div></section>
+<section id="summary"><div class="wrap">
+  <h2>简而言之</h2>
+  <div class="prose"><p>在应用内，Expo 让参观者唯一能互动的就是视频。在应用之外，仍然可以通过 Meta 键到达系统菜单。请用设置、工作人员，必要时再用 MDM 来应对。</p><p>应用界面语言为英语和乌克兰语。</p></div>
+</div></section>
+
+
+<section id="faq"><div class="wrap">
+  <span class="eyebrow">常见问题</span>
+  <h2>常见问题解答</h2>
+  <div class="faqs"><details class="faq"><summary>Expo 模式下，参观者能退出视频吗？</summary><p>在应用内不能：画面干净，按钮不起作用，手势被忽略，退出仅限操作员。但 Meta 键和 Meta 的手掌加捏合手势，任何普通应用都无法屏蔽。</p></details>
+<details class="faq"><summary>能阻止 Meta 手势打开菜单吗？</summary><p>任何普通应用都无法屏蔽它。在头显设置中关闭手势追踪，可减少手势误开系统菜单的情况；Meta 键依然有效。Expo 在应用内也会忽略手势。</p></details>
+<details class="faq"><summary>操作员如何退出 Expo？</summary><p>按住左手柄的 Menu 键 2.5 秒，或看向地板或天花板。如果设置了 PIN，只需输入一次。</p></details>
+<details class="faq"><summary>新观众会看到什么？</summary><p>由你选择：从头播放视频、从停下的位置继续（摘下头显时会暂停），或回到起点。Expo 使用头显的接近传感器，并且把静置不动达到设定时间的头显也视为新观众。</p></details></div>
+</div></section>
+
+<section id="more"><div class="wrap">
+  <h2>相关内容</h2>
+  <div class="related"><a href="/player/zh/expo">Expo 模式</a><a href="/player/zh/vr-for-museums">博物馆 VR</a><a href="/player/zh/vr-for-exhibitions">展览 VR</a><a href="/player/zh/vr-for-real-estate-and-tourism">房地产与旅游 VR</a><a href="/player/zh/vr-for-education">教育 VR</a><a href="/player/zh/quest-kiosk-setup">Quest 展台设置指南</a><a href="/player/zh/multiple-headsets-same-video">多台头显播放同一视频</a><a href="/player/zh/expo-vs-mdm">Expo 与 ManageXR、ArborXR 对比</a><a href="/player/en/projects">VR 展区项目</a><a href="/player/zh/expo-one-pager">Expo 一页纸简介</a></div>
+  <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">前往 Meta Horizon Store 获取</a><a class="btn" href="/player/zh/expo">了解 Expo 模式</a></div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h3 style="color:var(--fg)">联系</h3>
+  <p>有关 Expo 模式的问题：<a class="mail" href="mailto:artemkysliakov@gmail.com">artemkysliakov@gmail.com</a></p>
+  <p class="footnav"><a href="/player/zh/">ART3M VR Player</a><a href="/player/zh/expo">Expo 模式</a><a href="/player/en/compare">Quest 360° 播放器对比</a><a href="/player/en/privacy">隐私政策</a><a href="/index_en">360discovr.com</a></p>
+  <p>产品名称为各自所有者的商标。ART3M VR Player 由 360discoVR 开发。</p>
+</div></footer>
+</body>
+</html>
