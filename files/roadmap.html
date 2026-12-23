@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>План розробки ART3M VR Files: що готово і що далі</title>
+<meta name="description" content="Стан ART3M VR Files для Meta Quest у грудні 2026: готові функції, тести на шоломі попереду, вихід у магазині та ідеї для наступних версій.">
+<link rel="canonical" href="https://360discovr.com/files/roadmap">
+<link rel="alternate" hreflang="uk" href="https://360discovr.com/files/roadmap">
+<link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/roadmap">
+<link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/roadmap">
+<link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/roadmap">
+<link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/roadmap">
+<link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/roadmap">
+<link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/roadmap">
+<link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/roadmap">
+<link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/roadmap">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="360discoVR">
+<meta property="og:title" content="План розробки ART3M VR Files: що готово і що далі">
+<meta property="og:description" content="Стан ART3M VR Files для Meta Quest у грудні 2026: готові функції, тести на шоломі попереду, вихід у магазині та ідеї для наступних версій.">
+<meta property="og:url" content="https://360discovr.com/files/roadmap">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:image" content="https://360discovr.com/files/img/files_uk.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Список файлів в ART3M VR Files">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "ART3M VR Files для Meta Quest",
+   "item": "https://360discovr.com/files/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "План розробки",
+   "item": "https://360discovr.com/files/roadmap"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Чи можна протестувати ART3M VR Files до релізу?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Публічного тесту поки немає. Напишіть нам, і ми відповімо, коли буде готова збірка для шолома."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Чи підтримуватиме ART3M VR Files хмарні сховища?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Не в першій версії. Можемо повернутися до цього, якщо про це проситиме багато людей."
+   }
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/assets/frame-mark.png" type="image/png" sizes="64x64">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="/player/guides.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="/files/" aria-label="ART3M VR Files"><svg viewBox="0 0 108 82" aria-hidden="true"><path d="M36 8 L90 41 L36 74 Z" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.30)" stroke-width="1.5" stroke-linejoin="round"/><path d="M24 8 L78 41 L24 74 Z" fill="rgba(255,84,46,.38)" stroke="rgba(255,138,100,.65)" stroke-width="1.5" stroke-linejoin="round"/><path d="M12 8 L66 41 L12 74 Z" fill="rgba(255,255,255,.94)" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg><div class="word">ART<b>3</b>M<small>VR FILES</small></div></a>
+      <nav class="lang" aria-label="Навігація"><a href="/">360discoVR ↗</a><a href="/player/">ART3M VR Player</a><a href="/files/compare">Порівняння файлових менеджерів</a><a href="/files/roadmap" hreflang="uk" lang="uk" aria-current="true">UA</a><a href="/files/en/roadmap" hreflang="en" lang="en">EN</a><a href="/files/de/roadmap" hreflang="de" lang="de">DE</a><a href="/files/fr/roadmap" hreflang="fr" lang="fr">FR</a><a href="/files/es/roadmap" hreflang="es" lang="es">ES</a><a href="/files/pt-br/roadmap" hreflang="pt-BR" lang="pt-BR">PT</a><a href="/files/ja/roadmap" hreflang="ja" lang="ja">日本語</a><a href="/files/zh/roadmap" hreflang="zh-Hans" lang="zh-Hans">中文</a></nav>
+    </div>
+    <h1 class="title">План розробки ART3M VR Files</h1>
+    <p class="lead">Основні функції написані й перевірені на комп'ютері. Далі — тести на справжньому Quest, потім перевірка магазину. Дати ми не називаємо, бо тести на шоломі можуть змінити план.</p>
+    <div class="facts"><span class="chip on">У розробці, у магазині ще немає</span><span class="chip">Перевірено: грудень 2026</span></div>
+    <div class="cta"><a class="btn primary" href="/files/">Про ART3M VR Files</a><a class="btn" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Отримати ART3M VR Player у Meta Horizon Store</a></div>
+  </div>
+</header>
+
+<main>
+<section id="s1"><div class="wrap">
+  <h2>Етапи</h2>
+  <div class="tablebox"><table class="spec cmp">
+<thead><tr><th scope="col">Етап</th><th scope="col" class="us">Стан</th><th scope="col">Що входить</th></tr></thead>
+<tbody>
+<tr><th scope="row">Файли</th><td class="us">Написано, перевірено на комп'ютері</td><td>Копіювання, переміщення, перейменування, пошук, кошик, USB-накопичувачі, розпакування ZIP, дві панелі</td></tr>
+<tr><th scope="row">VR-відео</th><td class="us">Написано, позначки перевірено на комп'ютері</td><td>Позначки 360 і VR180, роздільна здатність і кодек, попередження про важкі відео</td></tr>
+<tr><th scope="row">ПК і телефон</th><td class="us">Написано. Передавання через браузер перевірено на комп'ютері; SMB — поки лише з імітацією ПК</td><td>Спільні папки (SMB), надсилання файлів через браузер</td></tr>
+<tr><th scope="row">Тести на шоломі</th><td class="us">Наступний етап</td><td>Формати USB-накопичувачів, довге копіювання, поведінка під час сну шолома, зручність керування</td></tr>
+<tr><th scope="row">Відкриття відео в ART3M VR Player</th><td class="us">Заплановано</td><td>Одна кнопка зі списку файлів у плеєр</td></tr>
+<tr><th scope="row">Вихід у магазині</th><td class="us">Заплановано</td><td>Ціна, сторінка в магазині, перевірка Meta</td></tr>
+</tbody></table></div>
+</div></section>
+<section id="s2"><div class="wrap">
+  <h2>Що ми вже перевірили</h2>
+  <ul class="lead-list"><li>На комп'ютері ми 12 разів у різні моменти примусово зупиняли процес, який переміщує файли. Жоден файл не зник і не пошкодився.</li><li>ZIP-архів із файлом на 4,6 ГБ розпакувався без відмінностей.</li><li>Папка з 10 000 файлів зчитується на комп'ютері приблизно за пів секунди. Прокручування в шоломі ще треба перевірити.</li></ul>
+</div></section>
+<section id="s3"><div class="wrap">
+  <h2>Ідеї на потім</h2>
+  <div class="prose"><p>Обиратимемо з них за запитами користувачів, тож жодна не є обіцянкою.</p></div>
+<ul class="lead-list"><li>Пошук дублікатів і великих файлів.</li><li>Архіви 7z і RAR.</li><li>Підготовка кількох шоломів до події.</li><li>WebDAV і SFTP.</li><li>Шоломи Pico та Android XR.</li></ul>
+</div></section>
+<section id="s4"><div class="wrap">
+  <h2>Допоможіть обрати</h2>
+  <div class="prose"><p>Розкажіть, яким накопичувачем, NAS чи камерою ви користуєтеся і що йде не так із файлами на вашому Quest. Адреса внизу сторінки.</p></div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <span class="eyebrow">FAQ</span>
+  <h2>Часті запитання</h2>
+  <div class="faqs"><details class="faq"><summary>Чи можна протестувати ART3M VR Files до релізу?</summary><p>Публічного тесту поки немає. Напишіть нам, і ми відповімо, коли буде готова збірка для шолома.</p></details>
+<details class="faq"><summary>Чи підтримуватиме ART3M VR Files хмарні сховища?</summary><p>Не в першій версії. Можемо повернутися до цього, якщо про це проситиме багато людей.</p></details></div>
+</div></section>
+
+<section id="more"><div class="wrap">
+  <h2>Читайте також</h2>
+  <div class="related"><a href="/files/">ART3M VR Files</a><a href="/files/compare">Порівняння файлових менеджерів</a><a href="/files/vs-files-app">Вбудований Files</a><a href="/files/vs-anexplorer">AnExplorer</a><a href="/files/vs-questfiles">QuestFiles</a><a href="/files/transfer-files-to-quest">Перенесення файлів на Quest</a><a href="/files/vr-video-file-names">Назви VR-відео</a><a href="/player/">ART3M VR Player</a></div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h3 style="color:var(--fg)">Контакти</h3>
+  <p>Маєте запитання, знайшли помилку чи хочете випробувати застосунок до виходу? Пишіть: <a class="mail" href="mailto:artemkysliakov@gmail.com">artemkysliakov@gmail.com</a></p>
+  <p>Назви продуктів є торговими марками їхніх власників. ART3M VR Files розробляє 360discoVR.</p>
+</div></footer>
+</body>
+</html>
