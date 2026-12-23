@@ -1164,4 +1164,838 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/player/zh/expo-one-pager"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/player/en/expo-one-pager"/>
   </url>
+  <!--files-->
+  <url>
+    <loc>https://360discovr.com/files/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/en/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/de/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/fr/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/es/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/pt-br/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/ja/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/zh/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/compare</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/compare"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/compare"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/compare"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/compare"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/compare"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/compare"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/compare"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/compare"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/compare"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/en/compare</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/compare"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/compare"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/compare"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/compare"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/compare"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/compare"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/compare"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/compare"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/compare"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/de/compare</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/compare"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/compare"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/compare"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/compare"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/compare"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/compare"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/compare"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/compare"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/compare"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/fr/compare</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/compare"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/compare"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/compare"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/compare"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/compare"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/compare"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/compare"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/compare"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/compare"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/es/compare</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/compare"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/compare"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/compare"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/compare"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/compare"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/compare"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/compare"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/compare"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/compare"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/pt-br/compare</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/compare"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/compare"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/compare"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/compare"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/compare"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/compare"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/compare"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/compare"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/compare"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/ja/compare</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/compare"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/compare"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/compare"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/compare"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/compare"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/compare"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/compare"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/compare"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/compare"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/zh/compare</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/compare"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/compare"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/compare"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/compare"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/compare"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/compare"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/compare"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/compare"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/compare"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/vs-files-app</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/vs-files-app"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/en/vs-files-app</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/vs-files-app"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/de/vs-files-app</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/vs-files-app"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/fr/vs-files-app</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/vs-files-app"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/es/vs-files-app</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/vs-files-app"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/pt-br/vs-files-app</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/vs-files-app"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/ja/vs-files-app</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/vs-files-app"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/zh/vs-files-app</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/vs-files-app"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/vs-files-app"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/vs-anexplorer</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/vs-anexplorer"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/en/vs-anexplorer</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/vs-anexplorer"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/de/vs-anexplorer</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/vs-anexplorer"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/fr/vs-anexplorer</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/vs-anexplorer"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/es/vs-anexplorer</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/vs-anexplorer"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/pt-br/vs-anexplorer</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/vs-anexplorer"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/ja/vs-anexplorer</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/vs-anexplorer"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/zh/vs-anexplorer</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/vs-anexplorer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/vs-anexplorer"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/vs-questfiles</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/vs-questfiles"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/en/vs-questfiles</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/vs-questfiles"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/de/vs-questfiles</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/vs-questfiles"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/fr/vs-questfiles</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/vs-questfiles"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/es/vs-questfiles</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/vs-questfiles"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/pt-br/vs-questfiles</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/vs-questfiles"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/ja/vs-questfiles</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/vs-questfiles"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/zh/vs-questfiles</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/vs-questfiles"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/vs-questfiles"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/transfer-files-to-quest</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/transfer-files-to-quest"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/en/transfer-files-to-quest</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/transfer-files-to-quest"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/de/transfer-files-to-quest</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/transfer-files-to-quest"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/fr/transfer-files-to-quest</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/transfer-files-to-quest"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/es/transfer-files-to-quest</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/transfer-files-to-quest"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/pt-br/transfer-files-to-quest</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/transfer-files-to-quest"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/ja/transfer-files-to-quest</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/transfer-files-to-quest"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/zh/transfer-files-to-quest</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/transfer-files-to-quest"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/transfer-files-to-quest"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/vr-video-file-names</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/vr-video-file-names"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/en/vr-video-file-names</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/vr-video-file-names"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/de/vr-video-file-names</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/vr-video-file-names"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/fr/vr-video-file-names</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/vr-video-file-names"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/es/vr-video-file-names</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/vr-video-file-names"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/pt-br/vr-video-file-names</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/vr-video-file-names"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/ja/vr-video-file-names</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/vr-video-file-names"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/zh/vr-video-file-names</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/vr-video-file-names"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/vr-video-file-names"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/roadmap</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/roadmap"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/en/roadmap</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/roadmap"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/de/roadmap</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/roadmap"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/fr/roadmap</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/roadmap"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/es/roadmap</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/roadmap"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/pt-br/roadmap</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/roadmap"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/ja/roadmap</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/roadmap"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/zh/roadmap</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/roadmap"/>
+  </url>
+  <!--/files-->
 </urlset>

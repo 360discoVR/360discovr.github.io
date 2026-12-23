@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ART3M VR Files：懂 VR 视频的 Meta Quest 文件管理器</title>
+<meta name="description" content="开发中的 Meta Quest 文件管理器：识别 360° 和 VR180 视频，校验每次复制，删除的文件保留在回收站，支持 U 盘、电脑文件夹和手机。">
+<link rel="canonical" href="https://360discovr.com/files/zh/">
+<link rel="alternate" hreflang="uk" href="https://360discovr.com/files/">
+<link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/">
+<link rel="alternate" hreflang="de" href="https://360discovr.com/files/de/">
+<link rel="alternate" hreflang="fr" href="https://360discovr.com/files/fr/">
+<link rel="alternate" hreflang="es" href="https://360discovr.com/files/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/files/pt-br/">
+<link rel="alternate" hreflang="ja" href="https://360discovr.com/files/ja/">
+<link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/files/zh/">
+<link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="360discoVR">
+<meta property="og:title" content="ART3M VR Files：懂 VR 视频的 Meta Quest 文件管理器">
+<meta property="og:description" content="开发中的 Meta Quest 文件管理器：识别 360° 和 VR180 视频，校验每次复制，删除的文件保留在回收站，支持 U 盘、电脑文件夹和手机。">
+<meta property="og:url" content="https://360discovr.com/files/zh/">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://360discovr.com/files/img/files_en.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="ART3M VR Files 中的文件列表">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "适用于 Meta Quest 的 ART3M VR Files",
+   "item": "https://360discovr.com/files/zh/"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "ART3M VR Files 什么时候发布？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "目前还没有日期。应用需要先通过真实头显上的测试和 Meta 的商店审核。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "支持哪些头显？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Meta Quest 2、Pro、3 和 3S。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "价格是多少？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "价格尚未确定，发布前会公布。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "它会把我的文件或数据发送到别处吗？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "不会。它没有账号、没有云端，也没有数据分析。文件只在你的头显和你连接的设备之间传输。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "应用有哪些语言？",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "英语和乌克兰语。"
+   }
+  }
+ ]
+}
+</script>
+<link rel="icon" href="/assets/frame-mark.png" type="image/png" sizes="64x64">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="/player/guides.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="/files/zh/" aria-label="ART3M VR Files"><svg viewBox="0 0 108 82" aria-hidden="true"><path d="M36 8 L90 41 L36 74 Z" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.30)" stroke-width="1.5" stroke-linejoin="round"/><path d="M24 8 L78 41 L24 74 Z" fill="rgba(255,84,46,.38)" stroke="rgba(255,138,100,.65)" stroke-width="1.5" stroke-linejoin="round"/><path d="M12 8 L66 41 L12 74 Z" fill="rgba(255,255,255,.94)" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg><div class="word">ART<b>3</b>M<small>VR FILES</small></div></a>
+      <nav class="lang" aria-label="导航"><a href="/index_en">360discoVR ↗</a><a href="/player/zh/">ART3M VR Player</a><a href="/files/zh/compare">Quest 文件管理器对比</a><a href="/files/" hreflang="uk" lang="uk">UA</a><a href="/files/en/" hreflang="en" lang="en">EN</a><a href="/files/de/" hreflang="de" lang="de">DE</a><a href="/files/fr/" hreflang="fr" lang="fr">FR</a><a href="/files/es/" hreflang="es" lang="es">ES</a><a href="/files/pt-br/" hreflang="pt-BR" lang="pt-BR">PT</a><a href="/files/ja/" hreflang="ja" lang="ja">日本語</a><a href="/files/zh/" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">中文</a></nav>
+    </div>
+    <h1 class="title">ART3M VR Files：看得懂 VR 视频的 Meta Quest 文件管理器</h1>
+    <p class="lead">ART3M VR Files 是为在 Quest 上存放大体积 360° 和 VR180 视频的人开发的。它会显示每个视频的类型，每次复制都先校验再算完成，并能在头显、U 盘、电脑和手机之间移动文件。</p>
+    <div class="facts"><span class="chip on">开发中，尚未上架商店</span><span class="chip">核对时间：2026年12月</span></div>
+    <div class="cta"><a class="btn primary" href="/files/zh/roadmap">开发路线图</a><a class="btn" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">在 Meta Horizon Store 获取 ART3M VR Player</a></div>
+  </div>
+</header>
+
+<main>
+<section id="screens"><div class="wrap">
+  <h2>界面预览</h2>
+  <div class="cards" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))"><figure class="card" style="margin:0"><img style="height:auto;aspect-ratio:8/5" src="/files/img/files_en.png" width="1024" height="640" alt="ART3M VR Files 中的文件列表"><figcaption class="body">ART3M VR Files 中的文件列表</figcaption></figure><figure class="card" style="margin:0"><img style="height:auto;aspect-ratio:8/5" src="/files/img/share_en.png" width="1024" height="640" loading="lazy" alt="通过浏览器从手机或电脑发送文件"><figcaption class="body">通过浏览器从手机或电脑发送文件</figcaption></figure></div>
+  <p class="note">图片来自开发版本，在电脑上渲染。正式版的外观可能有所不同。</p>
+</div></section>
+<section id="s1"><div class="wrap">
+  <h2>它能做什么</h2>
+  <ul class="lead-list"><li><b>识别 VR 视频。</b>列表中显示 360、360 3D 或 VR180 3D，以及分辨率、帧率和编码格式。如果视频对你的头显来说可能负担过重，应用会提醒你。在电脑文件夹中，标签只依据文件名判断。</li><li><b>校验每次复制。</b>复制出的文件会被重新读取，并与原文件比对（SHA-256）。移动文件时，只有通过校验后才会删除原文件。通过浏览器传输时，只校验保存到头显的文件，并与收到的数据比对。</li><li><b>保留删除的文件。</b>它们在回收站中保存30天，可以随时还原。</li><li><b>通过 Wi-Fi 打开电脑文件夹。</b>连接 Windows 共享文件夹或 NAS（SMB），可双向复制。</li><li><b>接收浏览器发来的文件。</b>在手机或电脑上打开一个网址，输入验证码即可发送文件。对方设备无需安装任何东西。连接未加密，请只在家庭网络中使用。</li><li><b>单栏或双栏操作。</b>可以在两栏之间拖动文件，也可以用按钮。</li><li><b>解压 ZIP 压缩包，</b>超过 4 GB 的也可以。</li></ul>
+</div></section>
+<section id="s2"><div class="wrap">
+  <h2>它不做什么</h2>
+  <ul class="lead-list"><li><b>安装 APK。</b>Meta 不允许商店应用这样做。APK 按普通文件处理。</li><li><b>打开 Android/data 中其他应用的文件夹。</b>Android 对所有普通应用都禁止这项操作。</li><li><b>连接云存储。</b>首个版本没有支持 Google Drive、Dropbox 等服务的计划。</li><li><b>首个版本不能解压 RAR、7z 或带密码的 ZIP 文件。</b>Windows 资源管理器用超过 2 GB 的文件创建的部分 ZIP（Deflate64）也无法打开。</li></ul>
+</div></section>
+<section id="s3"><div class="wrap">
+  <h2>项目进展</h2>
+  <div class="prose"><p>主要功能已经写好，并通过了电脑上的自动化测试。下一步是在真实头显上测试，因此我们暂时无法承诺 U 盘、长时间复制或头显休眠时的表现。已完成和待完成的工作见<a href='/files/zh/roadmap'>开发路线图</a>。</p></div>
+</div></section>
+<section id="s4"><div class="wrap">
+  <h2>与 ART3M VR Player 搭配使用</h2>
+  <div class="prose"><p><a href='/player/zh/'>ART3M VR Player</a> 是我们的 Quest 360° 视频播放器，现已推出。两款应用读取相同的文件名标记，所以在其中一款里标为 VR180 的视频，在另一款里也是 VR180。直接从文件管理器用播放器打开视频的功能在计划中。</p></div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <span class="eyebrow">FAQ</span>
+  <h2>常见问题</h2>
+  <div class="faqs"><details class="faq"><summary>ART3M VR Files 什么时候发布？</summary><p>目前还没有日期。应用需要先通过真实头显上的测试和 Meta 的商店审核。</p></details>
+<details class="faq"><summary>支持哪些头显？</summary><p>Meta Quest 2、Pro、3 和 3S。</p></details>
+<details class="faq"><summary>价格是多少？</summary><p>价格尚未确定，发布前会公布。</p></details>
+<details class="faq"><summary>它会把我的文件或数据发送到别处吗？</summary><p>不会。它没有账号、没有云端，也没有数据分析。文件只在你的头显和你连接的设备之间传输。</p></details>
+<details class="faq"><summary>应用有哪些语言？</summary><p>英语和乌克兰语。</p></details></div>
+</div></section>
+
+<section id="sources"><div class="wrap">
+  <h2>信息来源</h2>
+  <p class="note">本文由 ART3M VR Files 的开发者撰写。其他应用的信息来自它们在 Meta Horizon Store 的商品页面和 Meta 帮助页面，查阅时间为2026年12月。“未说明”表示页面没有提到该功能，并不代表没有这项功能。如有过时内容，请来信告知，我们会更正。</p>
+  <ol class="sources"><li><a href="https://developers.meta.com/horizon/resources/permissions-prohibited/" rel="noopener nofollow">Meta: prohibited Android permissions</a></li><li><a href="https://developer.android.com/training/data-storage/manage-all-files" rel="noopener nofollow">Android: manage all files on a storage device</a></li></ol>
+</div></section>
+
+<section id="more"><div class="wrap">
+  <h2>延伸阅读</h2>
+  <div class="related"><a href="/files/zh/compare">Quest 文件管理器对比</a><a href="/files/zh/vs-files-app">自带 Files 应用</a><a href="/files/zh/vs-anexplorer">AnExplorer</a><a href="/files/zh/vs-questfiles">QuestFiles</a><a href="/files/zh/transfer-files-to-quest">传文件到 Quest</a><a href="/files/zh/vr-video-file-names">VR 视频文件名</a><a href="/files/zh/roadmap">开发路线图</a><a href="/player/zh/">ART3M VR Player</a></div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h3 style="color:var(--fg)">联系我们</h3>
+  <p>如有问题、更正，或想提前测试本应用： <a class="mail" href="mailto:artemkysliakov@gmail.com">artemkysliakov@gmail.com</a></p>
+  <p>产品名称是其各自所有者的商标。ART3M VR Files 由 360discoVR 开发。</p>
+</div></footer>
+</body>
+</html>
