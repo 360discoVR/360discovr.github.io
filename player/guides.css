@@ -5,7 +5,7 @@
 .prose p{color:var(--fg)}
 .prose .muted{color:var(--muted)}
 .steps{list-style:none;margin:0;padding:0;counter-reset:step;display:flex;flex-direction:column;gap:12px;max-width:82ch}
-.steps li{counter-increment:step;position:relative;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px 16px 62px}
+.steps li{display:block;counter-increment:step;position:relative;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px 16px 62px}
 .steps li::before{content:counter(step);position:absolute;left:16px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--accent-soft);color:var(--accent-fg);font:800 1rem/32px var(--display);text-align:center}
 .steps h3{font-size:1.05rem;margin-bottom:6px}
 .steps p{color:var(--muted);font-size:.95rem}
