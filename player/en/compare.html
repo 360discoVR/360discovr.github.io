@@ -32,7 +32,7 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    {"@type": "Question", "name": "Which Meta Quest video players support live streams?", "acceptedAnswer": {"@type": "Answer", "text": "ART3M VR Player plays HLS, DASH, RTSP, RTMP and WebRTC/WHEP streams, with WHEP latency under 1 second. The other players' Meta Horizon Store listings and official pages we checked do not state live stream support."}},
+    {"@type": "Question", "name": "Which Meta Quest video players support live streams?", "acceptedAnswer": {"@type": "Answer", "text": "ART3M VR Player plays HLS, DASH, RTSP, RTMP and WebRTC/WHEP streams, with low-latency WHEP on a local network. The other players' Meta Horizon Store listings and official pages we checked do not state live stream support."}},
     {"@type": "Question", "name": "Which Quest players can read files from a network?", "acceptedAnswer": {"@type": "Answer", "text": "SKYBOX lists UPnP/DLNA and SMB. 4XVR lists DLNA, SMB, FTP, SFTP, WebDAV, Plex, Emby, Jellyfin and Dropbox. Moon lists SMB, DLNA, WebDAV and cloud drive. Pigasus lists UPnP/DLNA and Samba. ART3M VR Player reads SMB2/3 shares only."}},
     {"@type": "Question", "name": "Which Quest players support passthrough?", "acceptedAnswer": {"@type": "Answer", "text": "4XVR, Moon VR Video Player and DeoVR list passthrough. SKYBOX and Pigasus do not state it. ART3M VR Player does not have passthrough yet."}},
     {"@type": "Question", "name": "Which Quest player has a kiosk mode for exhibitions?", "acceptedAnswer": {"@type": "Answer", "text": "ART3M VR Player has Expo mode: one video, playlist or stream on loop, an operator exit by gesture and PIN, and a reset for each new viewer. The other listings we checked do not state a kiosk mode."}}
@@ -88,7 +88,7 @@
 <section id="details"><div class="wrap">
   <h2>ART3M VR Player at a glance</h2>
   <div class="tablebox"><table class="spec cmp">
-<thead><tr><th scope="col">Feature</th><th scope="col" class="us">ART3M VR Player (v1.30)</th></tr></thead>
+<thead><tr><th scope="col">Feature</th><th scope="col" class="us">ART3M VR Player (v1.31)</th></tr></thead>
 <tbody>
 <tr><th scope="row">Price and licence</th><td class="us">Simple mode is free. One in-app purchase unlocks Pro and Expo modes together; it is tied to the Meta account and works offline. No accounts, no ads, no cloud.</td></tr>
 <tr><th scope="row">Headsets</th><td class="us">Meta Quest 2, Pro, 3, 3S</td></tr>
@@ -98,8 +98,8 @@
 <tr><th scope="row">Spatial audio</th><td class="us">Not yet (ambisonics detected, played as stereo)</td></tr>
 <tr><th scope="row">Subtitles and audio tracks</th><td class="us">Embedded subtitles or .srt/.vtt next to the file, adjustable size; audio track selection</td></tr>
 <tr><th scope="row">Sources</th><td class="us">Headset storage, any folder, USB/SD; SMB2/3 share from a Windows or Mac computer. DLNA, WebDAV and cloud: not supported.</td></tr>
-<tr><th scope="row">Live streams</th><td class="us">HLS, DASH, RTSP, RTMP, WebRTC/WHEP (under 1 s latency)</td></tr>
-<tr><th scope="row">Pro and Expo</th><td class="us">Histogram, zebra, version comparison, timecoded notes; kiosk mode with PIN-protected operator exit</td></tr>
+<tr><th scope="row">Live streams</th><td class="us">HLS, DASH, RTSP, RTMP, WebRTC/WHEP (low latency on a local network)</td></tr>
+<tr><th scope="row">Pro and Expo</th><td class="us">Histogram, zebra, version comparison, timecoded notes with marker export (EDL, CSV; experimental); kiosk mode with PIN-protected operator exit</td></tr>
 <tr><th scope="row">Controls and passthrough</th><td class="us">Controllers, hand pinch, gaze. Passthrough: not yet.</td></tr>
 </tbody></table></div>
 </div></section>
@@ -107,7 +107,7 @@
 <section id="faq"><div class="wrap">
   <span class="eyebrow">FAQ</span>
   <h2>Frequently asked questions</h2>
-  <div class="faqs"><details class="faq"><summary>Which Meta Quest video players support live streams?</summary><p>ART3M VR Player plays HLS, DASH, RTSP, RTMP and WebRTC/WHEP streams, with WHEP latency under 1 second. The other players' Meta Horizon Store listings and official pages we checked do not state live stream support.</p></details>
+  <div class="faqs"><details class="faq"><summary>Which Meta Quest video players support live streams?</summary><p>ART3M VR Player plays HLS, DASH, RTSP, RTMP and WebRTC/WHEP streams, with low-latency WHEP on a local network. The other players' Meta Horizon Store listings and official pages we checked do not state live stream support.</p></details>
 <details class="faq"><summary>Which Quest players can read files from a network?</summary><p>SKYBOX lists UPnP/DLNA and SMB. 4XVR lists DLNA, SMB, FTP, SFTP, WebDAV, Plex, Emby, Jellyfin and Dropbox. Moon lists SMB, DLNA, WebDAV and cloud drive. Pigasus lists UPnP/DLNA and Samba. ART3M VR Player reads SMB2/3 shares only.</p></details>
 <details class="faq"><summary>Which Quest players support passthrough?</summary><p>4XVR, Moon VR Video Player and DeoVR list passthrough. SKYBOX and Pigasus do not state it. ART3M VR Player does not have passthrough yet.</p></details>
 <details class="faq"><summary>Which Quest player has a kiosk mode for exhibitions?</summary><p>ART3M VR Player has Expo mode: one video, playlist or stream on loop, an operator exit by gesture and PIN, and a reset for each new viewer. The other listings we checked do not state a kiosk mode.</p></details></div>

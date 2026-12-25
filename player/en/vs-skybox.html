@@ -34,7 +34,7 @@
   "@type": "FAQPage",
   "mainEntity": [
     {"@type": "Question", "name": "What is a SKYBOX VR alternative for Meta Quest?", "acceptedAnswer": {"@type": "Answer", "text": "ART3M VR Player plays 360°, 180° and 3D video, photos and live streams on Quest 2, Pro, 3 and 3S. Simple mode is free, with no account and no ads. It has no DLNA support, which SKYBOX lists."}},
-    {"@type": "Question", "name": "Does SKYBOX VR Video Player support live streams?", "acceptedAnswer": {"@type": "Answer", "text": "Its Meta Horizon Store listing does not mention live streams. ART3M VR Player plays HLS, DASH, RTSP, RTMP and WebRTC/WHEP streams, with WHEP latency under 1 second."}},
+    {"@type": "Question", "name": "Does SKYBOX VR Video Player support live streams?", "acceptedAnswer": {"@type": "Answer", "text": "Its Meta Horizon Store listing does not mention live streams. ART3M VR Player plays HLS, DASH, RTSP, RTMP and WebRTC/WHEP streams, with low-latency WHEP on a local network."}},
     {"@type": "Question", "name": "Does ART3M VR Player support DLNA like SKYBOX?", "acceptedAnswer": {"@type": "Answer", "text": "No. ART3M VR Player reads headset storage, USB and SD, and SMB2/3 shares from a Windows or Mac computer. DLNA, WebDAV and cloud sources are not supported."}}
   ]
 }
@@ -68,7 +68,7 @@
   <span class="eyebrow">Technical comparison</span>
   <h2>ART3M VR Player vs SKYBOX: feature by feature</h2>
   <div class="tablebox"><table class="spec cmp">
-<thead><tr><th scope="col">Feature</th><th scope="col" class="us">ART3M VR Player (v1.30)</th><th scope="col">SKYBOX VR Video Player</th></tr></thead>
+<thead><tr><th scope="col">Feature</th><th scope="col" class="us">ART3M VR Player (v1.31)</th><th scope="col">SKYBOX VR Video Player</th></tr></thead>
 <tbody>
 <tr><th scope="row">Price and licence</th><td class="us">Simple mode is free. One in-app purchase unlocks Pro and Expo modes together; it is tied to the Meta account and works offline. No accounts, no ads, no cloud.</td><td>Paid, with in-app purchases</td></tr>
 <tr><th scope="row">Headsets</th><td class="us">Meta Quest 2, Pro, 3, 3S</td><td>Quest 2, Pro, 3, 3S (also Quest 1)</td></tr>
@@ -78,17 +78,17 @@
 <tr><th scope="row">Spatial audio</th><td class="us">Not yet (ambisonics detected, played as stereo)</td><td>Not stated</td></tr>
 <tr><th scope="row">Subtitles and audio tracks</th><td class="us">Embedded subtitles or .srt/.vtt next to the file, adjustable size; audio track selection</td><td>Not stated</td></tr>
 <tr><th scope="row">Sources</th><td class="us">Headset storage, any folder, USB/SD; SMB2/3 share from a Windows or Mac computer (watch or download to the headset). DLNA, WebDAV and cloud: not supported.</td><td>Local storage; UPnP/DLNA and SMB on the same Wi-Fi</td></tr>
-<tr><th scope="row">Live streams</th><td class="us">HLS, DASH, RTSP, RTMP, WebRTC/WHEP (under 1 s latency); H.265 over RTSP/HLS/DASH; 8K H.265 over RTSP on Quest 3</td><td>Not stated</td></tr>
+<tr><th scope="row">Live streams</th><td class="us">HLS, DASH, RTSP, RTMP, WebRTC/WHEP (low latency on a local network); H.265 over RTSP/HLS/DASH; 8K H.265 over RTSP on Quest 3</td><td>Not stated</td></tr>
 <tr><th scope="row">Library</th><td class="us">Thumbnail tiles, duration, resolution, new/watched marks, filters for video, photo and live</td><td>Not stated</td></tr>
-<tr><th scope="row">Review tools (Pro)</th><td class="us">Turn/tilt/horizon grid, brightness and contrast, File info, histogram and zebra, stats, side-by-side version comparison, timecoded notes, settings saved per video</td><td>Not stated</td></tr>
-<tr><th scope="row">Kiosk mode (Expo)</th><td class="us">One video on loop, playlist or stream; operator exit by gesture and PIN; resets for a new viewer when the headset is put on; settings folder copyable between headsets</td><td>Not stated</td></tr>
+<tr><th scope="row">Review tools (Pro)</th><td class="us">Turn/tilt/horizon grid, brightness and contrast, File info, histogram and zebra, stats, side-by-side version comparison, timecoded notes with marker export (EDL, CSV; experimental), settings saved per video</td><td>Not stated</td></tr>
+<tr><th scope="row">Kiosk mode (Expo)</th><td class="us">One video on loop, playlist or stream; operator exit by gesture and PIN; resets for a new viewer when the headset is put on; content folder copyable between headsets</td><td>Not stated</td></tr>
 <tr><th scope="row">Controls and passthrough</th><td class="us">Controllers (ray and trigger), hand pinch, gaze. Passthrough: not yet.</td><td>Not stated</td></tr>
 </tbody></table></div>
 </div></section>
 
 <section id="stronger"><div class="wrap">
   <h2>Where ART3M VR Player is stronger</h2>
-  <ul class="lead-list"><li>Live streams: HLS, DASH, RTSP, RTMP and WebRTC/WHEP with under 1 second latency. SKYBOX's listing does not mention streams.</li><li>Expo kiosk mode for exhibitions: loop, playlist or stream, PIN-protected operator exit, reset for each new viewer.</li><li>Review tools for footage: histogram, zebra, version comparison and timecoded notes.</li><li>Simple mode is free, with no account and no ads, and the purchase check works offline.</li></ul>
+  <ul class="lead-list"><li>Live streams: HLS, DASH, RTSP, RTMP and WebRTC/WHEP (low latency on a local network). SKYBOX's listing does not mention streams.</li><li>Expo kiosk mode for exhibitions: loop, playlist or stream, PIN-protected operator exit, reset for each new viewer.</li><li>Review tools for footage: histogram, zebra, version comparison and timecoded notes.</li><li>Simple mode is free, with no account and no ads, and the purchase check works offline.</li></ul>
 </div></section>
 
 <section id="choose"><div class="wrap">
@@ -101,7 +101,7 @@
   <span class="eyebrow">FAQ</span>
   <h2>Frequently asked questions</h2>
   <div class="faqs"><details class="faq"><summary>What is a SKYBOX VR alternative for Meta Quest?</summary><p>ART3M VR Player plays 360°, 180° and 3D video, photos and live streams on Quest 2, Pro, 3 and 3S. Simple mode is free, with no account and no ads. It has no DLNA support, which SKYBOX lists.</p></details>
-<details class="faq"><summary>Does SKYBOX VR Video Player support live streams?</summary><p>Its Meta Horizon Store listing does not mention live streams. ART3M VR Player plays HLS, DASH, RTSP, RTMP and WebRTC/WHEP streams, with WHEP latency under 1 second.</p></details>
+<details class="faq"><summary>Does SKYBOX VR Video Player support live streams?</summary><p>Its Meta Horizon Store listing does not mention live streams. ART3M VR Player plays HLS, DASH, RTSP, RTMP and WebRTC/WHEP streams, with low-latency WHEP on a local network.</p></details>
 <details class="faq"><summary>Does ART3M VR Player support DLNA like SKYBOX?</summary><p>No. ART3M VR Player reads headset storage, USB and SD, and SMB2/3 shares from a Windows or Mac computer. DLNA, WebDAV and cloud sources are not supported.</p></details></div>
 </div></section>
 

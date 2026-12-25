@@ -69,7 +69,7 @@
       "name": "如何快速配置多台头显？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "先配置好一台头显，再通过 USB 把它的 Movies/ART3M/expo/ 文件夹复制到其他头显。无需菜单，也无需网络。每份副本只需修改 zone.txt 中的展区名称。"
+        "text": "先配置好一台头显，再通过 USB 把它的 Movies/ART3M/expo/ 文件夹复制到其他头显。每台头显都要安装 ART3M VR Player，并在其 Meta 账号上解锁 Pro 和 Expo。PIN 和其他设置不在文件夹里，需要在每台头显上单独设置。每份副本只需修改 zone.txt 中的展区名称。"
       }
     },
     {
@@ -114,7 +114,7 @@
       "@type": "HowToStep",
       "position": 3,
       "name": "把文件夹复制到其他每台头显",
-      "text": "通过 USB 把配置好的 expo 文件夹复制到每台相同头显的 Movies/ART3M/expo/。无需菜单，也无需网络；expo 文件夹里有内容的头显会自动在 Expo 中启动。每份副本只需修改 zone.txt。"
+      "text": "通过 USB 把配置好的 expo 文件夹复制到每台相同头显的 Movies/ART3M/expo/。每台头显都要安装 ART3M VR Player，并在其 Meta 账号上解锁 Pro 和 Expo。PIN 和其他设置不在文件夹里，需要在每台头显上单独设置。之后，expo 文件夹里有内容的头显会自动在 Expo 中启动。每份副本只需修改 zone.txt。"
     },
     {
       "@type": "HowToStep",
@@ -149,7 +149,7 @@
       <nav class="lang" aria-label="导航"><a href="/index_en">360discoVR ↗</a><a href="/player/zh/">ART3M VR Player</a><a href="/player/zh/expo">Expo 模式</a><a href="/player/en/compare">对比</a><!--i18n-langs--><a href="/player/en/multiple-headsets-same-video" hreflang="en" lang="en">EN</a><a href="/player/de/multiple-headsets-same-video" hreflang="de" lang="de">DE</a><a href="/player/fr/multiple-headsets-same-video" hreflang="fr" lang="fr">FR</a><a href="/player/es/multiple-headsets-same-video" hreflang="es" lang="es">ES</a><a href="/player/pt-br/multiple-headsets-same-video" hreflang="pt-BR" lang="pt-BR">PT</a><a href="/player/ja/multiple-headsets-same-video" hreflang="ja" lang="ja">日本語</a><a href="/player/zh/multiple-headsets-same-video" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">中文</a></nav>
     </div>
     <h1 class="title">如何在多台 Quest 头显上离线播放同一个 360° 视频</h1>
-    <p class="lead">先配置好一台头显，通过 USB 把它的 Expo 文件夹复制到其他头显，再为每台取一个展区名称，就大功告成。本指南也会明确说明这种配置做不到什么：各头显之间并不同步。</p>
+    <p class="lead">先配置好一台头显，通过 USB 把它的 Expo 文件夹复制到其他头显，再为每台取一个展区名称，然后在每台上解锁 Expo 并设置 PIN。本指南也会明确说明这种配置做不到什么：各头显之间并不同步。</p>
     <p class="checked">核对时间：2026年12月</p>
     <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">前往 Meta Horizon Store 获取</a><a class="btn" href="/player/zh/expo">关于 Expo 模式</a></div>
   </div>
@@ -167,7 +167,7 @@
   <h2>分步说明</h2>
   <ol class="steps"><li><h3>配置第一台头显</h3><p>安装 ART3M VR Player，解锁 Expo，并通过 USB 把视频复制到 Movies/ART3M/expo/。打开 Expo，用 Stand check（展位检查）进行检查。</p></li>
 <li><h3>添加 zone.txt</h3><p>在同一文件夹中创建 expo/zone.txt。第 1 行是展区名称，会显示在操作员菜单中。请为每台头显取一个独有的名称，例如“1 号厅，3 号展位”，方便工作人员区分各台头显。如果文件夹中有多个文件需要按顺序播放，请再加一行 mode=playlist。</p></li>
-<li><h3>把文件夹复制到其他每台头显</h3><p>通过 USB 把配置好的 expo 文件夹复制到每台相同头显的 Movies/ART3M/expo/。无需菜单，也无需网络；expo 文件夹里有内容的头显会自动在 Expo 中启动。每份副本只需修改 zone.txt。</p></li>
+<li><h3>把文件夹复制到其他每台头显</h3><p>通过 USB 把配置好的 expo 文件夹复制到每台相同头显的 Movies/ART3M/expo/。每台头显都要安装 ART3M VR Player，并在其 Meta 账号上解锁 Pro 和 Expo。PIN 和其他设置不在文件夹里，需要在每台头显上单独设置。之后，expo 文件夹里有内容的头显会自动在 Expo 中启动。每份副本只需修改 zone.txt。</p></li>
 <li><h3>在每台头显上运行 Stand check</h3><p>每台头显会检查自己的文件、电量和可用空间，并报告“Stand ready”（展位就绪）、“Ready with remarks”（就绪，附注意事项）或“Fix before visitors”（接待参观者前需修复）。同时也要检查每台设备上的 PIN 和新观众设置。</p></li>
 <li><h3>用同样的方法更新内容</h3><p>要更换视频，请替换每台头显 expo 文件夹中的文件，并再次运行 Stand check。如果文件夹为空或被删除，头显会恢复为普通模式。</p></li></ol>
 </div></section>
@@ -185,7 +185,7 @@
   <span class="eyebrow">常见问题</span>
   <h2>常见问题解答</h2>
   <div class="faqs"><details class="faq"><summary>ART3M 能让多台 Quest 头显同步播放同一个视频吗？</summary><p>不能。每台头显各自独立播放，在观看者戴上时开始。同步的群组播放属于另一类产品。</p></details>
-<details class="faq"><summary>如何快速配置多台头显？</summary><p>先配置好一台头显，再通过 USB 把它的 Movies/ART3M/expo/ 文件夹复制到其他头显。无需菜单，也无需网络。每份副本只需修改 zone.txt 中的展区名称。</p></details>
+<details class="faq"><summary>如何快速配置多台头显？</summary><p>先配置好一台头显，再通过 USB 把它的 Movies/ART3M/expo/ 文件夹复制到其他头显。每台头显都要安装 ART3M VR Player，并在其 Meta 账号上解锁 Pro 和 Expo。PIN 和其他设置不在文件夹里，需要在每台头显上单独设置。每份副本只需修改 zone.txt 中的展区名称。</p></details>
 <details class="faq"><summary>头显需要 Wi-Fi 吗？</summary><p>不需要。Expo 使用存放在头显中的文件，可离线运行。只有播放直播流时才需要网络。</p></details>
 <details class="faq"><summary>可以按顺序播放多个视频吗？</summary><p>可以。在 expo/zone.txt 中加入一行 mode=playlist，文件就会按顺序播放，并跳过无法播放的文件。</p></details></div>
 </div></section>
