@@ -50,7 +50,7 @@ header.top{display:flex;justify-content:space-between;align-items:flex-end;borde
 .brand b{color:#e5431e}
 .brand small{font:700 8.5pt/1 "Segoe UI",Arial,sans-serif;color:#5d6370;letter-spacing:.12em;margin-left:6px}
 h1{font-size:17pt;line-height:1.15;margin:0;font-weight:800}
-.tag{font-size:9pt;color:#5d6370;text-align:right}
+.tag{font-size:9pt;color:#5d6370;text-align:right;white-space:nowrap;flex-shrink:0}
 h2{font-size:10.5pt;margin:9px 0 3px;color:#c23a19;text-transform:uppercase;letter-spacing:.06em}
 p{margin:0 0 4px}
 .grid4{display:grid;grid-template-columns:1fr 1fr;gap:5px 8px}
@@ -82,7 +82,7 @@ a{color:#c23a19}
 </style>
 </head>
 <body>
-<div class="screen-bar"><a href="/player/pt-br/expo">Voltar ao modo Expo</a><a class="pdf-link" href="/player/en/expo-one-pager.pdf">Baixar o PDF</a><span>Use o comando de impressão do navegador para obter uma cópia em papel.</span></div>
+<div class="screen-bar"><a href="/player/pt-br/expo">Voltar ao modo Expo</a><a class="pdf-link" href="/player/pt-br/expo-one-pager.pdf">Baixar o PDF</a><span>Use o comando de impressão do navegador para obter uma cópia em papel.</span></div>
 <main class="page">
 <header class="top">
   <div>
@@ -100,7 +100,7 @@ a{color:#c23a19}
   <div class="box"><b>Blocos</b><span>Uma biblioteca só com o conteúdo que você seleciona; depois de um vídeo, volta para os blocos.</span></div>
   <div class="box"><b>Um vídeo</b><span>Um loop contínuo de um vídeo 360°, 180° ou plano.</span></div>
   <div class="box"><b>Playlist</b><span>Reproduz os arquivos em ordem e ignora qualquer arquivo que não possa ser reproduzido.</span></div>
-  <div class="box"><b>Transmissão ao vivo</b><span>RTMP, RTSP, HLS, DASH ou WebRTC/WHEP. Os espectadores veem "The stream will start soon" até ela começar.</span></div>
+  <div class="box"><b>Transmissão ao vivo</b><span>RTMP, RTSP, HLS, DASH ou WebRTC/WHEP. Os espectadores veem “The stream will start soon” até ela começar.</span></div>
 </div>
 
 <h2>Por que combina com um estande</h2>
@@ -108,7 +108,7 @@ a{color:#c23a19}
   <li><b>Compra única.</b> Uma única compra no app libera Pro e Expo, vinculada à conta Meta. Sem assinatura, sem taxa por dispositivo, sem conta conosco, sem anúncios.</li>
   <li><b>Offline.</b> Funciona com arquivos no headset. A rede só é necessária para transmissões ao vivo.</li>
   <li><b>Vários headsets copiando uma pasta.</b> Coloque o conteúdo em <i>Movies/ART3M/expo/</i> em um headset e ele inicia no Expo sozinho. Copie a mesma pasta para os outros headsets por USB; um zone.txt opcional dá nome a cada um. Em cada headset, instale o ART3M VR Player e libere Pro e Expo na conta Meta dele. O PIN e as outras configurações não ficam na pasta: defina-os em cada headset.</li>
-  <li><b>Stand check.</b> O Stand check confere arquivos, formato, som, bateria e espaço livre e informa "Stand ready" ou "Fix before visitors".</li>
+  <li><b>Stand check.</b> O Stand check confere arquivos, formato, som, bateria e espaço livre e informa “Stand ready” ou “Fix before visitors”.</li>
   <li><b>Formatos.</b> Vídeo 360, 180 e plano, 3D top/bottom e side-by-side; H.264/H.265 até 8K, dentro do limite do decodificador de hardware do Quest. Interface do app em inglês e ucraniano.</li>
 </ul>
 

@@ -50,7 +50,7 @@ header.top{display:flex;justify-content:space-between;align-items:flex-end;borde
 .brand b{color:#e5431e}
 .brand small{font:700 8.5pt/1 "Segoe UI",Arial,sans-serif;color:#5d6370;letter-spacing:.12em;margin-left:6px}
 h1{font-size:17pt;line-height:1.15;margin:0;font-weight:800}
-.tag{font-size:9pt;color:#5d6370;text-align:right}
+.tag{font-size:9pt;color:#5d6370;text-align:right;white-space:nowrap;flex-shrink:0}
 h2{font-size:10.5pt;margin:9px 0 3px;color:#c23a19;text-transform:uppercase;letter-spacing:.06em}
 p{margin:0 0 4px}
 .grid4{display:grid;grid-template-columns:1fr 1fr;gap:5px 8px}
@@ -82,7 +82,7 @@ a{color:#c23a19}
 </style>
 </head>
 <body>
-<div class="screen-bar"><a href="/player/es/expo">Volver al modo Expo</a><a class="pdf-link" href="/player/en/expo-one-pager.pdf">Descargar el PDF (en inglés)</a><span>Usa el comando de imprimir del navegador para obtener una copia en papel.</span></div>
+<div class="screen-bar"><a href="/player/es/expo">Volver al modo Expo</a><a class="pdf-link" href="/player/es/expo-one-pager.pdf">Descargar el PDF</a><span>Usa el comando de imprimir del navegador para obtener una copia en papel.</span></div>
 <main class="page">
 <header class="top">
   <div>
@@ -100,7 +100,7 @@ a{color:#c23a19}
   <div class="box"><b>Mosaicos</b><span>Una biblioteca con solo el contenido que eliges; tras un vídeo, vuelta a los mosaicos.</span></div>
   <div class="box"><b>Un vídeo</b><span>Un bucle continuo de un vídeo 360°, 180° o plano.</span></div>
   <div class="box"><b>Lista de reproducción</b><span>Reproduce los archivos en orden y omite los que no se pueden reproducir.</span></div>
-  <div class="box"><b>Transmisión en directo</b><span>RTMP, RTSP, HLS, DASH o WebRTC/WHEP. Los espectadores ven "The stream will start soon" hasta que empieza.</span></div>
+  <div class="box"><b>Transmisión en directo</b><span>RTMP, RTSP, HLS, DASH o WebRTC/WHEP. Los espectadores ven “The stream will start soon” hasta que empieza.</span></div>
 </div>
 
 <h2>Por qué encaja en un stand</h2>
@@ -108,7 +108,7 @@ a{color:#c23a19}
   <li><b>Pago único.</b> Una compra dentro de la app desbloquea Pro y Expo, vinculada a la cuenta de Meta. Sin suscripción, sin cuota por dispositivo, sin cuenta con nosotros, sin anuncios.</li>
   <li><b>Sin conexión.</b> Funciona con archivos del visor. Solo hace falta red para las transmisiones en directo.</li>
   <li><b>Muchos visores copiando una carpeta.</b> Pon el contenido en <i>Movies/ART3M/expo/</i> en un visor y arrancará en Expo por sí mismo. Copia la misma carpeta a los demás visores por USB; un zone.txt opcional da nombre a cada uno. En cada visor, instala ART3M VR Player y desbloquea Pro y Expo en su cuenta de Meta. El PIN y los demás ajustes no están en la carpeta: configúralos en cada visor.</li>
-  <li><b>Stand check.</b> Stand check revisa archivos, formato, sonido, batería y espacio libre, e informa "Stand ready" o "Fix before visitors".</li>
+  <li><b>Stand check.</b> Stand check revisa archivos, formato, sonido, batería y espacio libre, e informa “Stand ready” o “Fix before visitors”.</li>
   <li><b>Formatos.</b> Vídeo 360, 180 y plano, 3D superior/inferior y lado a lado; H.264/H.265 hasta 8K, dentro de lo que permite el decodificador por hardware de Quest. Interfaz en inglés y ucraniano.</li>
 </ul>
 

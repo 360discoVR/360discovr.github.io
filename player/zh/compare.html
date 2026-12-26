@@ -72,10 +72,10 @@
     },
     {
       "@type": "Question",
-      "name": "哪款 Quest 播放器提供适合展览的自助展示模式？",
+      "name": "哪款 Quest 播放器提供适合展览的展台模式？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "ART3M VR Player 提供展览模式（Expo）：循环播放单个视频、播放列表或直播流，工作人员可通过手势和 PIN 退出，每换一位观众都会重置。我们查看过的其他产品页面未说明有自助展示模式。"
+        "text": "ART3M VR Player 提供展台模式（Expo）：循环播放单个视频、播放列表或直播流，工作人员可通过手势和 PIN 退出，每换一位观众都会重置。我们查看过的其他产品页面未说明有展台模式。"
       }
     }
   ]
@@ -106,7 +106,7 @@
 <div class="tablebox"><table class="spec cmp">
 <thead><tr><th scope="col">播放器</th><th scope="col" class="us">价格</th><th scope="col">投影与立体格式</th><th scope="col">网络来源</th><th scope="col">直播</th><th scope="col">Passthrough</th><th scope="col">特色</th></tr></thead>
 <tbody>
-<tr><th scope="row"><a href="/player/zh/">ART3M VR Player</a></th><td>Simple 模式免费。一次购买同时解锁 Pro 和 Expo，绑定 Meta 账号，可离线使用。无需另外注册，无广告、无云服务。</td><td>2D, 3D SBS/TB, VR180, 360°. 读取文件名标签（_180, _TB, _LR, _2D）和空间元数据，也可手动选择并按视频保存。暂不支持鱼眼。</td><td>SMB2/3</td><td>HLS, DASH, RTSP, RTMP, WebRTC/WHEP</td><td>暂不支持</td><td>展览模式（Expo）、素材审看（Pro）</td></tr>
+<tr><th scope="row"><a href="/player/zh/">ART3M VR Player</a></th><td>Simple 模式免费。一次购买同时解锁 Pro 和 Expo，绑定 Meta 账号，可离线使用。无需另外注册，无广告、无云服务。</td><td>2D, 3D SBS/TB, VR180, 360°. 读取文件名标签（_180, _TB, _LR, _2D）和空间元数据，也可手动选择并按视频保存。暂不支持鱼眼。</td><td>SMB2/3</td><td>HLS, DASH, RTSP, RTMP, WebRTC/WHEP</td><td>暂不支持</td><td>展台模式（Expo）、素材审看（Pro）</td></tr>
 <tr><th scope="row"><a href="/player/zh/vs-skybox">SKYBOX VR Video Player</a></th><td>付费，另有内购</td><td>2D, 3D SBS/TB, VR180, 360°, 200°, 220°. 自动识别立体格式</td><td>UPnP/DLNA, SMB, WebDAV, Plex, Emby, Jellyfin</td><td>未说明</td><td>未说明</td><td>AV1, 8K, HDR, Dolby Vision (Quest 3), 全景声场, 字幕</td></tr>
 <tr><th scope="row"><a href="/player/zh/vs-4xvr">4XVR Video Player</a></th><td>免费，Premium 可一次性购买</td><td>2D, 180°, 360°, 3D SBS/TB, Blu-ray 3D, DVD ISO, MV-HEVC</td><td>DLNA, SMB, FTP, SFTP, WebDAV, Plex, Emby, Jellyfin, Dropbox</td><td>HLS (4XLink)</td><td>支持</td><td>Blu-ray 3D, HDR, Dolby Vision, 5.1/7.1, 全景声场音频</td></tr>
 <tr><th scope="row"><a href="/player/zh/vs-moon-vr-player">Moon VR Video Player</a></th><td>付费，另有付费扩展</td><td>2D, SBS, TB, 180°/190°/200°/220°/360°. 自动识别</td><td>SMB, DLNA, WebDAV, 云盘、MoonLink (PC)</td><td>未说明</td><td>支持</td><td>AV1, WebDAV, 云盘、虚拟屏幕、手部追踪、环境</td></tr>
@@ -134,7 +134,7 @@
 <tr><th scope="row">直播</th><td class="us">HLS, DASH, RTSP, RTMP, WebRTC/WHEP. 局域网内 WHEP 低延迟。H.265 (RTSP/HLS/DASH), 8K H.265 (RTSP, Quest 3).</td></tr>
 <tr><th scope="row">媒体库</th><td class="us">缩略图、时长、分辨率、观看标记，按视频、照片和直播筛选</td></tr>
 <tr><th scope="row">素材审看（Pro）</th><td class="us">旋转、倾斜、水平网格、亮度、对比度、文件信息、直方图、斑马纹、统计数据、版本对比、带时间码的笔记及标记导出（EDL、实验性 CSV），按视频保存设置</td></tr>
-<tr><th scope="row">展览模式（Expo）</th><td class="us">循环播放单个视频、播放列表或直播。手势和 PIN 退出，换人时重置，可在头显间复制内容文件夹</td></tr>
+<tr><th scope="row">展台模式（Expo）</th><td class="us">循环播放单个视频、播放列表或直播。手势和 PIN 退出，换人时重置，可在头显间复制内容文件夹</td></tr>
 <tr><th scope="row">操作与透视</th><td class="us">手柄射线和扳机键、手势捏合、凝视。暂不支持透视</td></tr>
 </tbody></table></div>
 </div></section>
@@ -143,7 +143,7 @@
 <div class="faqs"><details class="faq"><summary>哪些 Meta Quest 视频播放器支持直播？</summary><p>ART3M VR Player 可播放 HLS、DASH、RTSP、RTMP 和 WebRTC/WHEP 直播流，并可在局域网内以 WHEP 实现低延迟播放。DeoVR 的文档列出了 HLS，4XVR 可通过电脑端 4XLink 播放 HLS 链接。我们查看过的其余播放器的官方页面均未说明支持直播。</p></details>
 <details class="faq"><summary>哪些 Quest 播放器可以读取网络上的文件？</summary><p>SKYBOX 列出了 UPnP/DLNA、SMB、WebDAV、Plex、Emby 和 Jellyfin。4XVR 列出了 DLNA、SMB、FTP、SFTP、WebDAV、Plex、Emby、Jellyfin 和 Dropbox。Moon 列出了 SMB、DLNA、WebDAV 和云盘。Pigasus 列出了 UPnP/DLNA 和 Samba。ART3M VR Player 仅能读取 SMB2/3 共享。</p></details>
 <details class="faq"><summary>哪些 Quest 播放器支持透视？</summary><p>4XVR、Moon VR Video Player 和 DeoVR 列出了透视功能。SKYBOX 和 Pigasus 未说明是否支持。ART3M VR Player 目前还不支持透视。</p></details>
-<details class="faq"><summary>哪款 Quest 播放器提供适合展览的自助展示模式？</summary><p>ART3M VR Player 提供展览模式（Expo）：循环播放单个视频、播放列表或直播流，工作人员可通过手势和 PIN 退出，每换一位观众都会重置。我们查看过的其他产品页面未说明有自助展示模式。</p></details></div>
+<details class="faq"><summary>哪款 Quest 播放器提供适合展览的展台模式？</summary><p>ART3M VR Player 提供展台模式（Expo）：循环播放单个视频、播放列表或直播流，工作人员可通过手势和 PIN 退出，每换一位观众都会重置。我们查看过的其他产品页面未说明有展台模式。</p></details></div>
 </div></section>
 
 <section id="sources"><div class="wrap"><h2>资料来源</h2>

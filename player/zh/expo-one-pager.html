@@ -50,7 +50,7 @@ header.top{display:flex;justify-content:space-between;align-items:flex-end;borde
 .brand b{color:#e5431e}
 .brand small{font:700 8.5pt/1 "Segoe UI",Arial,sans-serif;color:#5d6370;letter-spacing:.12em;margin-left:6px}
 h1{font-size:17pt;line-height:1.15;margin:0;font-weight:800}
-.tag{font-size:9pt;color:#5d6370;text-align:right}
+.tag{font-size:9pt;color:#5d6370;text-align:right;white-space:nowrap;flex-shrink:0}
 h2{font-size:10.5pt;margin:9px 0 3px;color:#c23a19;text-transform:uppercase;letter-spacing:.06em}
 p{margin:0 0 4px}
 .grid4{display:grid;grid-template-columns:1fr 1fr;gap:5px 8px}
@@ -82,7 +82,7 @@ a{color:#c23a19}
 </style>
 </head>
 <body>
-<div class="screen-bar"><a href="/player/zh/expo">返回 Expo 模式</a><a class="pdf-link" href="/player/en/expo-one-pager.pdf">下载 PDF（英文）</a><span>如需纸质版，请使用浏览器的打印功能。</span></div>
+<div class="screen-bar"><a href="/player/zh/expo">返回 Expo 模式</a><a class="pdf-link" href="/player/zh/expo-one-pager.pdf">下载 PDF</a><span>如需纸质版，请使用浏览器的打印功能。</span></div>
 <main class="page">
 <header class="top">
   <div>
@@ -100,7 +100,7 @@ a{color:#c23a19}
   <div class="box"><b>磁贴</b><span>只显示你选定内容的媒体库；看完一个视频后回到磁贴页。</span></div>
   <div class="box"><b>单个视频</b><span>一个 360°、180° 或平面视频无缝循环播放。</span></div>
   <div class="box"><b>播放列表</b><span>按顺序播放文件，并跳过无法播放的文件。</span></div>
-  <div class="box"><b>直播流</b><span>RTMP、RTSP、HLS、DASH 或 WebRTC/WHEP。直播开始前，观众会看到“直播即将开始”。</span></div>
+  <div class="box"><b>直播流</b><span>RTMP、RTSP、HLS、DASH 或 WebRTC/WHEP。直播开始前，观众会看到“The stream will start soon”（直播即将开始）。</span></div>
 </div>
 
 <h2>为什么适合展位</h2>
