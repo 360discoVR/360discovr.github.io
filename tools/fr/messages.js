@@ -22,7 +22,7 @@ window.toolMessages = {
   "Reopen the video after WebGL recovers.": "Rouvrez la vidéo une fois WebGL rétabli.",
   "Enter positive values for frame dimensions, frame rate and bitrate.": "Saisissez des valeurs positives pour les dimensions de l’image, la cadence et le débit.",
   "Frame exceeds 8192 × 4096. Try a smaller export.": "L’image dépasse 8192 × 4096 pixels. Essayez un export de résolution inférieure.",
-  "Try reducing the frame rate to ": "Cadence recommandée jusqu’à ",
+  "Try reducing the frame rate to ": "Essayez de réduire la cadence à ",
   "Above 120 Mbps playback may stutter. Lower the bitrate or test local playback.": "Au-delà de 120 Mbit/s, la lecture risque d’être saccadée. Réduisez le débit ou testez la lecture locale.",
   "Choose a listed codec. Other codecs are not assessed.": "Choisissez un codec dans la liste. Les autres codecs ne sont pas évalués.",
   "AV1 needs Quest 3 or 3S. Try H.265.": "AV1 nécessite un Quest 3 ou 3S. Essayez H.265.",

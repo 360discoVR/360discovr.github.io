@@ -40,7 +40,7 @@ window.toolMessages = {
   "Could not read a video track. Check the file format and integrity.": "No se pudo leer la pista de vídeo. Comprueba el formato y la integridad del archivo.",
   "Tag not found": "Etiqueta no encontrada",
   "Projection": "Proyección",
-  "Equirectangular": "Equirectangular",
+  "Equirectangular": "Equirrectangular",
   "Cubemap": "Mapa cúbico",
   "Mesh": "Malla",
   "Stereo layout": "Disposición estéreo",
