@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>VR для нерухомості й туризму — кіоск 360° на Meta Quest</title>
+<meta name="description" content="Показуйте нерухомість і туристичні напрямки на Meta Quest в офісах продажу, готелях та на ярмарках. Плитки, список чи повтор без меню, інтернету й підписки.">
+<link rel="canonical" href="https://360discovr.com/player/vr-for-real-estate-and-tourism">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="360discoVR">
+<meta property="og:title" content="VR для нерухомості й туризму — кіоск 360° на Meta Quest">
+<meta property="og:description" content="Показуйте нерухомість і туристичні напрямки на Meta Quest в офісах продажу, готелях та на ярмарках. Плитки, список чи повтор без меню, інтернету й підписки.">
+<meta property="og:url" content="https://360discovr.com/player/vr-for-real-estate-and-tourism">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:image" content="https://360discovr.com/player/img/cover.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="ART3M VR Player на тлі панорами Києва й Дніпра">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ART3M VR Player для Meta Quest",
+      "item": "https://360discovr.com/player/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Режим кіоску Expo",
+      "item": "https://360discovr.com/player/expo"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "VR для нерухомості й туризму",
+      "item": "https://360discovr.com/player/vr-for-real-estate-and-tourism"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Чи можна показувати огляди нерухомості й туристичних локацій у форматі 360° на Meta Quest?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Так. ART3M VR Player відтворює зі шолома відео 360°, 180°, пласке 2D та фото. Expo дає змогу вибрати плитки, список або повтор без меню для відвідувача."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Який сценарій Expo вибрати для офісу продажу?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Плитки зручні для вибору об’єкта чи напрямку. Після кожного фільму глядач повертається до плиток. Для постійної добірки у вестибюлі готелю чи на ярмарку підійде список."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Чи потрібен інтернет на ярмарку чи в готелі?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ні. Відео відтворюються із шолома. Мережа потрібна лише для трансляцій або завантаження зі спільної папки комп’ютера."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Як оновлювати матеріали між подіями?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Замініть файли в Movies/ART3M/expo на кожному шоломі через USB, із USB-накопичувача чи SD-карти або завантажте зі спільної папки Windows чи Mac через Wi-Fi."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Чи можна показати локацію наживо?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Так, якщо камера передає потік RTMP, RTSP, HLS, DASH або WebRTC/WHEP. Під час тесту HD 1920 × 960 при 30 кадрах/с працювало стабільно через Wi-Fi. Спочатку перевірте Wi-Fi на місці."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Чи зберігає продавець контроль під час огляду клієнтом?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Так. Продавець утримує Menu лівого контролера 2,5 секунди або клієнт дивиться на підлогу чи стелю. У меню оператора доступні продовження, бібліотека, налаштування та вихід із застосунку. Меню можна захистити PIN-кодом."
+      }
+    }
+  ]
+}
+</script>
+<link rel="icon" href="/assets/frame-mark.png" type="image/png" sizes="64x64">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="/player/expo.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="/player/" aria-label="ART3M VR Player">
+        <svg viewBox="0 0 108 82" aria-hidden="true"><path d="M36 8 L90 41 L36 74 Z" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.30)" stroke-width="1.5" stroke-linejoin="round"/><path d="M24 8 L78 41 L24 74 Z" fill="rgba(255,84,46,.38)" stroke="rgba(255,138,100,.65)" stroke-width="1.5" stroke-linejoin="round"/><path d="M12 8 L66 41 L12 74 Z" fill="rgba(255,255,255,.94)" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        <div class="word">ART<b>3</b>M<small>VR PLAYER</small></div>
+      </a>
+      <nav class="lang" aria-label="Навігація"><a href="/">360discoVR ↗</a><a href="/player/">ART3M VR Player</a><a href="/player/compare">Порівняння</a><a href="/player/expo">Expo</a></nav>
+    </div>
+    <h1 class="title">VR для нерухомості й туризму — кіоск 360° на Meta Quest</h1>
+    <p class="lead">Дайте покупцеві чи туристу відчути місце ще до візиту. Режим Expo в ART3M VR Player перетворює Meta Quest на вітрину 360° для офісів продажу, готелів і туристичних ярмарків. Гість обирає місце з плиток і дивиться фільм. Наступний починає спочатку.</p>
+    <p class="checked">Для Meta Quest 2, Pro, 3 і 3S · Перевірено в грудні 2026 року</p>
+    <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Отримати в Meta Horizon Store</a><a class="btn" href="/player/expo">Докладніше про Expo</a></div>
+  </div>
+</header>
+
+<main>
+
+<section id="problem"><div class="wrap">
+  <span class="eyebrow">Завдання</span>
+  <h2>Фото й пласке відео не дають повного відчуття простору</h2>
+  <div class="prose">
+    <p>За хвилину-дві в офісі продажу чи на туристичному стенді потрібно передати простір і атмосферу. У звичайному плеєрі гість бачить зайві меню, налаштування й файли, тому працівник мусить постійно допомагати.</p>
+  </div>
+</div></section>
+
+<section id="solution"><div class="wrap">
+  <span class="eyebrow">Рішення з Expo</span>
+  <h2>Що дає Expo для презентації</h2>
+  <div class="cards">
+    <article class="card"><h3>Плитки з мініатюрами</h3><p>Гість вибирає об’єкт або напрямок і повертається до плиток після перегляду. Доступні відео й фото.</p></article>
+    <article class="card"><h3>Чистий кадр</h3><p>Без панелей і кнопок поверх зображення. Стік та кнопки A/X не діють.</p></article>
+    <article class="card"><h3>Новий показ для кожного</h3><p>Задайте «Відео спочатку» під час надягання, щоб кожен гість бачив першу сцену.</p></article>
+    <article class="card"><h3>Без інтернету</h3><p>Матеріали відтворюються із шолома. Це зручно на ярмарку чи у вестибюлі готелю.</p></article>
+    <article class="card"><h3>Формати</h3><p>Відео 360°, 180°, пласке 2D, стерео 3D з кадрами поруч або один над одним. Субтитри .srt чи .vtt.</p></article>
+    <article class="card"><h3>Оновлення копіюванням</h3><p>Замініть вміст папки через USB на кожному шоломі, щоб оновити пропозицію.</p></article>
+  </div>
+  <div class="shots"><figure class="shot"><img src="/player/img/picker_en.jpg" alt="На екрані 12 мініатюр відео, фото й трансляції. Дві вибрано для кіоску" loading="lazy" width="1600" height="1000"><figcaption>Вибирайте вміст стенда за мініатюрами.</figcaption></figure><figure class="shot"><img src="/player/img/wizard_1_en.jpg" alt="Перший крок майстра Expo — вибір плиток, одного відео, списку або трансляції" loading="lazy" width="1600" height="1000"><figcaption>Крок 1 у майстрі Expo. Виберіть сценарій.</figcaption></figure></div>
+</div></section>
+
+<section id="setup"><div class="wrap">
+  <span class="eyebrow">Рекомендовані налаштування</span>
+  <h2>Презентація нерухомості або напрямків</h2>
+  <ol class="lead-list">
+    <li><strong>Сценарій —</strong> «Плитки» для вибору місця або «Список відтворення» для фіксованої екскурсії у вестибюлі.</li>
+    <li><strong>Новий глядач —</strong> відео спочатку під час надягання шолома.</li>
+    <li><strong>PIN-код —</strong> задайте код, щоб меню оператора відкривав лише персонал.</li>
+    <li><strong>Копіювання папки —</strong> підготуйте один шолом і перенесіть <code>Movies/ART3M/expo/</code> на інші, а назву кожного задайте в <code>zone.txt</code>.</li>
+  </ol>
+  <p>Покрокова інструкція — <a href="/player/quest-kiosk-setup">Налаштування кіоску на Quest</a>.</p>
+</div></section>
+
+<section id="tips"><div class="wrap">
+  <span class="eyebrow">Практичні поради</span>
+  <h2>Як провести показ</h2>
+  <ul class="lead-list">
+    <li><strong>Вибір із плиток —</strong> увімкніть «Плитки», щоб клієнт обрав об’єкт чи напрямок і після кожного фільму повертався до вибору.</li>
+    <li><strong>У присутності продавця —</strong> продавець виконує роль оператора, супроводжує показ поясненнями й виходить з Expo утриманням лівої кнопки Menu 2,5 секунди.</li>
+    <li><strong>Трансляція з місця —</strong> Expo підтримує прямий ефір, наприклад із камери на будмайданчику чи курорті. Заздалегідь перевірте Wi-Fi на місці. До початку глядачі бачать «Трансляція скоро розпочнеться».</li>
+    <li><strong>Перегляд сидячи (загальна практика) —</strong> так гостям зручніше й безпечніше в людному офісі чи на ярмарку.</li>
+    <li><strong>Короткі фільми (загальна практика) —</strong> обмежте тривалість, щоб наступний клієнт також встиг спробувати.</li>
+    <li>Перевіряйте стенд до відкриття та заряджайте шоломи між візитами.</li>
+  </ul>
+</div></section>
+
+<section id="limits"><div class="wrap">
+  <div class="limits">
+    <h2>Обмеження</h2>
+    <p>Відвідувач може вийти із застосунку кнопкою Meta, яку плеєр не блокує. Дивіться, <a href="/player/keep-visitors-in-video">що Expo блокує і що залишається доступним</a>. Для повного блокування закріпіть ART3M через ManageXR чи ArborXR. Дивіться <a href="/player/expo-vs-mdm">Expo, ManageXR та ArborXR</a>.</p>
+  </div>
+</div></section>
+
+
+<section id="faq"><div class="wrap">
+  <span class="eyebrow">Запитання</span>
+  <h2>Поширені запитання</h2>
+  <div class="faqs"><details class="faq"><summary>Чи можна показувати огляди нерухомості й туристичних локацій у форматі 360° на Meta Quest?</summary><p>Так. ART3M VR Player відтворює зі шолома відео 360°, 180°, пласке 2D та фото. Expo дає змогу вибрати плитки, список або повтор без меню для відвідувача.</p></details>
+<details class="faq"><summary>Який сценарій Expo вибрати для офісу продажу?</summary><p>Плитки зручні для вибору об’єкта чи напрямку. Після кожного фільму глядач повертається до плиток. Для постійної добірки у вестибюлі готелю чи на ярмарку підійде список.</p></details>
+<details class="faq"><summary>Чи потрібен інтернет на ярмарку чи в готелі?</summary><p>Ні. Відео відтворюються із шолома. Мережа потрібна лише для трансляцій або завантаження зі спільної папки комп’ютера.</p></details>
+<details class="faq"><summary>Як оновлювати матеріали між подіями?</summary><p>Замініть файли в Movies/ART3M/expo на кожному шоломі через USB, із USB-накопичувача чи SD-карти або завантажте зі спільної папки Windows чи Mac через Wi-Fi.</p></details>
+<details class="faq"><summary>Чи можна показати локацію наживо?</summary><p>Так, якщо камера передає потік RTMP, RTSP, HLS, DASH або WebRTC/WHEP. Під час тесту HD 1920 × 960 при 30 кадрах/с працювало стабільно через Wi-Fi. Спочатку перевірте Wi-Fi на місці.</p></details>
+<details class="faq"><summary>Чи зберігає продавець контроль під час огляду клієнтом?</summary><p>Так. Продавець утримує Menu лівого контролера 2,5 секунди або клієнт дивиться на підлогу чи стелю. У меню оператора доступні продовження, бібліотека, налаштування та вихід із застосунку. Меню можна захистити PIN-кодом.</p></details></div>
+</div></section>
+
+<section id="more"><div class="wrap">
+  <h2>Дивіться також</h2>
+  <div class="related"><a href="/player/expo">Режим Expo</a><a href="/player/vr-for-museums">VR для музеїв</a><a href="/player/vr-for-exhibitions">VR для виставок</a><a href="/player/vr-for-education">VR для освіти</a><a href="/player/quest-kiosk-setup">Налаштування кіоску на Quest</a><a href="/player/multiple-headsets-same-video">Одне відео на кількох шоломах</a><a href="/player/keep-visitors-in-video">Як уникнути випадкового виходу з відео</a><a href="/player/expo-vs-mdm">Expo, ManageXR та ArborXR</a><a href="/player/projects">Проєкти VR-зон</a><a href="/player/expo-one-pager">Пам’ятка Expo</a></div>
+  <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Отримати в Meta Horizon Store</a><a class="btn" href="/player/">Про ART3M VR Player</a></div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h3 style="color:var(--fg)">Контакти</h3>
+  <p><a href="/#contact">Зв’язатися з 360discoVR</a> · <a href="https://www.instagram.com/360discovr/" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/360discovr" rel="noopener">Facebook</a></p>
+  <p class="footnav"><a href="/player/">ART3M VR Player</a><a href="/player/expo">Режим кіоску Expo</a><a href="/player/compare">Порівняння плеєрів 360° для Quest</a><a href="/player/privacy">Політика конфіденційності</a><a href="/">360discovr.com</a></p>
+  <p>Назви продуктів є торговельними марками відповідних власників. ART3M VR Player розробляє 360discoVR.</p>
+</div></footer>
+</body>
+</html>

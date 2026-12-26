@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Meta Quest用ART3M VR Playerの更新履歴</title>
+<meta name="description" content="Meta Quest用360°動画プレーヤーART3M VR Playerのバージョン別リリースノート。新機能、改善点、不具合の修正を紹介します。">
+<link rel="canonical" href="https://360discovr.com/player/ja/updates">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="360discoVR">
+<meta property="og:title" content="Meta Quest用ART3M VR Playerの更新履歴">
+<meta property="og:description" content="Meta Quest用360°動画プレーヤーART3M VR Playerのバージョン別リリースノート。新機能、改善点、不具合の修正を紹介します。">
+<meta property="og:url" content="https://360discovr.com/player/ja/updates">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="uk_UA">
+<meta property="og:image" content="https://360discovr.com/player/img/cover.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "inLanguage": "ja",
+  "url": "https://360discovr.com/player/ja/updates",
+  "name": "Meta Quest用ART3M VR Playerの更新履歴",
+  "description": "Meta Quest用360°動画プレーヤーART3M VR Playerのバージョン別リリースノート。新機能、改善点、不具合の修正を紹介します。",
+  "about": {
+    "@type": "SoftwareApplication",
+    "name": "ART3M VR Player",
+    "operatingSystem": "Meta Quest",
+    "url": "https://360discovr.com/player/ja/"
+  }
+}
+</script>
+<link rel="icon" href="/assets/frame-mark.png" type="image/png" sizes="64x64">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="../style.css">
+<style>
+  .rel h2{margin-top:8px;display:flex;flex-wrap:wrap;align-items:baseline;gap:12px}
+  .rel h2 .note{font:500 .9rem/1 var(--mono)}
+  .rel li{max-width:75ch}
+  .rel h3{font-size:1rem;margin-top:6px}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="/player/ja/" style="color:inherit;text-decoration:none">
+        <svg viewBox="0 0 108 82" aria-hidden="true">
+          <path d="M36 8 L90 41 L36 74 Z" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.30)" stroke-width="1.5" stroke-linejoin="round"/>
+          <path d="M24 8 L78 41 L24 74 Z" fill="rgba(255,84,46,.38)" stroke="rgba(255,138,100,.65)" stroke-width="1.5" stroke-linejoin="round"/>
+          <path d="M12 8 L66 41 L12 74 Z" fill="rgba(255,255,255,.94)" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/>
+        </svg>
+        <div class="word">ART<b>3</b>M<small>VR PLAYER</small></div>
+      </a>
+      <nav class="lang" aria-label="言語"></nav>
+    </div>
+    <h1 style="font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;margin-top:18px">更新履歴</h1>
+    <p class="lead">ART3M VR Playerの変更点です。アップデートはMeta Horizon Storeから自動で配信されます。 <a href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" target="_blank" rel="noopener">Meta Horizon Storeで入手</a></p>
+  </div>
+</header>
+
+<main class="rel">
+
+<section id="v1-31-5"><div class="wrap">
+  <h2>1.31.5 <span class="note">2026年12月25日</span></h2>
+  <div class="box ok">
+    <ul>
+      <li>タイムコード付きのメモを編集マーカーとしてDaVinci Resolve用EDLやCSV（試験機能）にも保存できるようになりました。</li>
+      <li>ファイル情報でQuest 2とQuest 3を区別し、顧客のヘッドセットに合わせて動画を確認できます。</li>
+      <li>WebRTCまたはRTMPでH.265を使ったライブ配信に対して、対処法を明示します。</li>
+      <li>メモ、設定、配信リストがUSB接続したパソコンにすぐ表示されます。</li>
+      <li>ヘルプに画像を追加しました。</li>
+      <li>同じファイルがヘッドセットにある場合、両方を保存、置き換え、キャンセルから選べます。</li>
+      <li>ファイル名が <code>Clip_VR180_LR</code> のような動画は、最初から180°の3Dで開きます。</li>
+      <li>パソコンからの再生時にWi-Fiが遅い場合は通知し、動画を閉じると元のフォルダーに戻ります。</li>
+    </ul>
+  </div>
+</div></section>
+
+<section id="v1-30-22"><div class="wrap">
+  <h2>1.30.22 <span class="note">2026年12月1日</span></h2>
+  <div class="box ok">
+    <ul>
+      <li>ART3M VR PlayerをMeta Horizon Storeで一般公開しました。招待は不要です。</li>
+      <li>シンプルモードは無料です。アプリ内で1回購入するとプロとExpoの両方が使えます。購入はMetaアカウントに紐付き、再インストール後に復元されます。</li>
+    </ul>
+  </div>
+</div></section>
+
+<section id="v1-30-14"><div class="wrap">
+  <h2>1.30.14 <span class="note">2026年11月24日</span></h2>
+  <div class="box ok">
+    <ul>
+      <li>RTSP配信が復旧しました。以前はコーデックを問わず4K、8Kとも最初のフレームで停止していました。RTSPで8KのH.265も再生できます。</li>
+      <li>H.264は全プロトコルに、H.265（HEVC）はRTSP、HLS、DASHに対応します。RTMPとWebRTCではH.264のみ使えます。ヘルプの「配信に接続」をご覧ください。</li>
+      <li>開発者向けレポートを保存すると、USB接続したパソコンにすぐ表示されます。以前は再起動までフォルダーが空に見えることがありました。保存失敗時はボタンの下に理由が表示されます。</li>
+    </ul>
+  </div>
+</div></section>
+
+<section id="v1-30-11"><div class="wrap">
+  <h2>1.30.11 <span class="note">2026年11月22日</span></h2>
+  <div class="box">
+    <h3>新機能</h3>
+    <ul>
+      <li>操作パネルを文字からアイコンに変更。タイルでライブラリ、スライダーで詳細設定を開きます。上の小さな✕ですぐに隠せます。</li>
+      <li>再生中の詳細設定は操作部の横か中央に表示できます。中央にはライブラリ、±10秒、一時停止、シーク、音量、閉じるボタン付きの小型バーがあります。「設定」→「再生」→「動画再生中の詳細設定」から選びます。</li>
+      <li>ヘッドセット内のヘルプに検索キーと項目（入門、映像と音声、ネットワーク、Expo）を追加。長い記事は上下キーや視線でスクロールできます。「開く」で該当する設定へ移動し強調表示します。</li>
+      <li>親指と人差し指をつまむと、コントローラーのトリガーと同様にクリックできます。Expoでは手の動きで上映を妨げません。</li>
+      <li>WebRTC（WHEP）でローカルネットワーク上の低遅延ライブ配信に対応。映像はH.264、音声はOpusです。</li>
+      <li>プレーヤー内のコントローラーの外観をQuestシステムと統一しました。</li>
+    </ul>
+    <h3>修正と改善</h3>
+    <ul>
+      <li>ライブラリに8K動画のプレビュー、タイルの状態（作成中、アクセス不可、フレーム取得不可）、配信アイコンを追加しました。</li>
+      <li>「この動画用に保存」でヘッドセットへの保存、動画と同じ場所への保存、失敗を区別します。再起動後は最新の保存内容を使います。</li>
+      <li>Expoの設定ガイドに実際の終了操作と同じ所要時間を表示します。</li>
+      <li>使用ログと開発者向けレポートにアドレス、ファイル名、パス、入力内容を含めないようにしました。</li>
+    </ul>
+  </div>
+</div></section>
+
+<section id="v1-27-2"><div class="wrap">
+  <h2>1.27.2 <span class="note">2026年11月21日</span></h2>
+  <div class="box">
+    <ul>
+      <li>トリガーを離した際に手が少し動いても、シークバーやスライダーが狙った位置からずれなくなりました。</li>
+      <li>Meta Horizon Storeの購入確認に対応しました。オフラインでも動作します。</li>
+    </ul>
+  </div>
+</div></section>
+
+<section id="v1-27-1"><div class="wrap">
+  <h2>1.27.1 <span class="note">2026年11月16日</span></h2>
+  <div class="box">
+    <ul>
+      <li>HLS、DASH、WebRTCの配信が復旧しました。切断時は待機メッセージを1件だけ表示し、自動で再接続します。</li>
+      <li>ネットワーク上のパソコンに接続するとすぐにガイドを表示し、前回のフォルダーを直接開きます。Wi-Fiが遅い場合は通知からヘッドセットにダウンロードできます。</li>
+      <li>キーボードの数字の横に削除キー、パスワード欄に「表示」を追加しました。</li>
+      <li>シンプルモードでは動画を回転しません。</li>
+      <li>「設定」→「システム」に匿名の使用ログと開発者向けレポートがあります。記録内容については次をご覧ください。 <a href="/player/ja/privacy">プライバシーポリシー</a>.</li>
+    </ul>
+  </div>
+</div></section>
+
+</main>
+
+<footer id="contact"><div class="wrap">
+  <p>ご意見・不具合報告 <a class="mail" href="mailto:artemkysliakov@gmail.com">artemkysliakov@gmail.com</a></p>
+  <p><a href="/player/ja/">ART3M VR Player</a> · <a href="/player/ja/privacy">プライバシーポリシー</a> · <a href="/ja/">360discovr.com</a></p>
+</div></footer>
+</body>
+</html>

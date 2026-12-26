@@ -2,17 +2,99 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://360discovr.com/</loc>
-    <lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/index_en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/index_en"/>
   </url>
   <url>
     <loc>https://360discovr.com/index_en</loc>
-    <lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/index_en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/index_en"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/de/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/index_en"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/index_en"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/index_en"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/index_en"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/es/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/index_en"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/index_en"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/pt-br/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/index_en"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/index_en"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/index_en"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/index_en"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/zh/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/index_en"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/index_en"/>
   </url>
   <url>
     <loc>https://360discovr.com/player/</loc>
@@ -266,7 +348,99 @@
   </url>
   <url>
     <loc>https://360discovr.com/timeline/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/timeline/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/timeline/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/timeline/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/timeline/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/timeline/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/timeline/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/timeline/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/timeline/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/timeline/en/"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/timeline/en/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/timeline/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/timeline/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/timeline/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/timeline/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/timeline/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/timeline/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/timeline/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/timeline/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/timeline/en/"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/timeline/de/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/timeline/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/timeline/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/timeline/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/timeline/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/timeline/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/timeline/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/timeline/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/timeline/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/timeline/en/"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/timeline/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/timeline/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/timeline/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/timeline/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/timeline/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/timeline/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/timeline/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/timeline/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/timeline/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/timeline/en/"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/timeline/es/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/timeline/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/timeline/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/timeline/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/timeline/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/timeline/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/timeline/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/timeline/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/timeline/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/timeline/en/"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/timeline/pt-br/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/timeline/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/timeline/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/timeline/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/timeline/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/timeline/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/timeline/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/timeline/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/timeline/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/timeline/en/"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/timeline/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/timeline/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/timeline/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/timeline/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/timeline/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/timeline/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/timeline/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/timeline/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/timeline/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/timeline/en/"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/timeline/zh/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/timeline/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/timeline/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/timeline/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/timeline/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/timeline/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/timeline/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/timeline/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/timeline/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/timeline/en/"/>
   </url>
   <url>
     <loc>https://360discovr.com/windows-player/en/compare</loc>
@@ -1999,11 +2173,1313 @@
   </url>
   <url>
     <loc>https://360discovr.com/files/privacy</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/privacy"/>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <url>
     <loc>https://360discovr.com/files/en/privacy</loc>
-    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/files/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/files/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/files/en/privacy"/>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/de/privacy</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/es/privacy</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/fr/privacy</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/ja/privacy</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/pt-br/privacy</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/files/zh/privacy</loc>
+    <lastmod>2026-12-26</lastmod>
   </url>
   <!--/files-->
+  <url>
+    <loc>https://360discovr.com/tools/360-video-preview</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/360-video-preview"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/en/360-video-preview</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/360-video-preview"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/de/360-video-preview</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/360-video-preview"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/fr/360-video-preview</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/360-video-preview"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/es/360-video-preview</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/360-video-preview"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/pt-br/360-video-preview</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/360-video-preview"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/ja/360-video-preview</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/360-video-preview"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/zh/360-video-preview</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/360-video-preview"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/360-video-preview"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/en/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/de/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/es/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/pt-br/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/zh/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/quest-compatibility</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/quest-compatibility"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/en/quest-compatibility</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/quest-compatibility"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/de/quest-compatibility</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/quest-compatibility"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/fr/quest-compatibility</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/quest-compatibility"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/es/quest-compatibility</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/quest-compatibility"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/pt-br/quest-compatibility</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/quest-compatibility"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/ja/quest-compatibility</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/quest-compatibility"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/zh/quest-compatibility</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/quest-compatibility"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/quest-compatibility"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/video-bitrate-calculator</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/video-bitrate-calculator"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/en/video-bitrate-calculator</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/video-bitrate-calculator"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/de/video-bitrate-calculator</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/video-bitrate-calculator"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/fr/video-bitrate-calculator</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/video-bitrate-calculator"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/es/video-bitrate-calculator</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/video-bitrate-calculator"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/pt-br/video-bitrate-calculator</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/video-bitrate-calculator"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/ja/video-bitrate-calculator</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/video-bitrate-calculator"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/zh/video-bitrate-calculator</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/video-bitrate-calculator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/video-bitrate-calculator"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/video-metadata-inspector</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/video-metadata-inspector"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/en/video-metadata-inspector</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/video-metadata-inspector"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/de/video-metadata-inspector</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/video-metadata-inspector"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/fr/video-metadata-inspector</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/video-metadata-inspector"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/es/video-metadata-inspector</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/video-metadata-inspector"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/pt-br/video-metadata-inspector</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/video-metadata-inspector"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/ja/video-metadata-inspector</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/video-metadata-inspector"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/zh/video-metadata-inspector</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/video-metadata-inspector"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/video-metadata-inspector"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/vr-exhibition-calculator</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/vr-exhibition-calculator"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/en/vr-exhibition-calculator</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/vr-exhibition-calculator"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/de/vr-exhibition-calculator</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/vr-exhibition-calculator"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/fr/vr-exhibition-calculator</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/vr-exhibition-calculator"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/es/vr-exhibition-calculator</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/vr-exhibition-calculator"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/pt-br/vr-exhibition-calculator</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/vr-exhibition-calculator"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/ja/vr-exhibition-calculator</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/vr-exhibition-calculator"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/zh/vr-exhibition-calculator</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/vr-exhibition-calculator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/vr-exhibition-calculator"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/vr-video-filename-generator</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/vr-video-filename-generator"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/en/vr-video-filename-generator</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/vr-video-filename-generator"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/de/vr-video-filename-generator</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/vr-video-filename-generator"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/fr/vr-video-filename-generator</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/vr-video-filename-generator"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/es/vr-video-filename-generator</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/vr-video-filename-generator"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/pt-br/vr-video-filename-generator</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/vr-video-filename-generator"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/ja/vr-video-filename-generator</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/vr-video-filename-generator"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/tools/zh/vr-video-filename-generator</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/vr-video-filename-generator"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/vr-video-filename-generator"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/apps/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/apps/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/apps/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/apps/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/apps/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/apps/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/apps/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/apps/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/apps/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/apps/en/"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/apps/en/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/apps/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/apps/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/apps/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/apps/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/apps/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/apps/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/apps/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/apps/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/apps/en/"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/apps/de/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/apps/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/apps/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/apps/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/apps/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/apps/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/apps/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/apps/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/apps/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/apps/en/"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/apps/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/apps/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/apps/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/apps/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/apps/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/apps/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/apps/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/apps/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/apps/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/apps/en/"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/apps/es/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/apps/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/apps/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/apps/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/apps/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/apps/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/apps/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/apps/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/apps/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/apps/en/"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/apps/pt-br/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/apps/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/apps/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/apps/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/apps/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/apps/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/apps/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/apps/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/apps/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/apps/en/"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/apps/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/apps/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/apps/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/apps/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/apps/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/apps/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/apps/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/apps/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/apps/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/apps/en/"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/apps/zh/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://360discovr.com/apps/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://360discovr.com/apps/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://360discovr.com/apps/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://360discovr.com/apps/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://360discovr.com/apps/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/apps/pt-br/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://360discovr.com/apps/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/apps/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://360discovr.com/apps/en/"/>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/compare</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/de/compare</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/de/privacy</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/de/projects</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/de/updates</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/de/vs-4xvr</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/de/vs-deovr</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/de/vs-moon-vr-player</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/de/vs-pigasus</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/de/vs-skybox</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/de/windows-privacy</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/es/compare</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/es/privacy</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/es/projects</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/es/updates</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/es/vs-4xvr</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/es/vs-deovr</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/es/vs-moon-vr-player</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/es/vs-pigasus</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/es/vs-skybox</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/es/windows-privacy</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/expo-one-pager</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/expo-vs-mdm</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/expo</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/fr/compare</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/fr/privacy</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/fr/projects</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/fr/updates</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/fr/vs-4xvr</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/fr/vs-deovr</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/fr/vs-moon-vr-player</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/fr/vs-pigasus</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/fr/vs-skybox</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/fr/windows-privacy</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/ja/compare</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/ja/privacy</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/ja/projects</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/ja/updates</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/ja/vs-4xvr</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/ja/vs-deovr</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/ja/vs-moon-vr-player</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/ja/vs-pigasus</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/ja/vs-skybox</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/ja/windows-privacy</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/keep-visitors-in-video</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/multiple-headsets-same-video</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/projects</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/pt-br/compare</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/pt-br/privacy</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/pt-br/projects</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/pt-br/updates</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/pt-br/vs-4xvr</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/pt-br/vs-deovr</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/pt-br/vs-moon-vr-player</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/pt-br/vs-pigasus</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/pt-br/vs-skybox</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/pt-br/windows-privacy</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/quest-kiosk-setup</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/vr-for-education</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/vr-for-exhibitions</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/vr-for-museums</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/vr-for-real-estate-and-tourism</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/vs-4xvr</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/vs-deovr</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/vs-moon-vr-player</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/vs-pigasus</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/vs-skybox</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/zh/compare</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/zh/privacy</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/zh/projects</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/zh/updates</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/zh/vs-4xvr</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/zh/vs-deovr</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/zh/vs-moon-vr-player</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/zh/vs-pigasus</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/zh/vs-skybox</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/player/zh/windows-privacy</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/compare</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/de/compare</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/de/gopro-vr-player-alternative</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/de/vs-deovr</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/de/vs-heresphere</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/de/vs-skybox</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/de/vs-vlc</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/de/vs-whirligig</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/es/compare</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/es/gopro-vr-player-alternative</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/es/vs-deovr</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/es/vs-heresphere</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/es/vs-skybox</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/es/vs-vlc</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/es/vs-whirligig</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/fr/compare</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/fr/gopro-vr-player-alternative</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/fr/vs-deovr</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/fr/vs-heresphere</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/fr/vs-skybox</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/fr/vs-vlc</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/fr/vs-whirligig</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/gopro-vr-player-alternative</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/ja/compare</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/ja/gopro-vr-player-alternative</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/ja/vs-deovr</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/ja/vs-heresphere</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/ja/vs-skybox</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/ja/vs-vlc</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/ja/vs-whirligig</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/pt-br/compare</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/pt-br/gopro-vr-player-alternative</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/pt-br/vs-deovr</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/pt-br/vs-heresphere</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/pt-br/vs-skybox</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/pt-br/vs-vlc</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/pt-br/vs-whirligig</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/vs-deovr</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/vs-heresphere</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/vs-skybox</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/vs-vlc</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/vs-whirligig</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/zh/compare</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/zh/gopro-vr-player-alternative</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/zh/vs-deovr</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/zh/vs-heresphere</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/zh/vs-skybox</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/zh/vs-vlc</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://360discovr.com/windows-player/zh/vs-whirligig</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
 </urlset>

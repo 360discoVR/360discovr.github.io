@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Одне відео 360° на кількох шоломах Quest без інтернету</title>
+<meta name="description" content="Налаштуйте однаковий офлайн-показ на кількох Quest через USB. Скопіюйте папку expo, назвіть зони, налаштуйте список. Без синхронізації.">
+<link rel="canonical" href="https://360discovr.com/player/multiple-headsets-same-video">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="360discoVR">
+<meta property="og:title" content="Одне відео 360° на кількох шоломах Quest без інтернету">
+<meta property="og:description" content="Налаштуйте однаковий офлайн-показ на кількох Quest через USB. Скопіюйте папку expo, назвіть зони, налаштуйте список. Без синхронізації.">
+<meta property="og:url" content="https://360discovr.com/player/multiple-headsets-same-video">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:image" content="https://360discovr.com/player/img/cover.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="ART3M VR Player на тлі панорами Києва й Дніпра">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ART3M VR Player для Meta Quest",
+      "item": "https://360discovr.com/player/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Режим Expo",
+      "item": "https://360discovr.com/player/expo"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Одне відео на кількох шоломах",
+      "item": "https://360discovr.com/player/multiple-headsets-same-video"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Чи можна синхронізувати відео на кількох Quest в ART3M?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ні. Кожен шолом починає показ самостійно, коли його надягають. Для синхронного перегляду потрібен окремий клас плеєрів."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Як швидко налаштувати кілька шоломів?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Підготуйте один шолом і перенесіть Movies/ART3M/expo/ на решту через USB. На кожному встановіть ART3M VR Player, відкрийте Pro й Expo в його обліковому записі Meta. PIN-код і параметри задайте окремо, у папці їх немає. У кожній копії змініть лише назву зони у zone.txt."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Чи потрібен Wi-Fi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ні. Expo працює офлайн із файлами на шоломі. Мережа потрібна лише для трансляцій."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Чи можна відтворювати відео по черзі?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Так. Додайте рядок mode=playlist до expo/zone.txt. Файли відтворюватимуться по черзі, недоступні плеєр пропустить."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "Як показати одне відео 360° на кількох шоломах Quest офлайн",
+  "description": "Налаштуйте однаковий офлайн-показ на кількох Quest через USB. Скопіюйте папку expo, назвіть зони, налаштуйте список. Без синхронізації.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Налаштуйте перший шолом",
+      "text": "Установіть ART3M VR Player, відкрийте Expo, скопіюйте відео в Movies/ART3M/expo/ через USB. Запустіть Expo та перевірте стенд."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Додайте zone.txt",
+      "text": "Створіть expo/zone.txt у тій самій папці. У першому рядку вкажіть назву зони для меню оператора. Різні назви (наприклад, «Зала 1, стенд 3») допоможуть розрізняти шоломи. Для послідовного відтворення кількох файлів додайте mode=playlist."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Скопіюйте папку на решту шоломів",
+      "text": "Скопіюйте готову папку через USB у Movies/ART3M/expo/ на кожному однаковому шоломі. Установіть ART3M VR Player, відкрийте Pro й Expo в кожному обліковому записі Meta. PIN-код та інші параметри не входять до папки, задайте їх окремо. За наявності файлів у папці застосунок одразу відкриває Expo. У копіях змінюйте лише zone.txt."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Перевірте стенд на кожному шоломі",
+      "text": "Кожен шолом перевірить свої файли, заряд і місце та покаже «Стенд готовий», «Готовий із зауваженнями» або «Виправте до приходу відвідувачів». Перевірте PIN-код і параметри зміни глядача на кожному пристрої."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Оновлюйте вміст так само",
+      "text": "Замініть файли в папці expo кожного шолома й повторіть перевірку. Порожня чи видалена папка повертає звичайний режим."
+    }
+  ]
+}
+</script>
+<link rel="icon" href="/assets/frame-mark.png" type="image/png" sizes="64x64">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="/player/guides.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="/player/" aria-label="ART3M VR Player">
+        <svg viewBox="0 0 108 82" aria-hidden="true"><path d="M36 8 L90 41 L36 74 Z" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.30)" stroke-width="1.5" stroke-linejoin="round"/><path d="M24 8 L78 41 L24 74 Z" fill="rgba(255,84,46,.38)" stroke="rgba(255,138,100,.65)" stroke-width="1.5" stroke-linejoin="round"/><path d="M12 8 L66 41 L12 74 Z" fill="rgba(255,255,255,.94)" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        <div class="word">ART<b>3</b>M<small>VR PLAYER</small></div>
+      </a>
+      <nav class="lang" aria-label="Навігація"><a href="/">360discoVR ↗</a><a href="/player/">ART3M VR Player</a><a href="/player/expo">Режим Expo</a><a href="/player/compare">Порівняння</a></nav>
+    </div>
+    <h1 class="title">Як показати одне відео 360° на кількох шоломах Quest офлайн</h1>
+    <p class="lead">Налаштуйте один шолом, перенесіть папку Expo через USB на інші й назвіть кожну зону. Відкрийте Expo і задайте PIN-код на кожному пристрої. Врахуйте, що шоломи не синхронізуються.</p>
+    <p class="checked">Перевірено в грудні 2026 року</p>
+    <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Отримати в Meta Horizon Store</a><a class="btn" href="/player/expo">Про режим Expo</a></div>
+  </div>
+</header>
+
+<main>
+<section id="summary"><div class="wrap">
+  <span class="eyebrow">Режим Expo</span>
+  <h2>Коротка відповідь</h2>
+  <div class="prose"><p>Скопіюйте однакове відео в <code>Movies/ART3M/expo/</code> на кожному шоломі. Один файл дає безперервний повтор, кілька — плитки або список, якщо у zone.txt є <code>mode=playlist</code>. Кожен шолом працює окремо без інтернету.</p></div><div class="callout"><h3>Без синхронізації</h3><p>Відтворення починається під час надягання. Зміна глядача в одному шоломі не впливає на інші. Для одночасного перегляду однієї сцени є плеєри синхронного групового показу з керуванням із планшета чи ПК, зокрема в магазині Meta. Вони підходять для груп з екскурсоводом. Expo зручний там, де відвідувачі приходять і йдуть у різний час.</p></div>
+</div></section>
+<section id="steps"><div class="wrap">
+  <span class="eyebrow">Налаштування</span>
+  <h2>Крок за кроком</h2>
+  <ol class="steps"><li><h3>Налаштуйте перший шолом</h3><p>Установіть ART3M VR Player, відкрийте Expo, скопіюйте відео в Movies/ART3M/expo/ через USB. Запустіть Expo та перевірте стенд.</p></li>
+<li><h3>Додайте zone.txt</h3><p>Створіть expo/zone.txt у тій самій папці. У першому рядку вкажіть назву зони для меню оператора. Різні назви (наприклад, «Зала 1, стенд 3») допоможуть розрізняти шоломи. Для послідовного відтворення кількох файлів додайте mode=playlist.</p></li>
+<li><h3>Скопіюйте папку на решту шоломів</h3><p>Скопіюйте готову папку через USB у Movies/ART3M/expo/ на кожному однаковому шоломі. Установіть ART3M VR Player, відкрийте Pro й Expo в кожному обліковому записі Meta. PIN-код та інші параметри не входять до папки, задайте їх окремо. За наявності файлів у папці застосунок одразу відкриває Expo. У копіях змінюйте лише zone.txt.</p></li>
+<li><h3>Перевірте стенд на кожному шоломі</h3><p>Кожен шолом перевірить свої файли, заряд і місце та покаже «Стенд готовий», «Готовий із зауваженнями» або «Виправте до приходу відвідувачів». Перевірте PIN-код і параметри зміни глядача на кожному пристрої.</p></li>
+<li><h3>Оновлюйте вміст так само</h3><p>Замініть файли в папці expo кожного шолома й повторіть перевірку. Порожня чи видалена папка повертає звичайний режим.</p></li></ol>
+</div></section>
+<section id="content"><div class="wrap">
+  <h2>Інші способи передавання матеріалів</h2>
+  <div class="prose"><p>Для кількох шоломів найшвидше скопіювати через USB. Також підійде USB-накопичувач або SD-карта. Зі спільної папки Windows або Mac через Wi-Fi (SMB2/3) можна дивитися чи завантажувати файли. Для 4K–8K на частоті 2,4 ГГц завантажуйте на шолом. Для кількох майданчиків або віддалених оновлень дивіться <a href="/player/expo-vs-mdm">Expo, ManageXR та ArborXR</a>.</p></div>
+</div></section>
+<section id="limits"><div class="wrap">
+  <h2>Обмеження</h2>
+  <ul class="lead-list"><li>Немає синхронного відтворення між шоломами.</li><li>За можливості обирайте однакові моделі, щоб один файл пройшов перевірку на всіх. Декодери Quest 2, Pro, 3 і 3S різняться. Наприклад, H.264 понад 4K відтворює лише Quest 3.</li><li>Автозапуск після перезавантаження й повне блокування потребують служби керування пристроями.</li><li>Для кожного шолома потрібна копія папки. Без MDM централізованого розгортання немає.</li></ul>
+</div></section>
+
+
+<section id="faq"><div class="wrap">
+  <span class="eyebrow">Запитання</span>
+  <h2>Поширені запитання</h2>
+  <div class="faqs"><details class="faq"><summary>Чи можна синхронізувати відео на кількох Quest в ART3M?</summary><p>Ні. Кожен шолом починає показ самостійно, коли його надягають. Для синхронного перегляду потрібен окремий клас плеєрів.</p></details>
+<details class="faq"><summary>Як швидко налаштувати кілька шоломів?</summary><p>Підготуйте один шолом і перенесіть Movies/ART3M/expo/ на решту через USB. На кожному встановіть ART3M VR Player, відкрийте Pro й Expo в його обліковому записі Meta. PIN-код і параметри задайте окремо, у папці їх немає. У кожній копії змініть лише назву зони у zone.txt.</p></details>
+<details class="faq"><summary>Чи потрібен Wi-Fi?</summary><p>Ні. Expo працює офлайн із файлами на шоломі. Мережа потрібна лише для трансляцій.</p></details>
+<details class="faq"><summary>Чи можна відтворювати відео по черзі?</summary><p>Так. Додайте рядок mode=playlist до expo/zone.txt. Файли відтворюватимуться по черзі, недоступні плеєр пропустить.</p></details></div>
+</div></section>
+
+<section id="more"><div class="wrap">
+  <h2>Дивіться також</h2>
+  <div class="related"><a href="/player/expo">Режим Expo</a><a href="/player/vr-for-museums">VR для музеїв</a><a href="/player/vr-for-exhibitions">VR для виставок</a><a href="/player/vr-for-real-estate-and-tourism">VR для нерухомості й туризму</a><a href="/player/vr-for-education">VR для освіти</a><a href="/player/quest-kiosk-setup">Налаштування кіоску на Quest</a><a href="/player/keep-visitors-in-video">Як уникнути випадкового виходу з відео</a><a href="/player/expo-vs-mdm">Expo, ManageXR та ArborXR</a><a href="/player/projects">Проєкти VR-зон</a><a href="/player/expo-one-pager">Пам’ятка Expo</a></div>
+  <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Отримати в Meta Horizon Store</a><a class="btn" href="/player/expo">Про режим Expo</a></div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h3 style="color:var(--fg)">Контакти</h3>
+  <p>Запитання про Expo надсилайте на <a class="mail" href="mailto:artemkysliakov@gmail.com">artemkysliakov@gmail.com</a></p>
+  <p class="footnav"><a href="/player/">ART3M VR Player</a><a href="/player/expo">Режим Expo</a><a href="/player/compare">Порівняння плеєрів 360° для Quest</a><a href="/player/privacy">Політика конфіденційності</a><a href="/">360discovr.com</a></p>
+  <p>Назви продуктів є торговельними марками відповідних власників. ART3M VR Player розробляє 360discoVR.</p>
+</div></footer>
+</body>
+</html>

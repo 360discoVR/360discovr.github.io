@@ -90,7 +90,7 @@
   <div class="wrap">
     <div class="topbar">
       <a class="brand" href="/files/zh/" aria-label="ART3M VR Files"><svg viewBox="0 0 108 82" aria-hidden="true"><path d="M36 8 L90 41 L36 74 Z" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.30)" stroke-width="1.5" stroke-linejoin="round"/><path d="M24 8 L78 41 L24 74 Z" fill="rgba(255,84,46,.38)" stroke="rgba(255,138,100,.65)" stroke-width="1.5" stroke-linejoin="round"/><path d="M12 8 L66 41 L12 74 Z" fill="rgba(255,255,255,.94)" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg><div class="word">ART<b>3</b>M<small>VR FILES</small></div></a>
-      <nav class="lang" aria-label="导航"><a href="/index_en">360discoVR ↗</a><a href="/player/zh/">ART3M VR Player</a><a href="/files/zh/compare">Quest 文件管理器对比</a><a href="/files/vr-video-file-names" hreflang="uk" lang="uk">UA</a><a href="/files/en/vr-video-file-names" hreflang="en" lang="en">EN</a><a href="/files/de/vr-video-file-names" hreflang="de" lang="de">DE</a><a href="/files/fr/vr-video-file-names" hreflang="fr" lang="fr">FR</a><a href="/files/es/vr-video-file-names" hreflang="es" lang="es">ES</a><a href="/files/pt-br/vr-video-file-names" hreflang="pt-BR" lang="pt-BR">PT</a><a href="/files/ja/vr-video-file-names" hreflang="ja" lang="ja">日本語</a><a href="/files/zh/vr-video-file-names" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">中文</a></nav>
+      <nav class="lang" aria-label="导航"><a href="/zh/">360discoVR ↗</a><a href="/player/zh/">ART3M VR Player</a><a href="/files/zh/compare">Quest 文件管理器对比</a><a href="/files/vr-video-file-names" hreflang="uk" lang="uk">UA</a><a href="/files/en/vr-video-file-names" hreflang="en" lang="en">EN</a><a href="/files/de/vr-video-file-names" hreflang="de" lang="de">DE</a><a href="/files/fr/vr-video-file-names" hreflang="fr" lang="fr">FR</a><a href="/files/es/vr-video-file-names" hreflang="es" lang="es">ES</a><a href="/files/pt-br/vr-video-file-names" hreflang="pt-BR" lang="pt-BR">PT</a><a href="/files/ja/vr-video-file-names" hreflang="ja" lang="ja">日本語</a><a href="/files/zh/vr-video-file-names" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">中文</a></nav>
     </div>
     <h1 class="title">360° 和 VR180 视频怎么命名</h1>
     <p class="lead">如果 VR 视频画面拉伸或重影，多半是播放器猜错了格式。在文件名末尾、扩展名之前加上标记即可，例如 <code>Kyiv_360_TB.mp4</code>。改名不会改变视频本身。</p>
@@ -114,16 +114,19 @@
 <tr><th scope="row">普通平面视频</th><td class="us"><code>_2D</code></td><td><code>Interview_2D.mp4</code></td></tr>
 </tbody></table></div>
 <p class="note">ART3M VR Player 和 ART3M VR Files 能读取这些标记，也接受表示左右并排的 _SBS 和表示上下排列的 _OU。其他播放器可能使用不同的标记，请查看它们的帮助。</p>
+<div class="related"><a href="/tools/zh/vr-video-filename-generator">VR 视频文件名生成器</a></div>
 </div></section>
 <section id="s2"><div class="wrap">
   <h2>怎样用肉眼判断格式</h2>
   <div class="prose"><p>在电脑上打开视频，查看其中一帧。</p></div>
 <ul class="lead-list"><li><b>只有一幅画面，宽是高的两倍，</b>顶部和底部的直线弯曲：很可能是 360°。</li><li><b>上下两幅几乎相同的画面：</b>是 3D。如果每幅的宽是高的两倍，用 _360_TB；如果每幅大致是正方形，用 _180_TB。</li><li><b>左右两幅几乎相同的画面：</b>是 3D。如果每一半大致是正方形，很可能是 VR180，用 _180_LR；如果每一半的宽是高的两倍，用 _360_LR。</li></ul>
+<div class="related"><a href="/tools/zh/video-metadata-inspector">VR 视频元数据查看器</a><a href="/tools/zh/360-video-preview">360° 视频预览</a></div>
 </div></section>
 <section id="s3"><div class="wrap">
   <h2>Quest 能播放吗？</h2>
   <div class="prose"><p>以下是 ART3M VR Files 发出提醒所依据的上限，来自我们在 Quest 2 上的测试和 Meta 的文档。</p></div>
 <ul class="lead-list"><li><b>分辨率：</b>最高 8192×4096。</li><li><b>8K 帧率：</b>Quest 2 和 Pro 最高 30 fps；Quest 3 和 3S 最高 60 fps，但 H.264 仍为 30。</li><li><b>AV1：</b>Quest 2 没有它的硬件解码器。</li><li><b>10-bit H.264：</b>不支持。请改用 H.265。</li><li><b>码率：</b>超过 120 Mbps 时视频可能卡顿。</li></ul>
+<div class="related"><a href="/tools/zh/quest-compatibility">Meta Quest 视频兼容性检查</a><a href="/tools/zh/video-bitrate-calculator">视频码率与文件大小计算器</a></div>
 </div></section>
 <section id="s4"><div class="wrap">
   <h2>ART3M VR Files 能帮上什么</h2>
@@ -147,7 +150,7 @@
 <footer id="contact"><div class="wrap">
   <h3 style="color:var(--fg)">联系我们</h3>
   <p>如有问题或更正： <a class="mail" href="mailto:artemkysliakov@gmail.com">artemkysliakov@gmail.com</a></p>
-  <p><a href="/files/en/privacy">隐私政策</a></p>
+  <p><a href="/files/zh/privacy">隐私政策</a></p>
   <p>产品名称是其各自所有者的商标。ART3M VR Files 由 360discoVR 开发。</p>
 </div></footer>
 </body>

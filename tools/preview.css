@@ -1,0 +1,17 @@
+#preview { padding-block:clamp(2.5rem,5vw,5rem); }
+#preview .kicker { color:var(--accent); }
+#preview small { display:block; }
+#pano-status { overflow-wrap:anywhere; }
+#pano-status:not(:empty) { margin-block:1.5rem 1rem; }
+#preview canvas { display:block; width:100%; aspect-ratio:16/9; max-height:66vh; background:#000; touch-action:none; cursor:grab; }
+#preview canvas:active { cursor:grabbing; }
+#preview canvas:focus-visible { outline:2px solid var(--accent); }
+.pano-controls { display:flex; flex-wrap:wrap; gap:.5rem; align-items:center; margin-top:1rem; }
+.pano-controls .button { margin:0; padding:.65rem .9rem; min-width:2.8rem; border:1px solid #ffffff36; }
+.pano-controls .button:hover { border-color:var(--accent); }
+#pano-time { font-size:.875rem; font-variant-numeric:tabular-nums; }
+#pano-seek { flex:1 1 10rem; min-width:6rem; margin:0; padding:0; height:2.75rem; background:transparent; border:0; accent-color:var(--accent); }
+@media (max-width:780px) {
+  #preview canvas { aspect-ratio:4/3; }
+  #pano-seek { flex-basis:100%; order:-1; }
+}

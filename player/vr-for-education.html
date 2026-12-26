@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>VR у класі — однакове відео 360° на кожному Quest</title>
+<meta name="description" content="Показуйте однаковий урок 360° на всіх Meta Quest у класі. Скопіюйте одну папку на шоломи. Учням не треба шукати відео в меню. Без інтернету й підписки.">
+<link rel="canonical" href="https://360discovr.com/player/vr-for-education">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="360discoVR">
+<meta property="og:title" content="VR у класі — однакове відео 360° на кожному Quest">
+<meta property="og:description" content="Показуйте однаковий урок 360° на всіх Meta Quest у класі. Скопіюйте одну папку на шоломи. Учням не треба шукати відео в меню. Без інтернету й підписки.">
+<meta property="og:url" content="https://360discovr.com/player/vr-for-education">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:image" content="https://360discovr.com/player/img/cover.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="ART3M VR Player на тлі панорами Києва й Дніпра">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ART3M VR Player для Meta Quest",
+      "item": "https://360discovr.com/player/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Режим кіоску Expo",
+      "item": "https://360discovr.com/player/expo"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "VR для освіти",
+      "item": "https://360discovr.com/player/vr-for-education"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Чи можна показати однакове відео 360° на всіх шоломах у класі?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Так. Підготуйте шолом і перенесіть Movies/ART3M/expo через USB на інші. На всіх запуститься Expo з однаковим вмістом. На кожному встановіть ART3M VR Player і відкрийте Pro та Expo у відповідному обліковому записі Meta. PIN-код та інші параметри не копіюються, задайте їх окремо."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Чи потрібен Wi-Fi у школі?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ні. Відео відтворюються із шолома. Мережа потрібна лише для трансляцій або завантаження зі спільної папки комп’ютера."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Чи є синхронізація між шоломами?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ні. Кожен учень починає окремо. Синхронний груповий перегляд потребує спеціальних плеєрів із керуванням із планшета або ПК."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Як полегшити учням навігацію?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "В Expo немає меню, панелей і кнопок у кадрі. Виберіть відео, список чи плитки. Учитель виходить із режиму жестом і за потреби вводить PIN-код."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Що краще для уроку — продовження чи показ спочатку?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "На уроці виберіть «Продовжити». Коли учень піднімає шолом, відео зупиняється, а позиція зберігається. Для наступного класу виберіть показ спочатку."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Скільки коштує використання в класі?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Застосунок і Простий режим безкоштовні. Разова покупка відкриває Pro та Expo для облікового запису Meta. Підписки й плати за пристрій немає."
+      }
+    }
+  ]
+}
+</script>
+<link rel="icon" href="/assets/frame-mark.png" type="image/png" sizes="64x64">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="/player/expo.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="/player/" aria-label="ART3M VR Player">
+        <svg viewBox="0 0 108 82" aria-hidden="true"><path d="M36 8 L90 41 L36 74 Z" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.30)" stroke-width="1.5" stroke-linejoin="round"/><path d="M24 8 L78 41 L24 74 Z" fill="rgba(255,84,46,.38)" stroke="rgba(255,138,100,.65)" stroke-width="1.5" stroke-linejoin="round"/><path d="M12 8 L66 41 L12 74 Z" fill="rgba(255,255,255,.94)" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        <div class="word">ART<b>3</b>M<small>VR PLAYER</small></div>
+      </a>
+      <nav class="lang" aria-label="Навігація"><a href="/">360discoVR ↗</a><a href="/player/">ART3M VR Player</a><a href="/player/compare">Порівняння</a><a href="/player/expo">Expo</a></nav>
+    </div>
+    <h1 class="title">VR у класі — однакове відео 360° на кожному Quest</h1>
+    <p class="lead">На уроці важливо, щоб учні бачили те саме без пошуку в меню. З Expo в ART3M VR Player учитель готує один Meta Quest і копіює папку на весь комплект. Шоломи відразу починають показ навіть без Wi-Fi.</p>
+    <p class="checked">Для Meta Quest 2, Pro, 3 і 3S · Перевірено в грудні 2026 року</p>
+    <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Отримати в Meta Horizon Store</a><a class="btn" href="/player/expo">Докладніше про Expo</a></div>
+  </div>
+</header>
+
+<main>
+
+<section id="problem"><div class="wrap">
+  <span class="eyebrow">Завдання</span>
+  <h2>Комплект шоломів і один учитель</h2>
+  <div class="prose">
+    <p>Перед уроком учитель має перенести відео на багато шоломів, а під час заняття — допомогти учням не загубитися в бібліотеці. Шкільний Wi-Fi часто обмежений, а часу на ручне налаштування кожного пристрою немає.</p>
+  </div>
+</div></section>
+
+<section id="solution"><div class="wrap">
+  <span class="eyebrow">Рішення з Expo</span>
+  <h2>Як працює Expo у класі</h2>
+  <div class="cards">
+    <article class="card"><h3>Однакові матеріали</h3><p>Скопіюйте папку через USB на всі шоломи. На кожному відкрийте Expo і задайте PIN-код.</p></article>
+    <article class="card"><h3>Без інтернету</h3><p>Відео зберігаються на шоломі. Мережа потрібна лише для трансляцій.</p></article>
+    <article class="card"><h3>Без меню для учнів</h3><p>У чистому кадрі одне відео, список або плитки. Стік і кнопки A/X не діють.</p></article>
+    <article class="card"><h3>Вихід для вчителя</h3><p>Утримуйте ліву кнопку Menu 2,5 с або подивіться на підлогу чи стелю й за потреби введіть PIN-код.</p></article>
+    <article class="card"><h3>Пауза й продовження</h3><p>У режимі «Продовжити» зняття шолома призупиняє показ, а надягання відновлює його.</p></article>
+    <article class="card"><h3>Субтитри</h3><p>Вбудовані або у файлах .srt і .vtt поряд із відео.</p></article>
+  </div>
+  <div class="shots"><figure class="shot"><img src="/player/img/wizard_1_en.jpg" alt="Перший крок майстра Expo — вибір плиток, одного відео, списку або трансляції" loading="lazy" width="1600" height="1000"><figcaption>Крок 1 у майстрі Expo. Виберіть сценарій.</figcaption></figure><figure class="shot"><img src="/player/img/operator_en.jpg" alt="Меню оператора з кнопками продовження, бібліотеки, налаштувань і виходу та індикатором заряду" loading="lazy" width="1600" height="1000"><figcaption>Меню оператора відкриває лише оператор.</figcaption></figure></div>
+</div></section>
+
+<section id="setup"><div class="wrap">
+  <span class="eyebrow">Рекомендовані налаштування</span>
+  <h2>Комплект для класу за чотири кроки</h2>
+  <ol class="lead-list">
+    <li><strong>Сценарій —</strong> «Одне відео» для уроку з одним фільмом, «Список відтворення» для серії, «Плитки» для вибору теми учнями.</li>
+    <li><strong>Новий глядач —</strong> «Продовжити» зручно для обговорень, коли учні знімають шоломи. Для зміни груп виберіть «Відео спочатку».</li>
+    <li><strong>PIN-код —</strong> задайте його для виходу лише вчителем.</li>
+    <li><strong>Копіювання папки —</strong> підготуйте один шолом і перенесіть <code>Movies/ART3M/expo/</code> на всі інші.</li>
+  </ol>
+  <p>Покрокова інструкція — <a href="/player/multiple-headsets-same-video">одне відео на кількох шоломах</a>.</p>
+</div></section>
+
+<section id="tips"><div class="wrap">
+  <span class="eyebrow">Практичні поради</span>
+  <h2>Як провести VR-урок</h2>
+  <ul class="lead-list">
+    <li><strong>Однаковий вміст на всіх шоломах —</strong> підготуйте один, скопіюйте Movies/ART3M/expo на решту й перевірте кожен до уроку.</li>
+    <li><strong>Учитель як оператор —</strong> захистіть меню оператора PIN-кодом від учнів і потренуйте вихід, утримуючи ліву кнопку Menu 2,5 секунди.</li>
+    <li><strong>«Продовжити» чи «Спочатку» —</strong> для уроку виберіть продовження, щоб після запитання учень повернувся до тієї самої сцени. Між класами повертайтеся на початок.</li>
+    <li><strong>Без синхронізації —</strong> домовтеся про спільний початок, наприклад надягайте шоломи за командою вчителя.</li>
+    <li><strong>Комфорт (загальна практика) —</strong> запропонуйте учням сісти, робіть короткі сеанси. Між уроками заряджайте весь комплект.</li>
+    <li>Для прямих трансляцій заздалегідь перевірте шкільний Wi-Fi у класі.</li>
+  </ul>
+</div></section>
+
+<section id="limits"><div class="wrap">
+  <div class="limits">
+    <h2>Обмеження</h2>
+    <p>Відвідувач може вийти із застосунку кнопкою Meta, яку плеєр не блокує. Дивіться, <a href="/player/keep-visitors-in-video">що Expo блокує і що залишається доступним</a>. Для повного блокування закріпіть ART3M через ManageXR чи ArborXR. Дивіться <a href="/player/expo-vs-mdm">Expo, ManageXR та ArborXR</a>.</p>
+  </div>
+</div></section>
+
+
+<section id="faq"><div class="wrap">
+  <span class="eyebrow">Запитання</span>
+  <h2>Поширені запитання</h2>
+  <div class="faqs"><details class="faq"><summary>Чи можна показати однакове відео 360° на всіх шоломах у класі?</summary><p>Так. Підготуйте шолом і перенесіть Movies/ART3M/expo через USB на інші. На всіх запуститься Expo з однаковим вмістом. На кожному встановіть ART3M VR Player і відкрийте Pro та Expo у відповідному обліковому записі Meta. PIN-код та інші параметри не копіюються, задайте їх окремо.</p></details>
+<details class="faq"><summary>Чи потрібен Wi-Fi у школі?</summary><p>Ні. Відео відтворюються із шолома. Мережа потрібна лише для трансляцій або завантаження зі спільної папки комп’ютера.</p></details>
+<details class="faq"><summary>Чи є синхронізація між шоломами?</summary><p>Ні. Кожен учень починає окремо. Синхронний груповий перегляд потребує спеціальних плеєрів із керуванням із планшета або ПК.</p></details>
+<details class="faq"><summary>Як полегшити учням навігацію?</summary><p>В Expo немає меню, панелей і кнопок у кадрі. Виберіть відео, список чи плитки. Учитель виходить із режиму жестом і за потреби вводить PIN-код.</p></details>
+<details class="faq"><summary>Що краще для уроку — продовження чи показ спочатку?</summary><p>На уроці виберіть «Продовжити». Коли учень піднімає шолом, відео зупиняється, а позиція зберігається. Для наступного класу виберіть показ спочатку.</p></details>
+<details class="faq"><summary>Скільки коштує використання в класі?</summary><p>Застосунок і Простий режим безкоштовні. Разова покупка відкриває Pro та Expo для облікового запису Meta. Підписки й плати за пристрій немає.</p></details></div>
+</div></section>
+
+<section id="more"><div class="wrap">
+  <h2>Дивіться також</h2>
+  <div class="related"><a href="/player/expo">Режим Expo</a><a href="/player/vr-for-museums">VR для музеїв</a><a href="/player/vr-for-exhibitions">VR для виставок</a><a href="/player/vr-for-real-estate-and-tourism">VR для нерухомості й туризму</a><a href="/player/quest-kiosk-setup">Налаштування кіоску на Quest</a><a href="/player/multiple-headsets-same-video">Одне відео на кількох шоломах</a><a href="/player/keep-visitors-in-video">Як уникнути випадкового виходу з відео</a><a href="/player/expo-vs-mdm">Expo, ManageXR та ArborXR</a><a href="/player/projects">Проєкти VR-зон</a><a href="/player/expo-one-pager">Пам’ятка Expo</a></div>
+  <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Отримати в Meta Horizon Store</a><a class="btn" href="/player/">Про ART3M VR Player</a></div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h3 style="color:var(--fg)">Контакти</h3>
+  <p><a href="/#contact">Зв’язатися з 360discoVR</a> · <a href="https://www.instagram.com/360discovr/" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/360discovr" rel="noopener">Facebook</a></p>
+  <p class="footnav"><a href="/player/">ART3M VR Player</a><a href="/player/expo">Режим кіоску Expo</a><a href="/player/compare">Порівняння плеєрів 360° для Quest</a><a href="/player/privacy">Політика конфіденційності</a><a href="/">360discovr.com</a></p>
+  <p>Назви продуктів є торговельними марками відповідних власників. ART3M VR Player розробляє 360discoVR.</p>
+</div></footer>
+</body>
+</html>

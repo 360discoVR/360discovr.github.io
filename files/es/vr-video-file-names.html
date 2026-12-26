@@ -90,7 +90,7 @@
   <div class="wrap">
     <div class="topbar">
       <a class="brand" href="/files/es/" aria-label="ART3M VR Files"><svg viewBox="0 0 108 82" aria-hidden="true"><path d="M36 8 L90 41 L36 74 Z" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.30)" stroke-width="1.5" stroke-linejoin="round"/><path d="M24 8 L78 41 L24 74 Z" fill="rgba(255,84,46,.38)" stroke="rgba(255,138,100,.65)" stroke-width="1.5" stroke-linejoin="round"/><path d="M12 8 L66 41 L12 74 Z" fill="rgba(255,255,255,.94)" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg><div class="word">ART<b>3</b>M<small>VR FILES</small></div></a>
-      <nav class="lang" aria-label="Navegación"><a href="/index_en">360discoVR ↗</a><a href="/player/es/">ART3M VR Player</a><a href="/files/es/compare">Gestores de archivos para Quest</a><a href="/files/vr-video-file-names" hreflang="uk" lang="uk">UA</a><a href="/files/en/vr-video-file-names" hreflang="en" lang="en">EN</a><a href="/files/de/vr-video-file-names" hreflang="de" lang="de">DE</a><a href="/files/fr/vr-video-file-names" hreflang="fr" lang="fr">FR</a><a href="/files/es/vr-video-file-names" hreflang="es" lang="es" aria-current="true">ES</a><a href="/files/pt-br/vr-video-file-names" hreflang="pt-BR" lang="pt-BR">PT</a><a href="/files/ja/vr-video-file-names" hreflang="ja" lang="ja">日本語</a><a href="/files/zh/vr-video-file-names" hreflang="zh-Hans" lang="zh-Hans">中文</a></nav>
+      <nav class="lang" aria-label="Navegación"><a href="/es/">360discoVR ↗</a><a href="/player/es/">ART3M VR Player</a><a href="/files/es/compare">Gestores de archivos para Quest</a><a href="/files/vr-video-file-names" hreflang="uk" lang="uk">UA</a><a href="/files/en/vr-video-file-names" hreflang="en" lang="en">EN</a><a href="/files/de/vr-video-file-names" hreflang="de" lang="de">DE</a><a href="/files/fr/vr-video-file-names" hreflang="fr" lang="fr">FR</a><a href="/files/es/vr-video-file-names" hreflang="es" lang="es" aria-current="true">ES</a><a href="/files/pt-br/vr-video-file-names" hreflang="pt-BR" lang="pt-BR">PT</a><a href="/files/ja/vr-video-file-names" hreflang="ja" lang="ja">日本語</a><a href="/files/zh/vr-video-file-names" hreflang="zh-Hans" lang="zh-Hans">中文</a></nav>
     </div>
     <h1 class="title">Cómo nombrar vídeos 360° y VR180</h1>
     <p class="lead">Si un vídeo VR se ve estirado o doble, probablemente el reproductor haya adivinado mal el formato. Añade una etiqueta al final del nombre del archivo, antes de la extensión: por ejemplo, <code>Kyiv_360_TB.mp4</code>. Cambiar el nombre no modifica el vídeo.</p>
@@ -114,16 +114,19 @@
 <tr><th scope="row">Vídeo plano normal</th><td class="us"><code>_2D</code></td><td><code>Interview_2D.mp4</code></td></tr>
 </tbody></table></div>
 <p class="note">ART3M VR Player y ART3M VR Files leen estas etiquetas, y también aceptan _SBS para lado a lado y _OU para uno encima del otro. Otros reproductores pueden usar etiquetas distintas: consulta su ayuda.</p>
+<div class="related"><a href="/tools/es/vr-video-filename-generator">Generador de nombres de archivo para vídeos de RV</a></div>
 </div></section>
 <section id="s2"><div class="wrap">
   <h2>Cómo reconocer el formato a simple vista</h2>
   <div class="prose"><p>Abre el vídeo en un ordenador y fíjate en un fotograma.</p></div>
 <ul class="lead-list"><li><b>Una sola imagen el doble de ancha que de alta,</b> con las líneas rectas curvadas arriba y abajo: probablemente 360°.</li><li><b>Dos imágenes casi idénticas, una encima de la otra:</b> 3D. Si cada una es el doble de ancha que de alta, usa _360_TB; si cada una es casi cuadrada, _180_TB.</li><li><b>Dos imágenes casi idénticas una al lado de la otra:</b> 3D. Si cada mitad es casi cuadrada, probablemente sea VR180: usa _180_LR. Si cada mitad es el doble de ancha que de alta, usa _360_LR.</li></ul>
+<div class="related"><a href="/tools/es/video-metadata-inspector">Inspector de metadatos de vídeos de RV</a><a href="/tools/es/360-video-preview">Vista previa de vídeos 360°</a></div>
 </div></section>
 <section id="s3"><div class="wrap">
   <h2>¿Lo reproducirá un Quest?</h2>
   <div class="prose"><p>Estos son los límites que ART3M VR Files usa para sus avisos. Proceden de nuestras pruebas en Quest 2 y de la documentación de Meta.</p></div>
 <ul class="lead-list"><li><b>Resolución:</b> hasta 8192×4096.</li><li><b>Fotogramas en 8K:</b> hasta 30 fps en Quest 2 y Pro; hasta 60 fps en Quest 3 y 3S, salvo H.264, que se queda en 30.</li><li><b>AV1:</b> Quest 2 no tiene decodificador por hardware para este códec.</li><li><b>H.264 de 10 bits:</b> no es compatible. Usa H.265.</li><li><b>Tasa de bits:</b> por encima de 120 Mbit/s el vídeo puede dar tirones.</li></ul>
+<div class="related"><a href="/tools/es/quest-compatibility">Compatibilidad de vídeo con Meta Quest</a><a href="/tools/es/video-bitrate-calculator">Calculadora de tasa de bits y tamaño de vídeo</a></div>
 </div></section>
 <section id="s4"><div class="wrap">
   <h2>Cómo ayuda ART3M VR Files</h2>
@@ -147,7 +150,7 @@
 <footer id="contact"><div class="wrap">
   <h3 style="color:var(--fg)">Contacto</h3>
   <p>Para preguntas o correcciones: <a class="mail" href="mailto:artemkysliakov@gmail.com">artemkysliakov@gmail.com</a></p>
-  <p><a href="/files/en/privacy">Política de privacidad</a></p>
+  <p><a href="/files/es/privacy">Política de privacidad</a></p>
   <p>Los nombres de productos son marcas comerciales de sus propietarios. ART3M VR Files es un desarrollo de 360discoVR.</p>
 </div></footer>
 </body>

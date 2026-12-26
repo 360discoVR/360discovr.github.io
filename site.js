@@ -1,10 +1,7 @@
-const languageSwitch = document.querySelector('[data-language-switch]');
-const defaultLanguageUrl = languageSwitch.href;
+const languageLinks = document.querySelectorAll('[data-language-switch]');
 
 function updateLanguageLink() {
-  const destination = new URL(defaultLanguageUrl);
-  destination.hash = window.location.hash;
-  languageSwitch.href = destination.href;
+  for (const link of languageLinks) link.hash = window.location.hash;
 }
 
 window.addEventListener('hashchange', updateLanguageLink);

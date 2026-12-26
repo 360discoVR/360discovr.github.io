@@ -114,16 +114,19 @@
 <tr><th scope="row">Звичайне пласке відео</th><td class="us"><code>_2D</code></td><td><code>Interview_2D.mp4</code></td></tr>
 </tbody></table></div>
 <p class="note">ART3M VR Player і ART3M VR Files читають ці позначки, а також приймають _SBS для кадрів поруч і _OU для кадрів один над одним. Інші плеєри можуть мати інші позначки: перевірте їхню довідку.</p>
+<div class="related"><a href="/tools/vr-video-filename-generator">Згенерувати назву файлу</a></div>
 </div></section>
 <section id="s2"><div class="wrap">
   <h2>Як визначити формат на око</h2>
   <div class="prose"><p>Відкрийте відео на комп'ютері й подивіться на один кадр.</p></div>
 <ul class="lead-list"><li><b>Одна картинка, ширина якої вдвічі більша за висоту,</b> з вигнутими прямими лініями вгорі та внизу: імовірно, 360°.</li><li><b>Дві майже однакові картинки одна над одною:</b> 3D. Якщо ширина кожної вдвічі більша за висоту, беріть _360_TB; якщо кожна приблизно квадратна — _180_TB.</li><li><b>Дві майже однакові картинки поруч:</b> 3D. Якщо кожна половина приблизно квадратна, це, ймовірно, VR180: беріть _180_LR. Якщо ширина кожної половини вдвічі більша за висоту, беріть _360_LR.</li></ul>
+<div class="related"><a href="/tools/video-metadata-inspector">Прочитати метадані</a><a href="/tools/360-video-preview">Переглянути 360°-відео</a></div>
 </div></section>
 <section id="s3"><div class="wrap">
   <h2>Чи відтворить це Quest?</h2>
   <div class="prose"><p>Це межі, за якими ART3M VR Files показує попередження. Вони взяті з наших тестів на Quest 2 та документації Meta.</p></div>
 <ul class="lead-list"><li><b>Роздільна здатність:</b> до 8192×4096.</li><li><b>Частота кадрів у 8K:</b> до 30 к/с на Quest 2 і Pro; до 60 к/с на Quest 3 і 3S, крім H.264, для якого лишається 30.</li><li><b>AV1:</b> Quest 2 не має апаратного декодера для нього.</li><li><b>10-бітний H.264:</b> не підтримується. Використовуйте H.265.</li><li><b>Бітрейт:</b> понад 120 Мбіт/с відео може гальмувати.</li></ul>
+<div class="related"><a href="/tools/quest-compatibility">Перевірити відео для Quest</a><a href="/tools/video-bitrate-calculator">Розрахувати бітрейт</a></div>
 </div></section>
 <section id="s4"><div class="wrap">
   <h2>Чим допомагає ART3M VR Files</h2>

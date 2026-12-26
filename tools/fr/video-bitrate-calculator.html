@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calcul du débit vidéo et de la taille du fichier | 360discoVR</title>
+  <meta name="description" content="Estimez la taille en Go à partir de la durée en minutes et du débit en Mbit/s, ou calculez le débit moyen adapté à une taille maximale.">
+  <link rel="canonical" href="https://360discovr.com/tools/fr/video-bitrate-calculator">
+  <link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/video-bitrate-calculator">
+  <link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/video-bitrate-calculator">
+  <link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/video-bitrate-calculator">
+  <link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/video-bitrate-calculator">
+  <link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/video-bitrate-calculator">
+  <link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/video-bitrate-calculator">
+  <link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/video-bitrate-calculator">
+  <link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/video-bitrate-calculator">
+  <link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/video-bitrate-calculator">
+  <meta property="og:title" content="Calcul du débit vidéo et de la taille du fichier | 360discoVR">
+  <meta property="og:description" content="Estimez la taille en Go à partir de la durée en minutes et du débit en Mbit/s, ou calculez le débit moyen adapté à une taille maximale.">
+  <meta property="og:url" content="https://360discovr.com/tools/fr/video-bitrate-calculator">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="360discoVR">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:locale:alternate" content="uk_UA">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:image" content="https://360discovr.com/player/img/cover.jpg">
+  <link rel="icon" href="/assets/frame-mark.png">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/tools/tools.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "360discoVR",
+          "item": "https://360discovr.com/fr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Outils",
+          "item": "https://360discovr.com/tools/fr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Calcul du débit vidéo et de la taille du fichier",
+          "item": "https://360discovr.com/tools/fr/video-bitrate-calculator"
+        }
+      ]
+    },
+    {
+      "@type": "WebApplication",
+      "name": "Calcul du débit vidéo et de la taille du fichier",
+      "url": "https://360discovr.com/tools/fr/video-bitrate-calculator",
+      "description": "Estimez la taille en Go à partir de la durée en minutes et du débit en Mbit/s, ou calculez le débit moyen adapté à une taille maximale.",
+      "inLanguage": "fr",
+      "publisher": {
+        "@type": "Organization",
+        "name": "360discoVR",
+        "url": "https://360discovr.com/"
+      },
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "JavaScript",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": 0,
+        "priceCurrency": "USD"
+      }
+    }
+  ]
+}
+  </script>
+  <script defer src="/tools/fr/messages.js"></script>
+  <script defer src="/tools/navigation.js"></script>
+  <script defer src="/tools/bitrate.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Aller au contenu</a>
+  <header class="site-header multilingual">
+    <div class="wrap header-inner">
+      <a class="brand" href="/fr/"><img class="brand-mark" src="/assets/frame-mark.png" alt="" width="64" height="64"><span>360disco<span class="brand-accent">VR</span></span></a>
+      <nav class="primary-nav" aria-label="Navigation principale">
+        <a href="/fr/#work">Projets</a>
+        <a href="/fr/#services">Services</a>
+        <a href="/apps/fr/">Applis</a>
+        <a href="/tools/fr/" aria-current="location">Outils</a>
+        <a href="/fr/#press">Presse</a>
+        <a href="/fr/#contact">Contact</a>
+      </nav>
+      <nav class="languages" aria-label="Langue du site">
+        <a href="/tools/video-bitrate-calculator" hreflang="uk" lang="uk">УКР</a>
+        <a href="/tools/en/video-bitrate-calculator" hreflang="en" lang="en">EN</a>
+        <a href="/tools/de/video-bitrate-calculator" hreflang="de" lang="de">DE</a>
+        <span lang="fr" aria-current="page">FR</span>
+        <a href="/tools/es/video-bitrate-calculator" hreflang="es" lang="es">ES</a>
+        <a href="/tools/pt-br/video-bitrate-calculator" hreflang="pt-BR" lang="pt-BR">PT</a>
+        <a href="/tools/ja/video-bitrate-calculator" hreflang="ja" lang="ja">日本語</a>
+        <a href="/tools/zh/video-bitrate-calculator" hreflang="zh-Hans" lang="zh-Hans">中文</a>
+      </nav>
+    </div>
+  </header>
+<main id="main">
+  <noscript>Activez JavaScript pour utiliser ces outils.</noscript>
+  <section id="calculator">
+    <div class="wrap split">
+      <div>
+        <p class="kicker"><a href="/tools/fr/">Outils gratuits</a> / 02</p>
+        <h1>Calcul du débit vidéo et de la taille du fichier</h1>
+        <p class="intro">Estimez l’espace requis ou déterminez le débit adapté à une taille maximale. Incluez toutes les pistes vidéo et audio dans le total. 1 Go = 1 000 Mo.</p>
+      </div>
+      <div class="fields">
+        <label>Calculer
+          <select id="mode"><option value="size">Taille du fichier</option><option value="rate">Débit moyen</option></select>
+        </label>
+        <label>Durée, min<input id="minutes" type="number" min="0" step="any" value="10"></label>
+        <label id="rateLabel">Débit, Mbit/s<input id="rate" type="number" min="0" step="any" value="80"></label>
+        <label id="sizeLabel" hidden>Taille du fichier, Go<input id="size" type="number" min="0" step="any" value="6"></label>
+        <output></output>
+      </div>
+    </div>
+  </section>
+  <section class="wrap answers">
+    <div><h2>Combien d’espace occupe une vidéo de 10 minutes ?</h2><p>À un débit total de 80 Mbit/s, dix minutes de vidéo occupent environ 6 Go. Multipliez 80 par 600 secondes, puis divisez par 8 000 pour convertir les mégabits en gigaoctets décimaux.</p></div>
+    <div><h2>Comment respecter une taille maximale de fichier ?</h2><p>Sélectionnez « Débit moyen » et indiquez la durée et la taille maximale. Pour 20 minutes et 3 Go, le débit total disponible est de 20 Mbit/s. Réservez-en une partie à l’audio et aux données du conteneur.</p></div>
+  </section>
+  <nav class="wrap more" aria-label="Outils associés">
+    <a href="/tools/fr/">← Tous les outils</a>
+    <a href="/tools/fr/video-metadata-inspector">Inspecteur de métadonnées vidéo VR ↗</a>
+    <a href="/tools/fr/quest-compatibility">Compatibilité vidéo avec Meta Quest ↗</a>
+  </nav>
+</main>
+<footer class="wrap footer" id="players">
+  <a class="brand" href="/fr/"><img class="brand-mark" src="/assets/frame-mark.png" alt="" width="64" height="64"><span>360disco<span class="brand-accent">VR</span></span></a>
+  <a class="text-link" href="/timeline/fr/">Archives des projets</a>
+  <a class="text-link" href="/player/fr/">ART3M VR Player · Quest ↗</a>
+  <a class="text-link" href="/windows-player/fr/">ART3M Player · Windows ↗</a>
+  <a class="text-link" href="/files/fr/">ART3M VR Files · Quest ↗</a>
+</footer>
+</body>
+</html>

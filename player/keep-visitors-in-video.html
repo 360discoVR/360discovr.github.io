@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Як уникнути випадкового виходу з відео на Meta Quest</title>
+<meta name="description" content="Що блокує ART3M Expo, чому кнопка й жест Meta залишаються активними та як допоможуть налаштування, персонал чи MDM.">
+<link rel="canonical" href="https://360discovr.com/player/keep-visitors-in-video">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="360discoVR">
+<meta property="og:title" content="Як уникнути випадкового виходу з відео на Meta Quest">
+<meta property="og:description" content="Що блокує ART3M Expo, чому кнопка й жест Meta залишаються активними та як допоможуть налаштування, персонал чи MDM.">
+<meta property="og:url" content="https://360discovr.com/player/keep-visitors-in-video">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:image" content="https://360discovr.com/player/img/cover.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="ART3M VR Player на тлі панорами Києва й Дніпра">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ART3M VR Player для Meta Quest",
+      "item": "https://360discovr.com/player/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Режим Expo",
+      "item": "https://360discovr.com/player/expo"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Як уникнути випадкового виходу з відео",
+      "item": "https://360discovr.com/player/keep-visitors-in-video"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Чи можуть відвідувачі вийти з відео в Expo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Усередині застосунку — ні. Кадр чистий, кнопки неактивні, рухи рук ігноруються, вихід призначено для оператора. Але звичайний застосунок не блокує кнопку Meta та системний жест долонею й пальцями."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Як уникнути відкриття меню жестом Meta?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Заблокувати його звичайний застосунок не може. Вимкніть відстеження рук у шоломі, щоб рідше викликати системне меню випадково. Кнопка Meta працюватиме. Сам Expo ігнорує рухи рук."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Як оператору вийти з Expo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Утримуйте Menu лівого контролера 2,5 секунди або подивіться на підлогу чи стелю. Установлений PIN-код запитають один раз."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Що побачить новий глядач?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ви обираєте початок відео, продовження з місця паузи на час зняття шолома або повернення на початок. Expo використовує датчик наближення й враховує заданий час нерухомості шолома."
+      }
+    }
+  ]
+}
+</script>
+<link rel="icon" href="/assets/frame-mark.png" type="image/png" sizes="64x64">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="/player/guides.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="/player/" aria-label="ART3M VR Player">
+        <svg viewBox="0 0 108 82" aria-hidden="true"><path d="M36 8 L90 41 L36 74 Z" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.30)" stroke-width="1.5" stroke-linejoin="round"/><path d="M24 8 L78 41 L24 74 Z" fill="rgba(255,84,46,.38)" stroke="rgba(255,138,100,.65)" stroke-width="1.5" stroke-linejoin="round"/><path d="M12 8 L66 41 L12 74 Z" fill="rgba(255,255,255,.94)" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        <div class="word">ART<b>3</b>M<small>VR PLAYER</small></div>
+      </a>
+      <nav class="lang" aria-label="Навігація"><a href="/">360discoVR ↗</a><a href="/player/">ART3M VR Player</a><a href="/player/expo">Режим Expo</a><a href="/player/compare">Порівняння</a></nav>
+    </div>
+    <h1 class="title">Як уникнути випадкового виходу з відео й що блокує Expo</h1>
+    <p class="lead">Expo залишає чистий кадр без можливості вийти з відео в застосунку. Кнопка й жест Meta належать системі, тому їх не може заблокувати звичайний застосунок. Розгляньмо можливості та способи зменшити ризик.</p>
+    <p class="checked">Перевірено в грудні 2026 року</p>
+    <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Отримати в Meta Horizon Store</a><a class="btn" href="/player/expo">Про режим Expo</a></div>
+  </div>
+</header>
+
+<main>
+<section id="what"><div class="wrap">
+  <span class="eyebrow">У застосунку</span>
+  <h2>Що робить Expo</h2>
+  <ul class="lead-list"><li><strong>Чистий кадр —</strong> без панелей, прицілу, променя й підказок. Стік, кнопки A та X не діють.</li><li><strong>Рухи рук ігноруються —</strong> немає променя й зведення пальців. Без контролера керують поглядом.</li><li><strong>Вихід для оператора —</strong> утримуйте Menu лівого контролера 2,5 секунди (працює завжди) або дивіться на підлогу чи стелю (під час відео довше).</li><li><strong>Необов’язковий PIN-код —</strong> спочатку вимкнений. Запитується раз до зняття шолома або перезапуску Expo.</li><li><strong>Зміна глядача —</strong> датчик наближення повідомляє про зняття шолома. Виберіть повтор, продовження чи повернення на початок. Нерухомість протягом N секунд також означає нового глядача.</li></ul>
+</div></section>
+<section id="cannot"><div class="wrap">
+  <h2>Чого не може звичайний застосунок</h2>
+  <div class="callout"><h3>Кнопка Meta та жест долонею й пальцями</h3><p>Кнопка Meta та жест (долоня догори, звести пальці) належать системі. ART3M та інші звичайні застосунки їх не блокують. Натиснувши Meta, відвідувач вийде із застосунку. Повернутися треба вручну. Майстер Expo попереджає про це й радить вимкнути відстеження рук у шоломі.</p></div>
+</div></section>
+<section id="mitigations"><div class="wrap">
+  <h2>Як зменшити ризик</h2>
+  <ul class="lead-list"><li><strong>Вимкніть відстеження рук</strong> у налаштуваннях шолома. Це зменшить випадкові відкриття системного меню жестом. Кнопка Meta працюватиме.</li><li><strong>Залиште працівника поруч.</strong> Якщо стенд у полі зору, працівник зможе відновити показ.</li><li><strong>Установіть стаціонарну межу</strong> (типова практика для Quest), щоб система не просила відвідувачів малювати ігрову зону.</li><li><strong>Додайте блокування через службу керування пристроями</strong> (ManageXR або ArborXR), якщо потрібне повне блокування чи автозапуск після перезавантаження. Можна закріпити ART3M. Дивіться <a href="/player/expo-vs-mdm">Expo, ManageXR та ArborXR</a>.</li><li><strong>Запускайте перевірку стенда</strong> щодня до відкриття (мережа не потрібна). Дивіться <a href="/player/quest-kiosk-setup">інструкцію з налаштування</a>.</li></ul>
+</div></section>
+<section id="summary"><div class="wrap">
+  <h2>Підсумок</h2>
+  <div class="prose"><p>У застосунку Expo відвідувач взаємодіє лише з відео. Кнопка Meta досі відкриває системне меню. Врахуйте це в налаштуваннях, під час роботи персоналу й за потреби використайте MDM.</p></div>
+</div></section>
+
+
+<section id="faq"><div class="wrap">
+  <span class="eyebrow">Запитання</span>
+  <h2>Поширені запитання</h2>
+  <div class="faqs"><details class="faq"><summary>Чи можуть відвідувачі вийти з відео в Expo?</summary><p>Усередині застосунку — ні. Кадр чистий, кнопки неактивні, рухи рук ігноруються, вихід призначено для оператора. Але звичайний застосунок не блокує кнопку Meta та системний жест долонею й пальцями.</p></details>
+<details class="faq"><summary>Як уникнути відкриття меню жестом Meta?</summary><p>Заблокувати його звичайний застосунок не може. Вимкніть відстеження рук у шоломі, щоб рідше викликати системне меню випадково. Кнопка Meta працюватиме. Сам Expo ігнорує рухи рук.</p></details>
+<details class="faq"><summary>Як оператору вийти з Expo?</summary><p>Утримуйте Menu лівого контролера 2,5 секунди або подивіться на підлогу чи стелю. Установлений PIN-код запитають один раз.</p></details>
+<details class="faq"><summary>Що побачить новий глядач?</summary><p>Ви обираєте початок відео, продовження з місця паузи на час зняття шолома або повернення на початок. Expo використовує датчик наближення й враховує заданий час нерухомості шолома.</p></details></div>
+</div></section>
+
+<section id="more"><div class="wrap">
+  <h2>Дивіться також</h2>
+  <div class="related"><a href="/player/expo">Режим Expo</a><a href="/player/vr-for-museums">VR для музеїв</a><a href="/player/vr-for-exhibitions">VR для виставок</a><a href="/player/vr-for-real-estate-and-tourism">VR для нерухомості й туризму</a><a href="/player/vr-for-education">VR для освіти</a><a href="/player/quest-kiosk-setup">Налаштування кіоску на Quest</a><a href="/player/multiple-headsets-same-video">Одне відео на кількох шоломах</a><a href="/player/expo-vs-mdm">Expo, ManageXR та ArborXR</a><a href="/player/projects">Проєкти VR-зон</a><a href="/player/expo-one-pager">Пам’ятка Expo</a></div>
+  <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Отримати в Meta Horizon Store</a><a class="btn" href="/player/expo">Про режим Expo</a></div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h3 style="color:var(--fg)">Контакти</h3>
+  <p>Запитання про Expo надсилайте на <a class="mail" href="mailto:artemkysliakov@gmail.com">artemkysliakov@gmail.com</a></p>
+  <p class="footnav"><a href="/player/">ART3M VR Player</a><a href="/player/expo">Режим Expo</a><a href="/player/compare">Порівняння плеєрів 360° для Quest</a><a href="/player/privacy">Політика конфіденційності</a><a href="/">360discovr.com</a></p>
+  <p>Назви продуктів є торговельними марками відповідних власників. ART3M VR Player розробляє 360discoVR.</p>
+</div></footer>
+</body>
+</html>

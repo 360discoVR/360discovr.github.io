@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Videometadaten für MP4, MOV und M4V prüfen | 360discoVR</title>
+  <meta name="description" content="Lesen Sie Projektions- und Stereo-Tags, Codec, Auflösung, Bildrate und mittlere Bitrate aus lokalen MP4-, MOV- und M4V-Dateien ohne Upload aus.">
+  <link rel="canonical" href="https://360discovr.com/tools/de/video-metadata-inspector">
+  <link rel="alternate" hreflang="uk" href="https://360discovr.com/tools/video-metadata-inspector">
+  <link rel="alternate" hreflang="en" href="https://360discovr.com/tools/en/video-metadata-inspector">
+  <link rel="alternate" hreflang="de" href="https://360discovr.com/tools/de/video-metadata-inspector">
+  <link rel="alternate" hreflang="fr" href="https://360discovr.com/tools/fr/video-metadata-inspector">
+  <link rel="alternate" hreflang="es" href="https://360discovr.com/tools/es/video-metadata-inspector">
+  <link rel="alternate" hreflang="pt-BR" href="https://360discovr.com/tools/pt-br/video-metadata-inspector">
+  <link rel="alternate" hreflang="ja" href="https://360discovr.com/tools/ja/video-metadata-inspector">
+  <link rel="alternate" hreflang="zh-Hans" href="https://360discovr.com/tools/zh/video-metadata-inspector">
+  <link rel="alternate" hreflang="x-default" href="https://360discovr.com/tools/en/video-metadata-inspector">
+  <meta property="og:title" content="Videometadaten für MP4, MOV und M4V prüfen | 360discoVR">
+  <meta property="og:description" content="Lesen Sie Projektions- und Stereo-Tags, Codec, Auflösung, Bildrate und mittlere Bitrate aus lokalen MP4-, MOV- und M4V-Dateien ohne Upload aus.">
+  <meta property="og:url" content="https://360discovr.com/tools/de/video-metadata-inspector">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="360discoVR">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:locale:alternate" content="uk_UA">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:image" content="https://360discovr.com/player/img/cover.jpg">
+  <link rel="icon" href="/assets/frame-mark.png">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/tools/tools.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "360discoVR",
+          "item": "https://360discovr.com/de/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Tools",
+          "item": "https://360discovr.com/tools/de/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Metadaten von VR-Videos prüfen",
+          "item": "https://360discovr.com/tools/de/video-metadata-inspector"
+        }
+      ]
+    },
+    {
+      "@type": "WebApplication",
+      "name": "Metadaten von VR-Videos prüfen",
+      "url": "https://360discovr.com/tools/de/video-metadata-inspector",
+      "description": "Lesen Sie Projektions- und Stereo-Tags, Codec, Auflösung, Bildrate und mittlere Bitrate aus lokalen MP4-, MOV- und M4V-Dateien ohne Upload aus.",
+      "inLanguage": "de",
+      "publisher": {
+        "@type": "Organization",
+        "name": "360discoVR",
+        "url": "https://360discovr.com/"
+      },
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "JavaScript",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": 0,
+        "priceCurrency": "USD"
+      }
+    }
+  ]
+}
+  </script>
+  <script defer src="/tools/de/messages.js"></script>
+  <script defer src="/tools/navigation.js"></script>
+  <script defer src="/tools/metadata.js"></script>
+  <script defer src="/tools/tools.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Zum Inhalt</a>
+  <header class="site-header multilingual">
+    <div class="wrap header-inner">
+      <a class="brand" href="/de/"><img class="brand-mark" src="/assets/frame-mark.png" alt="" width="64" height="64"><span>360disco<span class="brand-accent">VR</span></span></a>
+      <nav class="primary-nav" aria-label="Hauptnavigation">
+        <a href="/de/#work">Projekte</a>
+        <a href="/de/#services">Leistungen</a>
+        <a href="/apps/de/">Apps</a>
+        <a href="/tools/de/" aria-current="location">Tools</a>
+        <a href="/de/#press">Presse</a>
+        <a href="/de/#contact">Kontakt</a>
+      </nav>
+      <nav class="languages" aria-label="Sprache der Website">
+        <a href="/tools/video-metadata-inspector" hreflang="uk" lang="uk">УКР</a>
+        <a href="/tools/en/video-metadata-inspector" hreflang="en" lang="en">EN</a>
+        <span lang="de" aria-current="page">DE</span>
+        <a href="/tools/fr/video-metadata-inspector" hreflang="fr" lang="fr">FR</a>
+        <a href="/tools/es/video-metadata-inspector" hreflang="es" lang="es">ES</a>
+        <a href="/tools/pt-br/video-metadata-inspector" hreflang="pt-BR" lang="pt-BR">PT</a>
+        <a href="/tools/ja/video-metadata-inspector" hreflang="ja" lang="ja">日本語</a>
+        <a href="/tools/zh/video-metadata-inspector" hreflang="zh-Hans" lang="zh-Hans">中文</a>
+      </nav>
+    </div>
+  </header>
+<main id="main">
+  <noscript>Aktivieren Sie JavaScript, um diese Tools zu nutzen.</noscript>
+  <section class="wrap" id="inspector">
+    <div class="split">
+      <div>
+        <p class="kicker"><a href="/tools/de/">Kostenlose Tools</a> / 01</p>
+        <h1>Metadaten von VR-Videos prüfen</h1>
+        <p class="intro">Prüfen Sie die im Video gespeicherte Projektion und Stereoanordnung. Ermitteln Sie Codec, Auflösung, Bildrate und Bitrate.</p>
+      </div>
+      <div id="drop">
+        <svg viewBox="0 0 240 152" fill="none" stroke="currentColor" aria-hidden="true">
+          <g transform="translate(120 76) rotate(-17)">
+            <circle r="69"/><ellipse rx="50" ry="69"/><ellipse rx="20" ry="69"/>
+            <ellipse rx="69" ry="20"/><ellipse rx="59" ry="15" cy="-35"/><ellipse rx="59" ry="15" cy="35"/>
+            <path d="M-69 0H69M0-69V69"/>
+            <path stroke-width="2" d="M-69 0C-180 47 180 47 69 0"/>
+            <circle cx="65" cy="28" r="4" fill="currentColor"/>
+          </g>
+        </svg>
+        <strong>Video hier ablegen</strong>
+        <p>MP4 · MOV · M4V</p>
+        <input type="file" accept=".mp4,.mov,.m4v" id="file" hidden>
+        <button class="button button-primary" id="choose">Video auswählen</button>
+        <small>Ihre Datei bleibt auf Ihrem Gerät.</small>
+      </div>
+    </div>
+    <p id="status" role="status"></p>
+    <div id="report" hidden>
+      <h2 id="filename" tabindex="-1"></h2>
+      <dl></dl>
+      <button class="button button-primary" id="copy">Bericht kopieren</button>
+      <a href="/tools/de/quest-compatibility" id="check-quest" class="button">Für Quest prüfen ↗</a>
+      <button class="button" id="clear">Zurücksetzen</button>
+      <span id="feedback" role="status"></span>
+    </div>
+    <details>
+      <summary>Warum sieht mein 360°-Video flach aus?</summary>
+      <p>Beim Export kann das Projektions-Tag fehlen. Dieses Tool liest eingebettete Tags aus. Aus dem Seitenverhältnis allein lassen sich Blickwinkel und Stereoanordnung nicht zuverlässig ableiten. Bei einem vollständigen 360°-Panorama wählen Sie diesen Modus im Player manuell aus.</p>
+      <a href="/files/de/vr-video-file-names">VR-Videodateien richtig benennen ↗</a>
+    </details>
+  </section>
+  <section class="wrap answers">
+    <div><h2>Wie prüfe ich, ob 360°-Metadaten vorhanden sind?</h2><p>Öffnen Sie ein Video und prüfen Sie „Projektion“ und „Stereoanordnung“. Das Tool liest die erste Videospur und sucht nach sv3d-, st3d- und GSpherical-Metadaten. Ein equirektanguläres Tag beschreibt die Projektion, belegt aber keine vollständige 360°-Abdeckung.</p></div>
+    <div><h2>Warum weicht die Bitrate von meinen Exporteinstellungen ab?</h2><p>Das Tool teilt die gesamte Dateigröße in Bit durch die Dauer in Sekunden. Audio und Containerdaten zählen mit. In einzelnen Szenen kann die momentane Bitrate höher liegen.</p></div>
+  </section>
+  <nav class="wrap more" aria-label="Weitere Tools">
+    <a href="/tools/de/">← Alle Tools</a>
+    <a href="/tools/de/quest-compatibility">Videokompatibilität mit Meta Quest ↗</a>
+    <a href="/tools/de/360-video-preview">360°-Videovorschau ↗</a>
+  </nav>
+</main>
+<footer class="wrap footer" id="players">
+  <a class="brand" href="/de/"><img class="brand-mark" src="/assets/frame-mark.png" alt="" width="64" height="64"><span>360disco<span class="brand-accent">VR</span></span></a>
+  <a class="text-link" href="/timeline/de/">Projektarchiv</a>
+  <a class="text-link" href="/player/de/">ART3M VR Player · Quest ↗</a>
+  <a class="text-link" href="/windows-player/de/">ART3M Player · Windows ↗</a>
+  <a class="text-link" href="/files/de/">ART3M VR Files · Quest ↗</a>
+</footer>
+</body>
+</html>

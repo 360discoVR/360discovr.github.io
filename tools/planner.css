@@ -1,0 +1,17 @@
+#filename-generator, #exhibition { padding-block:clamp(2.5rem,5vw,5rem); }
+#filename-generator .intro { color:var(--muted); }
+#filename-generator .kicker, #filename-generator a { color:var(--accent); }
+#filename-generator :is(input, select), #exhibition { color-scheme:light; color:var(--black); }
+#filename-generator .fields, #exhibition .fields { align-items:end; }
+#filename-generator select:disabled { opacity:.6; }
+#copy-name { margin:0; }
+#copy-name:disabled { opacity:.55; cursor:default; }
+#name-message { align-self:center; font-size:.9rem; }
+#new-name { user-select:all; }
+#new-name, #expo-result { font-size:clamp(1.65rem,3vw,3rem); }
+#exhibition { background:var(--paper); }
+#expo-result span { display:block; margin-top:.8rem; font:500 1rem/1.55 Inter,system-ui,sans-serif; }
+.planner-link { display:inline-block; margin-top:1rem; text-decoration:underline; text-underline-offset:.25em; }
+@media (max-width:500px) {
+  #filename-generator .fields { grid-template-columns:minmax(0,1fr); }
+}

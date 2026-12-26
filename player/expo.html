@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ART3M Expo — режим VR-кіоску для Meta Quest</title>
+<meta name="description" content="Використовуйте Meta Quest як музейний чи виставковий кіоск із плитками, відео, списком або трансляцією. Вихід за PIN-кодом, разова покупка, робота офлайн.">
+<link rel="canonical" href="https://360discovr.com/player/expo">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="360discoVR">
+<meta property="og:title" content="ART3M Expo — режим VR-кіоску для Meta Quest">
+<meta property="og:description" content="Використовуйте Meta Quest як музейний чи виставковий кіоск із плитками, відео, списком або трансляцією. Вихід за PIN-кодом, разова покупка, робота офлайн.">
+<meta property="og:url" content="https://360discovr.com/player/expo">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:image" content="https://360discovr.com/player/img/cover.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="ART3M VR Player на тлі панорами Києва й Дніпра">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ART3M VR Player для Meta Quest",
+      "item": "https://360discovr.com/player/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Режим кіоску Expo",
+      "item": "https://360discovr.com/player/expo"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "ART3M VR Player",
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": "Meta Quest 2, Meta Quest Pro, Meta Quest 3, Meta Quest 3S (Horizon OS)",
+  "description": "Плеєр 360° і VR-відео для Meta Quest із режимом кіоску Expo для музеїв, виставок і стендів.",
+  "url": "https://360discovr.com/player/expo",
+  "downloadUrl": "https://www.meta.com/experiences/art3m-vr-player/29705333819051371/",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "url": "https://www.meta.com/experiences/art3m-vr-player/29705333819051371/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "360discoVR",
+    "url": "https://360discovr.com/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Чи може Expo обмежити Meta Quest одним застосунком?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Не повністю. У кадрі немає меню, але звичайний застосунок не заблокує кнопку Meta чи системний жест долонею і пальцями. Для блокування системного меню й автозапуску після перезавантаження потрібен ManageXR або ArborXR. У них можна закріпити ART3M."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Чи є підписка на Expo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ні. Застосунок і Простий режим безкоштовні. Одна покупка відкриває Pro й Expo, прив’язується до облікового запису Meta та відновлюється після повторного встановлення. Без підписки, плати за пристрій, реєстрації в нас, реклами й хмари."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Чи працює Expo без інтернету?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Так. Відео й фото відтворюються із шолома. Мережа потрібна лише для прямих трансляцій і завантаження файлів зі спільної папки комп’ютера."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Як однаково налаштувати кілька шоломів?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Підготуйте один шолом, скопіюйте Movies/ART3M/expo через USB на інші. Один відеофайл дає повтор, кілька — плитки, необов’язковий zone.txt задає назву зони чи список відтворення. На кожному шоломі встановіть ART3M VR Player, відкрийте Pro й Expo через його обліковий запис Meta. PIN-код та інші параметри не переносяться з папкою. Задайте їх окремо."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Як починати показ спочатку для кожного відвідувача?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Виберіть дію під час надягання шолома. Можна починати відео заново, продовжувати після паузи на час зняття або повертатися на початок. Зміну глядача визначають датчик наближення та заданий вами час нерухомості шолома в секундах."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Як оператору вийти з Expo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Утримуйте Menu на лівому контролері 2,5 секунди — це працює завжди. Або подивіться на підлогу чи стелю. Необов’язковий PIN-код запитують раз до зняття шолома або перезапуску Expo. У меню є «Продовжити», «До меню (бібліотеки)», «Налаштування», «Вийти із застосунку», назва зони й заряд."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Чи підтримує Expo прямі трансляції?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Так, через RTMP, RTSP, HLS, DASH і WebRTC/WHEP. До початку глядачі бачать «Трансляція скоро розпочнеться». У тесті HD-потік 1920 × 960 при 30 кадрах/с працював стабільно через Wi-Fi."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Які шоломи й формати файлів підтримуються?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Meta Quest 2, Pro, 3 і 3S. Відео 360°, 180°, пласке 2D, а також 3D з кадрами один над одним або поруч у файлах mp4, mkv, mov, webm, m4v і ts. H.264 та H.265 до 8K у межах декодера Quest. Інтерфейс українською й англійською."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Чи можна синхронно дивитися відео на кількох шоломах?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ні. Синхронний груповий показ потребує інших плеєрів із керуванням із планшета чи ПК. Expo розраховано на незалежні станції, де кожен глядач починає показ окремо."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Чи потрібні для Expo ManageXR або ArborXR?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ні. Expo достатньо для стенда з персоналом, якщо допустиме випадкове натискання Meta. Служба керування потрібна для повного блокування чи віддаленого керування багатьма шоломами."
+      }
+    }
+  ]
+}
+</script>
+<link rel="icon" href="/assets/frame-mark.png" type="image/png" sizes="64x64">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="/player/expo.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="/player/" aria-label="ART3M VR Player">
+        <svg viewBox="0 0 108 82" aria-hidden="true"><path d="M36 8 L90 41 L36 74 Z" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.30)" stroke-width="1.5" stroke-linejoin="round"/><path d="M24 8 L78 41 L24 74 Z" fill="rgba(255,84,46,.38)" stroke="rgba(255,138,100,.65)" stroke-width="1.5" stroke-linejoin="round"/><path d="M12 8 L66 41 L12 74 Z" fill="rgba(255,255,255,.94)" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        <div class="word">ART<b>3</b>M<small>VR PLAYER</small></div>
+      </a>
+      <nav class="lang" aria-label="Навігація"><a href="/">360discoVR ↗</a><a href="/player/">ART3M VR Player</a><a href="/player/compare">Порівняння</a><a href="/player/expo" aria-current="page">Expo</a></nav>
+    </div>
+    <h1 class="title">Перетворіть Meta Quest на кіоск для музею чи виставки</h1>
+    <p class="lead">У режимі Expo в ART3M VR Player глядач бачить чистий кадр 360° з плитками, повтором відео, списком або трансляцією. Оператор виходить жестом і за бажанням захищає вихід PIN-кодом. Кожен глядач починає спочатку. Одна папка переносить вміст на інші шоломи. Разова покупка, без підписки, працює офлайн.</p>
+    <p class="checked">Для Meta Quest 2, Pro, 3 і 3S · Перевірено в грудні 2026 року</p>
+    <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Отримати в Meta Horizon Store</a><a class="btn" href="#faq">Запитання</a></div>
+  </div>
+</header>
+
+<main>
+
+<section id="who"><div class="wrap">
+  <span class="eyebrow">Для кого</span>
+  <h2>Для стендів із працівником і кількома шоломами</h2>
+  <div class="prose">
+    <p>Expo перетворює Meta Quest на станцію, якою відвідувачі користуються без навчання. Поруч є працівник, шоломи легко підготувати без хмарної консолі й щомісячних платежів.</p>
+    <ul>
+      <li><a href="/player/vr-for-museums">Музеї та галереї</a> з окремим фільмом 360° на кожній станції.</li>
+      <li><a href="/player/vr-for-exhibitions">Виставки, конференції та стенди брендів</a> із чергою та одним оператором.</li>
+      <li><a href="/player/vr-for-real-estate-and-tourism">Офіси продажу, готелі й туристичні ярмарки</a> з показами локацій.</li>
+      <li><a href="/player/vr-for-education">Навчальні класи,</a> де всі шоломи мають показувати однакові матеріали.</li>
+    </ul>
+    <p>Потрібно ознайомити керівника? Відкрийте <a href="/player/expo-one-pager">односторінкову пам’ятку</a> (можна зберегти у PDF).</p>
+  </div>
+</div></section>
+
+<section id="scenarios"><div class="wrap">
+  <span class="eyebrow">Сценарії</span>
+  <h2>Чотири варіанти показу</h2>
+  <div class="cards">
+    <article class="card"><span class="num">1</span><h3>Плитки</h3><p>Бібліотека без заголовка й кнопок, лише з вибраними матеріалами. Після відео глядач повертається до плиток.</p></article>
+    <article class="card"><span class="num">2</span><h3>Одне відео</h3><p>Одне відео повторюється без розриву. Достатньо надягнути шолом.</p></article>
+    <article class="card"><span class="num">3</span><h3>Список відтворення</h3><p>Відео відтворюються по черзі, недоступні файли плеєр пропускає.</p></article>
+    <article class="card"><span class="num">4</span><h3>Пряма трансляція</h3><p>RTMP, RTSP, HLS, DASH або WebRTC/WHEP. До початку видно «Трансляція скоро розпочнеться». У тесті HD 1920 × 960 при 30 кадрах/с працювало стабільно через Wi-Fi.</p></article>
+  </div>
+  <div class="shots"><figure class="shot"><img src="/player/img/wizard_1_en.jpg" alt="Перший крок майстра Expo — вибір плиток, одного відео, списку або трансляції" loading="lazy" width="1600" height="1000"><figcaption>Крок 1 у майстрі Expo. Виберіть сценарій.</figcaption></figure><figure class="shot"><img src="/player/img/picker_en.jpg" alt="На екрані 12 мініатюр відео, фото й трансляції. Дві вибрано для кіоску" loading="lazy" width="1600" height="1000"><figcaption>Вибирайте вміст стенда за мініатюрами.</figcaption></figure></div>
+</div></section>
+
+<section id="visitors"><div class="wrap">
+  <span class="eyebrow">Що бачать відвідувачі</span>
+  <h2>Чистий кадр і початок для кожного глядача</h2>
+  <div class="prose">
+    <p>У Expo немає панелей, прицілу, променя й підказок. Стік і кнопки A та X не діють. Рухи рук ігноруються, немає променя й зведення пальців. Без контролера керують поглядом. За потреби можна увімкнути панель керування.</p>
+    <p><strong>Новий глядач під час надягання.</strong> Налаштування «Коли надягають шолом» дає змогу починати відео заново, продовжувати з місця паузи на час зняття чи повертатися на початок. Шолом, що пролежав нерухомо N секунд, також означає нового глядача. Датчик наближення допомагає не починати із середини чужого сеансу.</p>
+  </div>
+</div></section>
+
+<section id="operator"><div class="wrap">
+  <span class="eyebrow">Оператор</span>
+  <h2>Вихід оператора та PIN-код</h2>
+  <div class="prose">
+    <p>Для виходу з показу оператор утримує Menu на лівому контролері 2,5 секунди (завжди працює) або дивиться на підлогу чи стелю (під час відео довше). <strong>PIN-код</strong> необов’язковий і спочатку вимкнений. Його запитують раз до зняття шолома чи перезапуску Expo. «Запустити Expo» попереджає, якщо код не задано.</p>
+    <p>У меню оператора доступні <em>Продовжити</em>, <em>До меню (бібліотеки)</em> (тимчасово), <em>Налаштування</em> та <em>Вийти із застосунку</em>. Також видно назву зони й заряд. Кнопка «Спробувати зараз» у майстрі дає змогу перевірити жест виходу до відкриття.</p>
+  </div>
+  <div class="shots"><figure class="shot"><img src="/player/img/operator_en.jpg" alt="Меню оператора з кнопками продовження, бібліотеки, налаштувань і виходу та індикатором заряду" loading="lazy" width="1600" height="1000"><figcaption>Меню оператора відкриває лише оператор.</figcaption></figure></div>
+</div></section>
+
+<section id="check"><div class="wrap">
+  <span class="eyebrow">До відкриття</span>
+  <h2>Перевірка стенда без мережі</h2>
+  <div class="prose">
+    <p>Перевірка стенда виявляє можливі проблеми. Плеєр перевіряє наявність і доступність файлів, кодек, розмір, частоту кадрів, сумісність із шоломом, звук, формат кадру, зміну глядача, PIN-код, заряд і вільне місце. Можливі три результати. <strong>Стенд готовий</strong>, <strong>Готовий із зауваженнями</strong> або <strong>Виправте до приходу відвідувачів</strong>. Можна перевіряти навіть у залі без Wi-Fi.</p>
+  </div>
+</div></section>
+
+<section id="folder"><div class="wrap">
+  <span class="eyebrow">Кілька шоломів</span>
+  <h2>Налаштуйте кілька шоломів копіюванням папки</h2>
+  <div class="prose">
+    <p>Додайте відео й фото до <code>Movies/ART3M/expo/</code> на шоломі для автоматичного запуску Expo. Один файл дає повтор, кілька — плитки. Необов’язковий файл <code>zone.txt</code> містить назву зони в першому рядку, а рядок <code>mode=playlist</code> вмикає послідовне відтворення файлів. Порожня чи видалена папка повертає звичайний режим.</p>
+  </div>
+<pre class="code"><code>Movies/ART3M/expo/
+  zone.txt
+  welcome-360.mp4
+  gallery-tour-180.mp4
+  night-flight-360.mp4</code></pre>
+<pre class="code"><code># zone.txt
+Зала 2 - Вхід
+mode=playlist</code></pre>
+  <div class="prose">
+    <p>Щоб однаково налаштувати десять шоломів, підготуйте один і скопіюйте папку через USB на решту. Установіть ART3M VR Player та відкрийте Pro й Expo в обліковому записі Meta кожного шолома. PIN-код та інші параметри не входять до папки, задайте їх окремо. Покрокові інструкції — <a href="/player/multiple-headsets-same-video">одне відео на кількох шоломах</a> і <a href="/player/quest-kiosk-setup">Налаштування кіоску на Quest</a>.</p>
+  </div>
+</div></section>
+
+<section id="content"><div class="wrap">
+  <span class="eyebrow">Матеріали</span>
+  <h2>Як перенести матеріали на шоломи</h2>
+  <ul class="lead-list">
+    <li><strong>Кабель USB —</strong> копіюйте файли з комп’ютера.</li>
+    <li><strong>USB-накопичувач або SD-карта —</strong> підключіть і відкрийте файли.</li>
+    <li><strong>Спільна папка Windows або Mac через Wi-Fi (SMB2/3) —</strong> дивіться напряму або завантажте на шолом. Для 4K–8K на частоті 2,4 ГГц вибирайте завантаження.</li>
+  </ul>
+  <h3>Формати</h3>
+  <p>Відео 360°, 180°, пласке 2D і стерео 3D з кадрами поруч або один над одним. Контейнери mp4, mkv, mov, webm, m4v, ts. H.264 і H.265 до 8K у межах декодера Quest (орієнтовно 8K30 H.265 на Quest 2, H.264 вище 4K лише на Quest 3). Субтитри вбудовані або у файлах <code>.srt</code> / <code>.vtt</code>. Інтерфейс українською й англійською.</p>
+  <div class="prose"><p>Expo працює офлайн. Мережа потрібна лише для трансляцій. Застосунок і Простий режим безкоштовні, разова покупка відкриває Pro та Expo. Без підписки й плати за пристрій.</p></div>
+</div></section>
+
+<section id="limits"><div class="wrap">
+  <div class="limits">
+    <h2>Обмеження</h2>
+    <ul>
+<li>Відвідувач може натиснути <strong>кнопку Meta</strong> або виконати системний жест долонею й пальцями та вийти із застосунку. Звичайний застосунок не може заблокувати ці дії. Майстер ART3M радить вимкнути відстеження рук у налаштуваннях шолома.</li>
+<li>Після перезавантаження чи натискання Meta поверніться в застосунок вручну. Автозапуску після перезавантаження немає.</li>
+<li>Шоломи не синхронізують відтворення.</li>
+      <li>Немає підтримки «риб’ячого ока» й наскрізного огляду. HDR показується як SDR, амбісонічний звук не реагує на повороти голови.</li>
+    </ul>
+    <p><strong>Потрібне повне блокування?</strong> Для автозапуску після перезавантаження й блокування системного меню потрібна служба керування пристроями, як-от ManageXR або ArborXR. У ній можна закріпити ART3M. Порівняйте підходи в матеріалі <a href="/player/expo-vs-mdm">Expo й керування пристроями</a>. Практичні поради — <a href="/player/keep-visitors-in-video">як уникнути випадкового виходу з відео</a>.</p>
+  </div>
+</div></section>
+
+<section id="team"><div class="wrap">
+  <span class="eyebrow">Розробники</span>
+  <h2>Команда, що створює виставкові VR-зони з 2015 року</h2>
+  <div class="prose">
+    <p>ART3M VR Player розробляє 360discoVR. З 2015 року команда знімає відео 360° і створює VR-інсталяції для виставок і подій. Приклади дивіться на <a href="/player/projects">сторінці проєктів</a>.</p>
+  </div>
+</div></section>
+
+
+<section id="faq"><div class="wrap">
+  <span class="eyebrow">Запитання</span>
+  <h2>Поширені запитання</h2>
+  <div class="faqs"><details class="faq"><summary>Чи може Expo обмежити Meta Quest одним застосунком?</summary><p>Не повністю. У кадрі немає меню, але звичайний застосунок не заблокує кнопку Meta чи системний жест долонею і пальцями. Для блокування системного меню й автозапуску після перезавантаження потрібен ManageXR або ArborXR. У них можна закріпити ART3M.</p></details>
+<details class="faq"><summary>Чи є підписка на Expo?</summary><p>Ні. Застосунок і Простий режим безкоштовні. Одна покупка відкриває Pro й Expo, прив’язується до облікового запису Meta та відновлюється після повторного встановлення. Без підписки, плати за пристрій, реєстрації в нас, реклами й хмари.</p></details>
+<details class="faq"><summary>Чи працює Expo без інтернету?</summary><p>Так. Відео й фото відтворюються із шолома. Мережа потрібна лише для прямих трансляцій і завантаження файлів зі спільної папки комп’ютера.</p></details>
+<details class="faq"><summary>Як однаково налаштувати кілька шоломів?</summary><p>Підготуйте один шолом, скопіюйте Movies/ART3M/expo через USB на інші. Один відеофайл дає повтор, кілька — плитки, необов’язковий zone.txt задає назву зони чи список відтворення. На кожному шоломі встановіть ART3M VR Player, відкрийте Pro й Expo через його обліковий запис Meta. PIN-код та інші параметри не переносяться з папкою. Задайте їх окремо.</p></details>
+<details class="faq"><summary>Як починати показ спочатку для кожного відвідувача?</summary><p>Виберіть дію під час надягання шолома. Можна починати відео заново, продовжувати після паузи на час зняття або повертатися на початок. Зміну глядача визначають датчик наближення та заданий вами час нерухомості шолома в секундах.</p></details>
+<details class="faq"><summary>Як оператору вийти з Expo?</summary><p>Утримуйте Menu на лівому контролері 2,5 секунди — це працює завжди. Або подивіться на підлогу чи стелю. Необов’язковий PIN-код запитують раз до зняття шолома або перезапуску Expo. У меню є «Продовжити», «До меню (бібліотеки)», «Налаштування», «Вийти із застосунку», назва зони й заряд.</p></details>
+<details class="faq"><summary>Чи підтримує Expo прямі трансляції?</summary><p>Так, через RTMP, RTSP, HLS, DASH і WebRTC/WHEP. До початку глядачі бачать «Трансляція скоро розпочнеться». У тесті HD-потік 1920 × 960 при 30 кадрах/с працював стабільно через Wi-Fi.</p></details>
+<details class="faq"><summary>Які шоломи й формати файлів підтримуються?</summary><p>Meta Quest 2, Pro, 3 і 3S. Відео 360°, 180°, пласке 2D, а також 3D з кадрами один над одним або поруч у файлах mp4, mkv, mov, webm, m4v і ts. H.264 та H.265 до 8K у межах декодера Quest. Інтерфейс українською й англійською.</p></details>
+<details class="faq"><summary>Чи можна синхронно дивитися відео на кількох шоломах?</summary><p>Ні. Синхронний груповий показ потребує інших плеєрів із керуванням із планшета чи ПК. Expo розраховано на незалежні станції, де кожен глядач починає показ окремо.</p></details>
+<details class="faq"><summary>Чи потрібні для Expo ManageXR або ArborXR?</summary><p>Ні. Expo достатньо для стенда з персоналом, якщо допустиме випадкове натискання Meta. Служба керування потрібна для повного блокування чи віддаленого керування багатьма шоломами.</p></details></div>
+</div></section>
+
+<section id="more"><div class="wrap">
+  <h2>Дивіться також</h2>
+  <div class="related"><a href="/player/vr-for-museums">VR для музеїв</a><a href="/player/vr-for-exhibitions">VR для виставок</a><a href="/player/vr-for-real-estate-and-tourism">VR для нерухомості й туризму</a><a href="/player/vr-for-education">VR для освіти</a><a href="/player/quest-kiosk-setup">Налаштування кіоску на Quest</a><a href="/player/multiple-headsets-same-video">Одне відео на кількох шоломах</a><a href="/player/keep-visitors-in-video">Як уникнути випадкового виходу з відео</a><a href="/player/expo-vs-mdm">Expo, ManageXR та ArborXR</a><a href="/player/projects">Проєкти VR-зон</a><a href="/player/expo-one-pager">Пам’ятка Expo</a></div>
+  <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Отримати в Meta Horizon Store</a><a class="btn" href="/player/">Про ART3M VR Player</a></div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h3 style="color:var(--fg)">Контакти</h3>
+  <p><a href="/#contact">Зв’язатися з 360discoVR</a> · <a href="https://www.instagram.com/360discovr/" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/360discovr" rel="noopener">Facebook</a></p>
+  <p class="footnav"><a href="/player/">ART3M VR Player</a><a href="/player/expo">Режим кіоску Expo</a><a href="/player/compare">Порівняння плеєрів 360° для Quest</a><a href="/player/privacy">Політика конфіденційності</a><a href="/">360discovr.com</a></p>
+  <p>Назви продуктів є торговельними марками відповідних власників. ART3M VR Player розробляє 360discoVR.</p>
+</div></footer>
+</body>
+</html>

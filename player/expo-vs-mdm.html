@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ART3M Expo, ManageXR та ArborXR — чи потрібен MDM?</title>
+<meta name="description" content="Порівняйте кіоск Expo у застосунку для Quest із керуванням пристроями через ManageXR та ArborXR. Блокування, автозапуск, віддалене оновлення й оплата.">
+<link rel="canonical" href="https://360discovr.com/player/expo-vs-mdm">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="360discoVR">
+<meta property="og:title" content="ART3M Expo, ManageXR та ArborXR — чи потрібен MDM?">
+<meta property="og:description" content="Порівняйте кіоск Expo у застосунку для Quest із керуванням пристроями через ManageXR та ArborXR. Блокування, автозапуск, віддалене оновлення й оплата.">
+<meta property="og:url" content="https://360discovr.com/player/expo-vs-mdm">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:image" content="https://360discovr.com/player/img/cover.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="ART3M VR Player на тлі панорами Києва й Дніпра">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ART3M VR Player для Meta Quest",
+      "item": "https://360discovr.com/player/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Режим Expo",
+      "item": "https://360discovr.com/player/expo"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Expo і MDM",
+      "item": "https://360discovr.com/player/expo-vs-mdm"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Чи потрібен ManageXR або ArborXR для ART3M Expo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ні. Expo працює самостійно без хмари й окремого облікового запису. MDM варто додати для повного блокування, автозапуску після перезавантаження, роботи на багатьох майданчиках або віддалених оновлень."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Чи можна поєднати ART3M Expo з MDM?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Так. MDM може обмежити шолом застосунком ART3M. Expo керуватиме показом, а MDM — пристроєм."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Як відрізняється оплата Expo та MDM?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Разова покупка в застосунку відкриває Pro та Expo. ManageXR і ArborXR передбачають щомісячну оплату за кожен пристрій. Актуальні суми дивіться на сторінках тарифів."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Чи можна ще придбати керовані сервіси Meta Horizon?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "За інформацією Meta, новим клієнтам їх більше не продають. Підтримка наявних клієнтів триватиме до 4 січня 2030 року."
+      }
+    }
+  ]
+}
+</script>
+<link rel="icon" href="/assets/frame-mark.png" type="image/png" sizes="64x64">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="/player/guides.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="/player/" aria-label="ART3M VR Player">
+        <svg viewBox="0 0 108 82" aria-hidden="true"><path d="M36 8 L90 41 L36 74 Z" fill="rgba(255,255,255,.10)" stroke="rgba(255,255,255,.30)" stroke-width="1.5" stroke-linejoin="round"/><path d="M24 8 L78 41 L24 74 Z" fill="rgba(255,84,46,.38)" stroke="rgba(255,138,100,.65)" stroke-width="1.5" stroke-linejoin="round"/><path d="M12 8 L66 41 L12 74 Z" fill="rgba(255,255,255,.94)" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>
+        <div class="word">ART<b>3</b>M<small>VR PLAYER</small></div>
+      </a>
+      <nav class="lang" aria-label="Навігація"><a href="/">360discoVR ↗</a><a href="/player/">ART3M VR Player</a><a href="/player/expo">Режим Expo</a><a href="/player/compare">Порівняння</a></nav>
+    </div>
+    <h1 class="title">ART3M Expo, ManageXR та ArborXR — чи потрібен MDM?</h1>
+    <p class="lead">ART3M Expo, ManageXR та ArborXR виконують різні завдання. Порівняймо, коли вистачає Expo і коли варто підключити службу керування пристроями.</p>
+    <p class="checked">Перевірено в грудні 2026 року · Джерела — офіційні сторінки нижче</p>
+    <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Отримати в Meta Horizon Store</a><a class="btn" href="/player/expo">Про режим Expo</a></div>
+  </div>
+</header>
+
+<main>
+<section id="short"><div class="wrap">
+  <span class="eyebrow">Огляд</span>
+  <h2>Коротка відповідь</h2>
+  <div class="prose"><p>Рішення доповнюють одне одного. Expo — кіоск у застосунку, що визначає вміст показу й спосіб виходу оператора. Служби керування пристроями (MDM) ManageXR і ArborXR можуть обмежити шолом одним застосунком. Використовуйте Expo самостійно або закріпіть його через MDM.</p></div>
+</div></section>
+<section id="table"><div class="wrap">
+  <h2>Можливості рішень</h2>
+  <div class="tablebox"><table class="spec cmp">
+<thead><tr><th scope="col">Можливість</th><th scope="col" class="us">ART3M Expo</th><th scope="col">ManageXR</th><th scope="col">ArborXR</th></tr></thead>
+<tbody>
+<tr><th scope="row">Кіоск у застосунку без меню з виходом оператора</th><td class="us">Так, PIN-код за бажанням</td><td>Кіоск обмежує шолом одним застосунком за даними постачальника</td><td>Кіоск обмежує шолом одним застосунком за даними постачальника</td></tr>
+<tr><th scope="row">Блокування системного меню</th><td class="us">Ні. Застосунок не блокує кнопку Meta та жест зі зведенням пальців</td><td>Уточніть у постачальника</td><td>Уточніть у постачальника</td></tr>
+<tr><th scope="row">Автозапуск після перезавантаження</th><td class="us">Ні, відкрийте вручну</td><td>Уточніть у постачальника</td><td>Уточніть у постачальника</td></tr>
+<tr><th scope="row">Віддалене оновлення вмісту</th><td class="us">Ні. Скопіюйте папку через USB або скористайтеся USB/SD-накопичувачем чи мережевою папкою</td><td>Віддалене передавання застосунків і файлів та заміна вмісту кіоску</td><td>Розгортання вмісту, зокрема з власного сервера</td></tr>
+<tr><th scope="row">Аналітика</th><td class="us">Ні</td><td>Тариф Premium</td><td>Старші тарифи</td></tr>
+<tr><th scope="row">Потрібен хмарний обліковий запис</th><td class="us">Без реєстрації у нас і хмари. Покупка прив’язана до облікового запису Meta</td><td>Так, для хмарної консолі</td><td>Так, хмарний обліковий запис</td></tr>
+<tr><th scope="row">Оплата</th><td class="us">Разова покупка в застосунку відкриває Pro та Expo</td><td>За пристрій щомісяця, пробний період 30 днів</td><td>За пристрій щомісяця з оплатою за рік, є пробний період</td></tr>
+<tr><th scope="row">Робота офлайн</th><td class="us">Так, мережа лише для трансляцій</td><td>Не вказано. Для керування потрібен хмарний обліковий запис</td><td>Не вказано. Для керування потрібен хмарний обліковий запис</td></tr>
+<tr><th scope="row">Шоломи</th><td class="us">Meta Quest 2, Pro, 3, 3S</td><td>Різні виробники</td><td>Quest 3/3S реєструють через керовані сервіси Meta або Shared Mode</td></tr>
+</tbody></table></div>
+  <p class="note">Відомості про ManageXR і ArborXR взято з офіційних сторінок у джерелах. Перед покупкою перевірте актуальні функції, плани й ціни на сайтах служб.</p>
+</div></section>
+<section id="alone"><div class="wrap">
+  <h2>Коли вистачає Expo</h2>
+  <ul class="lead-list"><li>Кілька шоломів на одному майданчику.</li><li>Поруч є працівник, який допоможе повернутися до показу.</li><li>Інтернету на місці немає або на нього не хочеться покладатися.</li><li>Для оновлення вмісту можна скопіювати папку.</li></ul>
+</div></section>
+<section id="mdm"><div class="wrap">
+  <h2>Коли додати MDM</h2>
+  <ul class="lead-list"><li>Багато шоломів або майданчиків.</li><li>Потрібне віддалене оновлення вмісту на всіх шоломах.</li><li>Треба обмежити шолом одним застосунком. Уточніть у постачальника автозапуск після перезавантаження та блокування системного меню.</li><li>На стенді немає персоналу, щоб повернутися до застосунку вручну.</li></ul><p class="note">Через MDM можна закріпити ART3M Expo. Expo відповідатиме за чистий кадр, зміну глядача й вихід оператора, а MDM — за пристрій.</p>
+</div></section>
+<section id="meta"><div class="wrap">
+  <h2>Керовані сервіси Meta Horizon</h2>
+  <div class="prose"><p>За даними Meta, власні керовані сервіси Horizon більше не продають новим клієнтам. Наявних підтримуватимуть до 4 січня 2030 року. Якщо ви розраховували на ці сервіси, розгляньте сторонні MDM.</p></div>
+</div></section>
+<section id="sources"><div class="wrap">
+  <h2>Джерела</h2>
+  <p class="note">Перевірено в грудні 2026 року. Автор — розробник ART3M VR Player. Ми не пов’язані з ManageXR чи ArborXR.</p><ol class="sources"><li><a href="https://www.managexr.com/product/kiosk-mode" rel="noopener nofollow">Режим кіоску ManageXR</a> — https://www.managexr.com/product/kiosk-mode</li><li><a href="https://www.managexr.com/pricing/" rel="noopener nofollow">Тарифи ManageXR</a> — https://www.managexr.com/pricing/</li><li><a href="https://arborxr.com/pricing" rel="noopener nofollow">Тарифи ArborXR</a> — https://arborxr.com/pricing</li><li><a href="https://www.meta.com/meta-for-work/" rel="noopener nofollow">Керовані сервіси Meta Horizon</a> — https://www.meta.com/meta-for-work/</li></ol>
+</div></section>
+
+
+<section id="faq"><div class="wrap">
+  <span class="eyebrow">Запитання</span>
+  <h2>Поширені запитання</h2>
+  <div class="faqs"><details class="faq"><summary>Чи потрібен ManageXR або ArborXR для ART3M Expo?</summary><p>Ні. Expo працює самостійно без хмари й окремого облікового запису. MDM варто додати для повного блокування, автозапуску після перезавантаження, роботи на багатьох майданчиках або віддалених оновлень.</p></details>
+<details class="faq"><summary>Чи можна поєднати ART3M Expo з MDM?</summary><p>Так. MDM може обмежити шолом застосунком ART3M. Expo керуватиме показом, а MDM — пристроєм.</p></details>
+<details class="faq"><summary>Як відрізняється оплата Expo та MDM?</summary><p>Разова покупка в застосунку відкриває Pro та Expo. ManageXR і ArborXR передбачають щомісячну оплату за кожен пристрій. Актуальні суми дивіться на сторінках тарифів.</p></details>
+<details class="faq"><summary>Чи можна ще придбати керовані сервіси Meta Horizon?</summary><p>За інформацією Meta, новим клієнтам їх більше не продають. Підтримка наявних клієнтів триватиме до 4 січня 2030 року.</p></details></div>
+</div></section>
+
+<section id="more"><div class="wrap">
+  <h2>Дивіться також</h2>
+  <div class="related"><a href="/player/expo">Режим Expo</a><a href="/player/vr-for-museums">VR для музеїв</a><a href="/player/vr-for-exhibitions">VR для виставок</a><a href="/player/vr-for-real-estate-and-tourism">VR для нерухомості й туризму</a><a href="/player/vr-for-education">VR для освіти</a><a href="/player/quest-kiosk-setup">Налаштування кіоску на Quest</a><a href="/player/multiple-headsets-same-video">Одне відео на кількох шоломах</a><a href="/player/keep-visitors-in-video">Як уникнути випадкового виходу з відео</a><a href="/player/projects">Проєкти VR-зон</a><a href="/player/expo-one-pager">Пам’ятка Expo</a></div>
+  <div class="cta"><a class="btn primary store" href="https://www.meta.com/experiences/art3m-vr-player/29705333819051371/" rel="noopener">Отримати в Meta Horizon Store</a><a class="btn" href="/player/expo">Про режим Expo</a></div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h3 style="color:var(--fg)">Контакти</h3>
+  <p>Запитання про Expo надсилайте на <a class="mail" href="mailto:artemkysliakov@gmail.com">artemkysliakov@gmail.com</a></p>
+  <p class="footnav"><a href="/player/">ART3M VR Player</a><a href="/player/expo">Режим Expo</a><a href="/player/compare">Порівняння плеєрів 360° для Quest</a><a href="/player/privacy">Політика конфіденційності</a><a href="/">360discovr.com</a></p>
+  <p>Назви продуктів є торговельними марками відповідних власників. ART3M VR Player розробляє 360discoVR.</p>
+</div></footer>
+</body>
+</html>

@@ -114,16 +114,19 @@
 <tr><th scope="row">Ordinary flat video</th><td class="us"><code>_2D</code></td><td><code>Interview_2D.mp4</code></td></tr>
 </tbody></table></div>
 <p class="note">ART3M VR Player and ART3M VR Files read these tags, and also accept _SBS for side by side and _OU for one above the other. Other players may use different tags: check their help.</p>
+<div class="related"><a href="/tools/en/vr-video-filename-generator">Generate a filename</a></div>
 </div></section>
 <section id="s2"><div class="wrap">
   <h2>How to tell the format by eye</h2>
   <div class="prose"><p>Open the video on a computer and look at one frame.</p></div>
 <ul class="lead-list"><li><b>One picture twice as wide as it is tall,</b> with straight lines bent at the top and bottom: probably 360°.</li><li><b>Two almost identical pictures, one above the other:</b> 3D. If each is twice as wide as it is tall, use _360_TB; if each is about square, use _180_TB.</li><li><b>Two almost identical pictures side by side:</b> 3D. If each half is about square, it is probably VR180: use _180_LR. If each half is twice as wide as it is tall, use _360_LR.</li></ul>
+<div class="related"><a href="/tools/en/video-metadata-inspector">Inspect video metadata</a><a href="/tools/en/360-video-preview">Preview a 360° video</a></div>
 </div></section>
 <section id="s3"><div class="wrap">
   <h2>Will a Quest play it?</h2>
   <div class="prose"><p>These are the limits ART3M VR Files uses for its warnings. They come from our tests on Quest 2 and Meta's documentation.</p></div>
 <ul class="lead-list"><li><b>Resolution:</b> up to 8192×4096.</li><li><b>8K frame rate:</b> up to 30 fps on Quest 2 and Pro; up to 60 fps on Quest 3 and 3S, except H.264, which stays at 30.</li><li><b>AV1:</b> Quest 2 has no hardware decoder for it.</li><li><b>10-bit H.264:</b> not supported. Use H.265 instead.</li><li><b>Bitrate:</b> above 120 Mbps the video may stutter.</li></ul>
+<div class="related"><a href="/tools/en/quest-compatibility">Check Quest compatibility</a><a href="/tools/en/video-bitrate-calculator">Calculate bitrate</a></div>
 </div></section>
 <section id="s4"><div class="wrap">
   <h2>How ART3M VR Files helps</h2>
