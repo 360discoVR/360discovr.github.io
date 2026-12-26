@@ -71,7 +71,7 @@
       "name": "Which player opens Insta360 .insv, DJI .osv and GoPro MAX .360 files?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "ART3M Player opens all three directly, with horizon levelling for GoPro MAX. The other products' official pages we checked do not mention these camera files."
+        "text": "ART3M Player opens all three directly, with horizon levelling for GoPro MAX. GoPro Player works with 360° footage from GoPro MAX cameras. The other products' official pages we checked do not mention files from these cameras."
       }
     },
     {
@@ -79,7 +79,7 @@
       "name": "Which players support subtitles?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Whirligig lists SRT, ASS/SSA, WebVTT and PGS. VLC lists SubRip, SSA/ASS, WebVTT and TTML. DeoVR reads an .srt file next to the video. ART3M Player does not support subtitles yet."
+        "text": "Whirligig lists SRT, ASS/SSA, WebVTT and PGS. VLC lists SubRip, SSA/ASS, WebVTT and TTML. DeoVR reads an .srt file next to the video. SKYBOX states subtitle support on its website. ART3M Player does not support subtitles yet."
       }
     }
   ]
@@ -118,10 +118,10 @@
 <tr class="us"><th scope="row"><strong>ART3M Player</strong></th><td>Free</td><td>Yes</td><td>OpenXR; tested on Quest 2 via Link</td><td>360, 180, EAC, cubemap, dual fisheye, flat</td><td>Not yet</td><td>Opens .insv, .osv and .360 directly</td></tr>
 <tr><th scope="row"><a href="/windows-player/en/vs-whirligig">Whirligig</a></th><td>Paid, one-time</td><td>Yes</td><td>OpenXR / SteamVR</td><td>2D, 180, 360, fisheye, fulldome, custom meshes (EAC not stated)</td><td>SRT, ASS/SSA, WebVTT, PGS</td><td>Plex, Jellyfin, Emby, SMB and DLNA sources</td></tr>
 <tr><th scope="row"><a href="/windows-player/en/vs-deovr">DeoVR</a></th><td>Free app; optional Premium subscription (content)</td><td>Not stated</td><td>SteamVR (OpenXR not stated)</td><td>Flat, 180/360 equirect, fisheye 180/190/200/220</td><td>.srt next to the file</td><td>Not stated</td></tr>
-<tr><th scope="row"><a href="/windows-player/en/vs-skybox">SKYBOX VR Video Player</a></th><td>Paid</td><td>No (VR only per Steam page)</td><td>SteamVR</td><td>2D/3D, 180, 360 with auto-detect</td><td>Not stated</td><td>Not stated</td></tr>
-<tr><th scope="row"><a href="/windows-player/en/vs-heresphere">HereSphere</a></th><td>Paid (Early Access); demo available</td><td>Not stated</td><td>SteamVR</td><td>Equirect and fisheye, adjustable FOV</td><td>Not stated</td><td>6DOF depth effect; tagged library; streaming</td></tr>
+<tr><th scope="row"><a href="/windows-player/en/vs-skybox">SKYBOX VR Video Player</a></th><td>Paid</td><td>No (VR only per Steam page)</td><td>SteamVR</td><td>2D/3D, 180, 360 with auto-detect</td><td>Supported, per the SKYBOX website</td><td>Not stated</td></tr>
+<tr><th scope="row"><a href="/windows-player/en/vs-heresphere">HereSphere</a></th><td>Paid (Early Access); demo available</td><td>Not stated</td><td>SteamVR</td><td>180°, 360°, EAC, fisheye; adjustable FOV</td><td>Not stated</td><td>6DOF depth effect; tagged library; streaming</td></tr>
 <tr><th scope="row"><a href="/windows-player/en/vs-vlc">VLC media player 3.0</a></th><td>Free, open source (GPL)</td><td>Yes</td><td>No VR headset output</td><td>360° with spatial metadata; 180/fisheye not stated</td><td>SubRip, SSA/ASS, WebVTT, TTML</td><td>Very broad codec support</td></tr>
-<tr><th scope="row"><a href="/windows-player/en/gopro-vr-player-alternative">GoPro Player</a></th><td>Free; paid HyperSmooth Pro add-on</td><td>Desktop app (360° viewing, reframing)</td><td>No PC VR headset mode stated (Apple Vision Pro export mentioned)</td><td>Not stated</td><td>Not stated</td><td>Reframing and export up to 8K/5.6K</td></tr>
+<tr><th scope="row"><a href="/windows-player/en/gopro-vr-player-alternative">GoPro Player</a></th><td>Free; paid HyperSmooth Pro add-on</td><td>Desktop app (360° viewing, reframing)</td><td>No PC VR headset mode stated (Apple Vision Pro export mentioned)</td><td>360°</td><td>Not stated</td><td>Reframing and export up to 8K/5.6K</td></tr>
 </tbody></table></div>
   <p class="note">"Not stated" means the official page we checked does not mention it. Pick a row for a detailed side-by-side with ART3M Player.</p>
 </div></section>
@@ -158,8 +158,8 @@
   <div class="faqs"><details class="faq"><summary>Which 360° video players for Windows work without a VR headset?</summary><p>According to their official pages: ART3M Player (drag, pinch or double tap), Whirligig (monitor mode with mouse, keyboard and gamepad) and VLC 3.0 (drag to look around 360° video with spatial metadata). GoPro Player is a desktop app for 360° viewing and reframing. SKYBOX is VR only per its Steam page. DeoVR and HereSphere do not state a monitor mode.</p></details>
 <details class="faq"><summary>Which 360° players are free?</summary><p>ART3M Player (free in the Microsoft Store), DeoVR (free app, optional Premium subscription for content), VLC (free, open source) and GoPro Player (free, with a paid HyperSmooth Pro add-on). Whirligig, SKYBOX and HereSphere are paid on Steam.</p></details>
 <details class="faq"><summary>Which players support OpenXR?</summary><p>ART3M Player and Whirligig list OpenXR; ART3M Player is tested with Meta Quest 2 via Meta Horizon Link. DeoVR, SKYBOX and HereSphere list SteamVR and do not state OpenXR. VLC states no headset output. GoPro Player states no PC VR headset mode (Apple Vision Pro export is mentioned).</p></details>
-<details class="faq"><summary>Which player opens Insta360 .insv, DJI .osv and GoPro MAX .360 files?</summary><p>ART3M Player opens all three directly, with horizon levelling for GoPro MAX. The other products' official pages we checked do not mention these camera files.</p></details>
-<details class="faq"><summary>Which players support subtitles?</summary><p>Whirligig lists SRT, ASS/SSA, WebVTT and PGS. VLC lists SubRip, SSA/ASS, WebVTT and TTML. DeoVR reads an .srt file next to the video. ART3M Player does not support subtitles yet.</p></details></div>
+<details class="faq"><summary>Which player opens Insta360 .insv, DJI .osv and GoPro MAX .360 files?</summary><p>ART3M Player opens all three directly, with horizon levelling for GoPro MAX. GoPro Player works with 360° footage from GoPro MAX cameras. The other products' official pages we checked do not mention files from these cameras.</p></details>
+<details class="faq"><summary>Which players support subtitles?</summary><p>Whirligig lists SRT, ASS/SSA, WebVTT and PGS. VLC lists SubRip, SSA/ASS, WebVTT and TTML. DeoVR reads an .srt file next to the video. SKYBOX states subtitle support on its website. ART3M Player does not support subtitles yet.</p></details></div>
 </div></section>
 
 <section id="sources"><div class="wrap">

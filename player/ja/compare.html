@@ -51,7 +51,7 @@
       "name": "ライブ配信に対応しているMeta Quest用の動画プレーヤーはどれですか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "ART3M VR PlayerはHLS、DASH、RTSP、RTMP、WebRTC/WHEPの配信を再生でき、ローカルネットワークではWHEPによる低遅延再生ができます。私たちが確認した他のプレーヤーのMeta Horizon Storeの掲載ページと公式ページには、ライブ配信への対応は記載されていません。"
+        "text": "ART3M VR PlayerはHLS、DASH、RTSP、RTMP、WebRTC/WHEPの配信を再生でき、ローカルネットワークではWHEPによる低遅延再生ができます。DeoVRのドキュメントにはHLSが記載されており、4XVRはPC用アプリ4XLinkを通じてHLSリンクを再生できます。私たちが確認したその他のプレーヤーの公式ページには、ライブ配信への対応は記載されていません。"
       }
     },
     {
@@ -59,7 +59,7 @@
       "name": "ネットワーク上のファイルを読み込めるQuest用プレーヤーはどれですか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "SKYBOXはUPnP/DLNAとSMBを挙げています。4XVRはDLNA、SMB、FTP、SFTP、WebDAV、Plex、Emby、Jellyfin、Dropboxを挙げています。MoonはSMB、DLNA、WebDAV、クラウドドライブを挙げています。PigasusはUPnP/DLNAとSambaを挙げています。ART3M VR Playerが読み込めるのはSMB2/3の共有フォルダーのみです。"
+        "text": "SKYBOXはUPnP/DLNA、SMB、WebDAV、Plex、Emby、Jellyfinを挙げています。4XVRはDLNA、SMB、FTP、SFTP、WebDAV、Plex、Emby、Jellyfin、Dropboxを挙げています。MoonはSMB、DLNA、WebDAV、クラウドドライブを挙げています。PigasusはUPnP/DLNAとSambaを挙げています。ART3M VR Playerが読み込めるのはSMB2/3の共有フォルダーのみです。"
       }
     },
     {
@@ -107,11 +107,11 @@
 <thead><tr><th scope="col">プレーヤー</th><th scope="col" class="us">料金</th><th scope="col">投影方式と立体視</th><th scope="col">ネットワーク接続</th><th scope="col">ライブ配信</th><th scope="col">Passthrough</th><th scope="col">主な特徴</th></tr></thead>
 <tbody>
 <tr><th scope="row"><a href="/player/ja/">ART3M VR Player</a></th><td>Simpleモードは無料。Metaアカウントに紐づく1回の購入でProとExpoが使え、オフラインでも動作。別途登録、広告、クラウドは不要。</td><td>2D, 3D SBS/TB, VR180, 360°. ファイル名のタグ（_180, _TB, _LR, _2D）や空間メタデータから判別。手動選択も動画ごとに保存。魚眼は未対応。</td><td>SMB2/3</td><td>HLS, DASH, RTSP, RTMP, WebRTC/WHEP</td><td>未対応</td><td>展示モード（Expo）、映像チェック（Pro）</td></tr>
-<tr><th scope="row"><a href="/player/ja/vs-skybox">SKYBOX VR Video Player</a></th><td>有料、アプリ内購入あり</td><td>2D, 3D SBS/TB, VR180, 360°, 200°, 220°. 立体視の自動判別</td><td>UPnP/DLNA, SMB</td><td>記載なし</td><td>記載なし</td><td>200°, 220°, AV1, DLNA, Quest 1</td></tr>
-<tr><th scope="row"><a href="/player/ja/vs-4xvr">4XVR Video Player</a></th><td>無料、Premiumは買い切り</td><td>360°/180° — 記載なし。Blu-ray 3D ISO/SSIF/MKV/M2TS, MVC 3D (Premium), DVD ISO, MV-HEVC</td><td>DLNA, SMB, FTP, SFTP, WebDAV, Plex, Emby, Jellyfin, Dropbox</td><td>記載なし</td><td>対応</td><td>Blu-ray 3D, HDR, Dolby Vision, 5.1/7.1, アンビソニックス</td></tr>
-<tr><th scope="row"><a href="/player/ja/vs-moon-vr-player">Moon VR Video Player</a></th><td>有料、追加機能も有料</td><td>2D, SBS, TB, 180°/190°/200°/220°/360°. 自動判別</td><td>SMB, DLNA, WebDAV, クラウドドライブ、MoonLink (PC)</td><td>記載なし</td><td>対応</td><td>AV1, WebDAV, クラウドドライブ、仮想スクリーン、ハンドトラッキング、環境設定</td></tr>
-<tr><th scope="row"><a href="/player/ja/vs-pigasus">Pigasus VR Media Player</a></th><td>有料</td><td>2D/3D, 360°, 180°. 動画と静止画、向きとズームの調整</td><td>UPnP/DLNA, Samba</td><td>記載なし</td><td>記載なし</td><td>UPnP/DLNA, Samba, 字幕と音声トラック</td></tr>
-<tr><th scope="row"><a href="/player/ja/vs-deovr">DeoVR</a></th><td>無料、Premiumあり</td><td>180°, 360°, 3D</td><td>記載なし</td><td>記載なし</td><td>対応</td><td>動画カタログが豊富な配信サービス</td></tr>
+<tr><th scope="row"><a href="/player/ja/vs-skybox">SKYBOX VR Video Player</a></th><td>有料、アプリ内購入あり</td><td>2D, 3D SBS/TB, VR180, 360°, 200°, 220°. 立体視の自動判別</td><td>UPnP/DLNA, SMB, WebDAV, Plex, Emby, Jellyfin</td><td>記載なし</td><td>記載なし</td><td>AV1, 8K, HDR, Dolby Vision (Quest 3), アンビソニックス, 字幕</td></tr>
+<tr><th scope="row"><a href="/player/ja/vs-4xvr">4XVR Video Player</a></th><td>無料、Premiumは買い切り</td><td>2D, 180°, 360°, 3D SBS/TB, Blu-ray 3D, DVD ISO, MV-HEVC</td><td>DLNA, SMB, FTP, SFTP, WebDAV, Plex, Emby, Jellyfin, Dropbox</td><td>HLS (4XLink)</td><td>対応</td><td>Blu-ray 3D, HDR, Dolby Vision, 5.1/7.1, アンビソニックス</td></tr>
+<tr><th scope="row"><a href="/player/ja/vs-moon-vr-player">Moon VR Video Player</a></th><td>有料、追加機能も有料</td><td>2D, SBS, TB, 180°/190°/200°/220°/360°. 自動判別</td><td>SMB, DLNA, WebDAV, クラウドドライブ、MoonLink (PC)</td><td>記載なし</td><td>対応</td><td>AV1, WebDAV, クラウドドライブ、仮想スクリーン、ハンドトラッキング、仮想環境</td></tr>
+<tr><th scope="row"><a href="/player/ja/vs-pigasus">Pigasus VR Media Player</a></th><td>有料</td><td>2D/3D, 180°, 360°, fisheye, EAC</td><td>UPnP/DLNA, SMB2/3</td><td>記載なし</td><td>記載なし</td><td>UPnP/DLNA, Samba, 字幕と音声トラック</td></tr>
+<tr><th scope="row"><a href="/player/ja/vs-deovr">DeoVR</a></th><td>無料、Premiumあり</td><td>180°, 360°, 3D, fisheye 180°/190°/200°/220°</td><td>記載なし</td><td>HLS</td><td>対応</td><td>動画カタログが豊富な配信サービス</td></tr>
 </tbody></table></div><p class="note">ART3M VR Playerの開発者が公式サイトとMeta Horizon Storeの製品情報（QuestStoreDBの転載を含む）を基に比較しました。「記載なし」は確認した資料に記述がないという意味で、機能の有無は判断できません。</p>
 </div></section>
 
@@ -140,8 +140,8 @@
 </div></section>
 
 <section id="faq"><div class="wrap"><h2>よくある質問</h2>
-<div class="faqs"><details class="faq"><summary>ライブ配信に対応しているMeta Quest用の動画プレーヤーはどれですか？</summary><p>ART3M VR PlayerはHLS、DASH、RTSP、RTMP、WebRTC/WHEPの配信を再生でき、ローカルネットワークではWHEPによる低遅延再生ができます。私たちが確認した他のプレーヤーのMeta Horizon Storeの掲載ページと公式ページには、ライブ配信への対応は記載されていません。</p></details>
-<details class="faq"><summary>ネットワーク上のファイルを読み込めるQuest用プレーヤーはどれですか？</summary><p>SKYBOXはUPnP/DLNAとSMBを挙げています。4XVRはDLNA、SMB、FTP、SFTP、WebDAV、Plex、Emby、Jellyfin、Dropboxを挙げています。MoonはSMB、DLNA、WebDAV、クラウドドライブを挙げています。PigasusはUPnP/DLNAとSambaを挙げています。ART3M VR Playerが読み込めるのはSMB2/3の共有フォルダーのみです。</p></details>
+<div class="faqs"><details class="faq"><summary>ライブ配信に対応しているMeta Quest用の動画プレーヤーはどれですか？</summary><p>ART3M VR PlayerはHLS、DASH、RTSP、RTMP、WebRTC/WHEPの配信を再生でき、ローカルネットワークではWHEPによる低遅延再生ができます。DeoVRのドキュメントにはHLSが記載されており、4XVRはPC用アプリ4XLinkを通じてHLSリンクを再生できます。私たちが確認したその他のプレーヤーの公式ページには、ライブ配信への対応は記載されていません。</p></details>
+<details class="faq"><summary>ネットワーク上のファイルを読み込めるQuest用プレーヤーはどれですか？</summary><p>SKYBOXはUPnP/DLNA、SMB、WebDAV、Plex、Emby、Jellyfinを挙げています。4XVRはDLNA、SMB、FTP、SFTP、WebDAV、Plex、Emby、Jellyfin、Dropboxを挙げています。MoonはSMB、DLNA、WebDAV、クラウドドライブを挙げています。PigasusはUPnP/DLNAとSambaを挙げています。ART3M VR Playerが読み込めるのはSMB2/3の共有フォルダーのみです。</p></details>
 <details class="faq"><summary>パススルーに対応しているQuest用プレーヤーはどれですか？</summary><p>4XVR、Moon VR Video Player、DeoVRはパススルー対応を挙げています。SKYBOXとPigasusには記載がありません。ART3M VR Playerはまだパススルーに対応していません。</p></details>
 <details class="faq"><summary>展示会向けのキオスクモードがあるQuest用プレーヤーはどれですか？</summary><p>ART3M VR Playerには展示モード（Expo）があります。1本の動画、プレイリスト、または配信をループ再生し、オペレーターはジェスチャーとPINで終了でき、新しい体験者のたびにリセットされます。私たちが確認した他の掲載ページには、キオスクモードの記載はありません。</p></details></div>
 </div></section>

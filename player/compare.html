@@ -51,7 +51,7 @@
       "name": "Які відеоплеєри для Meta Quest підтримують прямі трансляції?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "ART3M VR Player відтворює потоки HLS, DASH, RTSP, RTMP і WebRTC/WHEP, а в локальній мережі WHEP працює з малою затримкою. На сторінках інших плеєрів у Meta Horizon Store та на їхніх офіційних сайтах, які ми перевірили, про прямі трансляції не згадано."
+        "text": "ART3M VR Player відтворює потоки HLS, DASH, RTSP, RTMP і WebRTC/WHEP, а в локальній мережі WHEP працює з малою затримкою. DeoVR заявляє HLS, а 4XVR відтворює посилання HLS через програму 4XLink на комп’ютері. На офіційних сторінках решти плеєрів, які ми перевірили, про прямі трансляції не згадано."
       }
     },
     {
@@ -59,7 +59,7 @@
       "name": "Які плеєри для Quest відкривають файли з мережі?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "SKYBOX заявляє UPnP/DLNA і SMB. 4XVR — DLNA, SMB, FTP, SFTP, WebDAV, Plex, Emby, Jellyfin і Dropbox. Moon — SMB, DLNA, WebDAV і хмарний диск. Pigasus — UPnP/DLNA і Samba. ART3M VR Player читає лише мережеві теки SMB2/3."
+        "text": "SKYBOX заявляє UPnP/DLNA, SMB, WebDAV, Plex, Emby і Jellyfin. 4XVR — DLNA, SMB, FTP, SFTP, WebDAV, Plex, Emby, Jellyfin і Dropbox. Moon — SMB, DLNA, WebDAV і хмарний диск. Pigasus — UPnP/DLNA і Samba. ART3M VR Player читає лише мережеві теки SMB2/3."
       }
     },
     {
@@ -107,11 +107,11 @@
 <thead><tr><th scope="col">Плеєр</th><th scope="col" class="us">Ціна</th><th scope="col">Проєкції та стерео</th><th scope="col">Мережеві джерела</th><th scope="col">Прямі трансляції</th><th scope="col">Passthrough</th><th scope="col">Особливості</th></tr></thead>
 <tbody>
 <tr><th scope="row"><a href="/player/">ART3M VR Player</a></th><td>Режим Simple безкоштовний. Одна покупка відкриває Pro та Expo, прив’язана до акаунта Meta й працює офлайн. Без окремої реєстрації, реклами та хмари.</td><td>2D, 3D SBS/TB, VR180, 360°. Мітки назви (_180, _TB, _LR, _2D), просторові метадані або ручний вибір для кожного файлу. Fisheye поки немає.</td><td>SMB2/3</td><td>HLS, DASH, RTSP, RTMP, WebRTC/WHEP</td><td>Поки немає</td><td>Режим кіоску (Expo), Перевірка відео (Pro)</td></tr>
-<tr><th scope="row"><a href="/player/vs-skybox">SKYBOX VR Video Player</a></th><td>Платний з покупками у застосунку</td><td>2D, 3D SBS/TB, VR180, 360°, 200°, 220°. Автовизначення стерео</td><td>UPnP/DLNA, SMB</td><td>Не вказано</td><td>Не вказано</td><td>200°, 220°, AV1, DLNA, Quest 1</td></tr>
-<tr><th scope="row"><a href="/player/vs-4xvr">4XVR Video Player</a></th><td>Безкоштовний, Premium за разову плату</td><td>360°/180° — Не вказано. Blu-ray 3D ISO/SSIF/MKV/M2TS, MVC 3D (Premium), DVD ISO, MV-HEVC</td><td>DLNA, SMB, FTP, SFTP, WebDAV, Plex, Emby, Jellyfin, Dropbox</td><td>Не вказано</td><td>Є</td><td>Blu-ray 3D, HDR, Dolby Vision, 5.1/7.1, амбісоніка</td></tr>
+<tr><th scope="row"><a href="/player/vs-skybox">SKYBOX VR Video Player</a></th><td>Платний з покупками у застосунку</td><td>2D, 3D SBS/TB, VR180, 360°, 200°, 220°. Автовизначення стерео</td><td>UPnP/DLNA, SMB, WebDAV, Plex, Emby, Jellyfin</td><td>Не вказано</td><td>Не вказано</td><td>AV1, 8K, HDR, Dolby Vision (Quest 3), амбісоніка, субтитри</td></tr>
+<tr><th scope="row"><a href="/player/vs-4xvr">4XVR Video Player</a></th><td>Безкоштовний, Premium за разову плату</td><td>2D, 180°, 360°, 3D SBS/TB, Blu-ray 3D, DVD ISO, MV-HEVC</td><td>DLNA, SMB, FTP, SFTP, WebDAV, Plex, Emby, Jellyfin, Dropbox</td><td>HLS (4XLink)</td><td>Є</td><td>Blu-ray 3D, HDR, Dolby Vision, 5.1/7.1, амбісоніка</td></tr>
 <tr><th scope="row"><a href="/player/vs-moon-vr-player">Moon VR Video Player</a></th><td>Платний з платними доповненнями</td><td>2D, SBS, TB, 180°/190°/200°/220°/360°. Автовизначення</td><td>SMB, DLNA, WebDAV, хмарний диск, MoonLink (PC)</td><td>Не вказано</td><td>Є</td><td>AV1, WebDAV, хмарний диск, віртуальний екран, відстеження рук, оточення</td></tr>
-<tr><th scope="row"><a href="/player/vs-pigasus">Pigasus VR Media Player</a></th><td>Платний</td><td>2D/3D, 360°, 180°. Відео та фото, обертання й масштаб</td><td>UPnP/DLNA, Samba</td><td>Не вказано</td><td>Не вказано</td><td>UPnP/DLNA, Samba, субтитри й аудіодоріжки</td></tr>
-<tr><th scope="row"><a href="/player/vs-deovr">DeoVR</a></th><td>Безкоштовний, доступний Premium</td><td>180°, 360°, 3D</td><td>Не вказано</td><td>Не вказано</td><td>Є</td><td>Стримінгова платформа з великим каталогом відео</td></tr>
+<tr><th scope="row"><a href="/player/vs-pigasus">Pigasus VR Media Player</a></th><td>Платний</td><td>2D/3D, 180°, 360°, fisheye, EAC</td><td>UPnP/DLNA, SMB2/3</td><td>Не вказано</td><td>Не вказано</td><td>UPnP/DLNA, Samba, субтитри й аудіодоріжки</td></tr>
+<tr><th scope="row"><a href="/player/vs-deovr">DeoVR</a></th><td>Безкоштовний, доступний Premium</td><td>180°, 360°, 3D, fisheye 180°/190°/200°/220°</td><td>Не вказано</td><td>HLS</td><td>Є</td><td>Стримінгова платформа з великим каталогом відео</td></tr>
 </tbody></table></div><p class="note">Це порівняння підготував розробник ART3M VR Player на основі офіційних сайтів і описів Meta Horizon Store, зокрема копій на QuestStoreDB. «Не вказано» означає, що перевірені джерела не згадують функцію. Вона може бути доступною.</p>
 </div></section>
 
@@ -140,8 +140,8 @@
 </div></section>
 
 <section id="faq"><div class="wrap"><h2>Часті запитання</h2>
-<div class="faqs"><details class="faq"><summary>Які відеоплеєри для Meta Quest підтримують прямі трансляції?</summary><p>ART3M VR Player відтворює потоки HLS, DASH, RTSP, RTMP і WebRTC/WHEP, а в локальній мережі WHEP працює з малою затримкою. На сторінках інших плеєрів у Meta Horizon Store та на їхніх офіційних сайтах, які ми перевірили, про прямі трансляції не згадано.</p></details>
-<details class="faq"><summary>Які плеєри для Quest відкривають файли з мережі?</summary><p>SKYBOX заявляє UPnP/DLNA і SMB. 4XVR — DLNA, SMB, FTP, SFTP, WebDAV, Plex, Emby, Jellyfin і Dropbox. Moon — SMB, DLNA, WebDAV і хмарний диск. Pigasus — UPnP/DLNA і Samba. ART3M VR Player читає лише мережеві теки SMB2/3.</p></details>
+<div class="faqs"><details class="faq"><summary>Які відеоплеєри для Meta Quest підтримують прямі трансляції?</summary><p>ART3M VR Player відтворює потоки HLS, DASH, RTSP, RTMP і WebRTC/WHEP, а в локальній мережі WHEP працює з малою затримкою. DeoVR заявляє HLS, а 4XVR відтворює посилання HLS через програму 4XLink на комп’ютері. На офіційних сторінках решти плеєрів, які ми перевірили, про прямі трансляції не згадано.</p></details>
+<details class="faq"><summary>Які плеєри для Quest відкривають файли з мережі?</summary><p>SKYBOX заявляє UPnP/DLNA, SMB, WebDAV, Plex, Emby і Jellyfin. 4XVR — DLNA, SMB, FTP, SFTP, WebDAV, Plex, Emby, Jellyfin і Dropbox. Moon — SMB, DLNA, WebDAV і хмарний диск. Pigasus — UPnP/DLNA і Samba. ART3M VR Player читає лише мережеві теки SMB2/3.</p></details>
 <details class="faq"><summary>Які плеєри для Quest мають наскрізний огляд?</summary><p>Наскрізний огляд заявляють 4XVR, Moon VR Video Player і DeoVR. У SKYBOX та Pigasus його не вказано. В ART3M VR Player наскрізного огляду поки немає.</p></details>
 <details class="faq"><summary>Який плеєр для Quest має режим кіоску для виставок?</summary><p>ART3M VR Player має режим Expo: він повторює одне відео, плейліст або трансляцію, скидає показ для кожного нового глядача, а оператор виходить жестом і PIN-кодом. В описах інших плеєрів, які ми перевірили, режиму кіоску не вказано.</p></details></div>
 </div></section>

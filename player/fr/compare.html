@@ -51,7 +51,7 @@
       "name": "Quels lecteurs vidéo pour Meta Quest prennent en charge la diffusion en direct ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "ART3M VR Player lit les flux HLS, DASH, RTSP, RTMP et WebRTC/WHEP, avec une faible latence en WHEP sur réseau local. Les fiches Meta Horizon Store et les pages officielles des autres lecteurs que nous avons consultées n’indiquent pas de prise en charge de la diffusion en direct."
+        "text": "ART3M VR Player lit les flux HLS, DASH, RTSP, RTMP et WebRTC/WHEP, avec une faible latence en WHEP sur réseau local. La documentation de DeoVR mentionne le HLS, et 4XVR lit des liens HLS via son application 4XLink pour ordinateur. Les pages officielles des autres lecteurs que nous avons consultées n’indiquent pas de prise en charge de la diffusion en direct."
       }
     },
     {
@@ -59,7 +59,7 @@
       "name": "Quels lecteurs Quest peuvent lire des fichiers depuis un réseau ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "SKYBOX mentionne UPnP/DLNA et SMB. 4XVR mentionne DLNA, SMB, FTP, SFTP, WebDAV, Plex, Emby, Jellyfin et Dropbox. Moon mentionne SMB, DLNA, WebDAV et le stockage cloud. Pigasus mentionne UPnP/DLNA et Samba. ART3M VR Player lit uniquement les partages SMB2/3."
+        "text": "SKYBOX mentionne UPnP/DLNA, SMB, WebDAV, Plex, Emby et Jellyfin. 4XVR mentionne DLNA, SMB, FTP, SFTP, WebDAV, Plex, Emby, Jellyfin et Dropbox. Moon mentionne SMB, DLNA, WebDAV et le stockage cloud. Pigasus mentionne UPnP/DLNA et Samba. ART3M VR Player lit uniquement les partages SMB2/3."
       }
     },
     {
@@ -107,11 +107,11 @@
 <thead><tr><th scope="col">Lecteur</th><th scope="col" class="us">Prix</th><th scope="col">Projections et stéréo</th><th scope="col">Sources réseau</th><th scope="col">Diffusion en direct</th><th scope="col">Passthrough</th><th scope="col">Points clés</th></tr></thead>
 <tbody>
 <tr><th scope="row"><a href="/player/fr/">ART3M VR Player</a></th><td>Mode Simple gratuit. Un seul achat lié au compte Meta débloque Pro et Expo et fonctionne hors ligne. Sans inscription supplémentaire, publicité ni cloud.</td><td>2D, 3D SBS/TB, VR180, 360°. Balises du nom (_180, _TB, _LR, _2D), métadonnées spatiales ou choix manuel mémorisé par vidéo. Pas encore de fisheye.</td><td>SMB2/3</td><td>HLS, DASH, RTSP, RTMP, WebRTC/WHEP</td><td>Pas encore</td><td>Mode kiosque (Expo), Analyse vidéo (Pro)</td></tr>
-<tr><th scope="row"><a href="/player/fr/vs-skybox">SKYBOX VR Video Player</a></th><td>Payant avec achats intégrés</td><td>2D, 3D SBS/TB, VR180, 360°, 200°, 220°. Détection stéréo automatique</td><td>UPnP/DLNA, SMB</td><td>Non précisé</td><td>Non précisé</td><td>200°, 220°, AV1, DLNA, Quest 1</td></tr>
-<tr><th scope="row"><a href="/player/fr/vs-4xvr">4XVR Video Player</a></th><td>Gratuit, supplément Premium en un achat</td><td>360°/180° — Non précisé. Blu-ray 3D ISO/SSIF/MKV/M2TS, MVC 3D (Premium), DVD ISO, MV-HEVC</td><td>DLNA, SMB, FTP, SFTP, WebDAV, Plex, Emby, Jellyfin, Dropbox</td><td>Non précisé</td><td>Oui</td><td>Blu-ray 3D, HDR, Dolby Vision, 5.1/7.1, ambisonie</td></tr>
+<tr><th scope="row"><a href="/player/fr/vs-skybox">SKYBOX VR Video Player</a></th><td>Payant avec achats intégrés</td><td>2D, 3D SBS/TB, VR180, 360°, 200°, 220°. Détection stéréo automatique</td><td>UPnP/DLNA, SMB, WebDAV, Plex, Emby, Jellyfin</td><td>Non précisé</td><td>Non précisé</td><td>AV1, 8K, HDR, Dolby Vision (Quest 3), ambisonique, sous-titres</td></tr>
+<tr><th scope="row"><a href="/player/fr/vs-4xvr">4XVR Video Player</a></th><td>Gratuit, supplément Premium en un achat</td><td>2D, 180°, 360°, 3D SBS/TB, Blu-ray 3D, DVD ISO, MV-HEVC</td><td>DLNA, SMB, FTP, SFTP, WebDAV, Plex, Emby, Jellyfin, Dropbox</td><td>HLS (4XLink)</td><td>Oui</td><td>Blu-ray 3D, HDR, Dolby Vision, 5.1/7.1, ambisonie</td></tr>
 <tr><th scope="row"><a href="/player/fr/vs-moon-vr-player">Moon VR Video Player</a></th><td>Payant avec options payantes</td><td>2D, SBS, TB, 180°/190°/200°/220°/360°. Détection automatique</td><td>SMB, DLNA, WebDAV, stockage cloud, MoonLink (PC)</td><td>Non précisé</td><td>Oui</td><td>AV1, WebDAV, stockage cloud, Écran virtuel, suivi des mains, environnements</td></tr>
-<tr><th scope="row"><a href="/player/fr/vs-pigasus">Pigasus VR Media Player</a></th><td>Payant</td><td>2D/3D, 360°, 180°. Vidéos et images, rotation et zoom</td><td>UPnP/DLNA, Samba</td><td>Non précisé</td><td>Non précisé</td><td>UPnP/DLNA, Samba, Sous-titres et pistes audio</td></tr>
-<tr><th scope="row"><a href="/player/fr/vs-deovr">DeoVR</a></th><td>Gratuit, formule Premium disponible</td><td>180°, 360°, 3D</td><td>Non précisé</td><td>Non précisé</td><td>Oui</td><td>Plateforme de diffusion avec vaste catalogue vidéo</td></tr>
+<tr><th scope="row"><a href="/player/fr/vs-pigasus">Pigasus VR Media Player</a></th><td>Payant</td><td>2D/3D, 180°, 360°, fisheye, EAC</td><td>UPnP/DLNA, SMB2/3</td><td>Non précisé</td><td>Non précisé</td><td>UPnP/DLNA, Samba, Sous-titres et pistes audio</td></tr>
+<tr><th scope="row"><a href="/player/fr/vs-deovr">DeoVR</a></th><td>Gratuit, formule Premium disponible</td><td>180°, 360°, 3D, fisheye 180°/190°/200°/220°</td><td>Non précisé</td><td>HLS</td><td>Oui</td><td>Plateforme de diffusion avec vaste catalogue vidéo</td></tr>
 </tbody></table></div><p class="note">Le développeur d’ART3M VR Player a préparé ce comparatif à partir des sites officiels et des fiches du Meta Horizon Store, notamment via QuestStoreDB. « Non précisé » signifie que les sources consultées ne mentionnent pas la fonction, qui peut néanmoins exister.</p>
 </div></section>
 
@@ -140,8 +140,8 @@
 </div></section>
 
 <section id="faq"><div class="wrap"><h2>Questions fréquentes</h2>
-<div class="faqs"><details class="faq"><summary>Quels lecteurs vidéo pour Meta Quest prennent en charge la diffusion en direct ?</summary><p>ART3M VR Player lit les flux HLS, DASH, RTSP, RTMP et WebRTC/WHEP, avec une faible latence en WHEP sur réseau local. Les fiches Meta Horizon Store et les pages officielles des autres lecteurs que nous avons consultées n’indiquent pas de prise en charge de la diffusion en direct.</p></details>
-<details class="faq"><summary>Quels lecteurs Quest peuvent lire des fichiers depuis un réseau ?</summary><p>SKYBOX mentionne UPnP/DLNA et SMB. 4XVR mentionne DLNA, SMB, FTP, SFTP, WebDAV, Plex, Emby, Jellyfin et Dropbox. Moon mentionne SMB, DLNA, WebDAV et le stockage cloud. Pigasus mentionne UPnP/DLNA et Samba. ART3M VR Player lit uniquement les partages SMB2/3.</p></details>
+<div class="faqs"><details class="faq"><summary>Quels lecteurs vidéo pour Meta Quest prennent en charge la diffusion en direct ?</summary><p>ART3M VR Player lit les flux HLS, DASH, RTSP, RTMP et WebRTC/WHEP, avec une faible latence en WHEP sur réseau local. La documentation de DeoVR mentionne le HLS, et 4XVR lit des liens HLS via son application 4XLink pour ordinateur. Les pages officielles des autres lecteurs que nous avons consultées n’indiquent pas de prise en charge de la diffusion en direct.</p></details>
+<details class="faq"><summary>Quels lecteurs Quest peuvent lire des fichiers depuis un réseau ?</summary><p>SKYBOX mentionne UPnP/DLNA, SMB, WebDAV, Plex, Emby et Jellyfin. 4XVR mentionne DLNA, SMB, FTP, SFTP, WebDAV, Plex, Emby, Jellyfin et Dropbox. Moon mentionne SMB, DLNA, WebDAV et le stockage cloud. Pigasus mentionne UPnP/DLNA et Samba. ART3M VR Player lit uniquement les partages SMB2/3.</p></details>
 <details class="faq"><summary>Quels lecteurs Quest prennent en charge le passthrough ?</summary><p>4XVR, Moon VR Video Player et DeoVR mentionnent le passthrough. SKYBOX et Pigasus ne le précisent pas. ART3M VR Player n’a pas encore le passthrough.</p></details>
 <details class="faq"><summary>Quel lecteur Quest dispose d’un mode kiosque pour les expositions ?</summary><p>ART3M VR Player dispose du mode Expo : une vidéo, une liste de lecture ou un flux en boucle, une sortie réservée à l’opérateur par geste et code PIN, et une réinitialisation pour chaque nouveau spectateur. Les autres fiches que nous avons consultées n’indiquent pas de mode kiosque.</p></details></div>
 </div></section>
