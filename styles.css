@@ -165,13 +165,13 @@ html[lang="uk"] .hero h1 { font-size: clamp(3.75rem, 9.6vw, 8.8rem); }
 .service p { color: var(--paper-muted); font-size: .95rem; }
 .service .text-link { display: inline-block; margin-top: .5rem; font-size: .9rem; }
 
-.contact { background: var(--accent-fill); color: #fff; }
+.contact { border-top: 3px solid var(--accent); background: #121214; color: var(--white); }
 .contact-inner { display: flex; justify-content: space-between; align-items: end; gap: 1.5rem; padding-block: clamp(2.8rem, 7vw, 6.5rem); }
 .contact h2 { max-width: 18ch; text-wrap: unset; }
 .contact p { max-width: 49ch; margin-top: .9rem; }
 .contact-links { display: flex; flex-wrap: wrap; align-items: center; gap: .85rem 1.25rem; }
-.button-dark { flex: none; background: var(--black); color: var(--white); }
-.button-dark:hover { background: #2A2A2F; }
+.button-dark { flex: none; background: var(--accent-fill); color: #fff; }
+.button-dark:hover { background: var(--accent-hover); }
 .button-dark:focus-visible { outline-color: #fff; }
 .footer { display: flex; align-items: center; gap: 1rem 1.75rem; min-height: 5rem; padding-block: 1rem; }
 .footer .brand { margin-right: auto; }
