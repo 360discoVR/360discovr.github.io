@@ -1,4 +1,5 @@
-h1 span, .platform { color: var(--accent); }
+h1 span { color: var(--accent); }
+.platform { color: var(--accent-fg); }
 h1 { padding-top:clamp(2.5rem, 6vw, 6rem); font-size:clamp(2rem, 8vw, 8rem); text-wrap:balance; }
 .summary { max-width:68ch; margin-block:1.4rem clamp(2rem, 4vw, 4rem); color:var(--muted); font-size:clamp(1rem,1.4vw,1.2rem); }
 article > div { min-width:0; }

@@ -1,5 +1,5 @@
 #preview { padding-block:clamp(2.5rem,5vw,5rem); }
-#preview .kicker { color:var(--accent); }
+#preview .kicker { color:var(--accent-fg); }
 #preview small { display:block; }
 #pano-status { overflow-wrap:anywhere; }
 #pano-status:not(:empty) { margin-block:1.5rem 1rem; }

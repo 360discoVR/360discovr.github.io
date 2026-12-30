@@ -1,6 +1,6 @@
 #filename-generator, #exhibition { padding-block:clamp(2.5rem,5vw,5rem); }
 #filename-generator .intro { color:var(--muted); }
-#filename-generator .kicker, #filename-generator a { color:var(--accent); }
+#filename-generator .kicker, #filename-generator a { color:var(--accent-fg); }
 #filename-generator :is(input, select), #exhibition { color-scheme:light; color:var(--black); }
 #filename-generator .fields, #exhibition .fields { align-items:end; }
 #filename-generator select:disabled { opacity:.6; }

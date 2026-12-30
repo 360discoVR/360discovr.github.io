@@ -1,18 +1,19 @@
 /* ART3M VR Player — сайт (UA / EN). Темне скло й помаранчевий акцент, як у самому застосунку. */
 :root{
-  --bg:#0f1116; --surface:#171a21; --raised:#1e222b; --line:#2a2f3a;
-  --fg:#eef0f4; --muted:#9aa1ae; --accent:#ff542e; --accent-soft:rgba(255,84,46,.14); --accent-fg:#ff8a6b;
-  --ok:#45c98a; --warn:#f2b44a;
+  --bg:#0E0E10; --surface:#121214; --raised:#1E1E22; --line:rgba(255,255,255,.1216);
+  --fg:#F5F5F7; --muted:#9E9EA3; --accent:#E5400D; --accent-soft:rgba(229,64,13,.1608); --accent-fg:#FF6A3A;
+  --accent-fill:#DA3D0C; --accent-hover:#C8370A; /* фон під білим текстом: 4.5:1 */
+  --ok:#45c98a; --warn:#FFB020;
   --display:"Montserrat",system-ui,sans-serif; --body:"Inter",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
   color-scheme:dark;
 }
 @media (prefers-color-scheme: light){:root:not([data-theme="dark"]){
   --bg:#f6f5f3; --surface:#ffffff; --raised:#f0eeeb; --line:#e2ded8;
-  --fg:#16181d; --muted:#5d6370; --accent:#e5431e; --accent-soft:rgba(229,67,30,.10); --accent-fg:#c23a19;
+  --fg:#16181d; --muted:#5d6370; --accent:#C8370A; --accent-soft:rgba(229,64,13,.10); --accent-fg:#B93208;
   --ok:#1f9a62; --warn:#b07510; color-scheme:light }}
 :root[data-theme="light"]{
   --bg:#f6f5f3; --surface:#ffffff; --raised:#f0eeeb; --line:#e2ded8;
-  --fg:#16181d; --muted:#5d6370; --accent:#e5431e; --accent-soft:rgba(229,67,30,.10); --accent-fg:#c23a19;
+  --fg:#16181d; --muted:#5d6370; --accent:#C8370A; --accent-soft:rgba(229,64,13,.10); --accent-fg:#B93208;
   --ok:#1f9a62; --warn:#b07510; color-scheme:light }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -48,8 +49,9 @@ header.hero{padding-block:28px 28px}
 .chip.on{color:var(--accent-fg);border-color:var(--accent);background:var(--accent-soft)}
 .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
 .btn{display:inline-flex;align-items:center;gap:8px;font:700 .98rem/1 var(--display);padding:14px 20px;border-radius:999px;text-decoration:none;border:1px solid var(--line);color:var(--fg);background:var(--surface)}
-.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.primary{background:var(--accent-fill);border-color:var(--accent-fill);color:#fff}
 .btn:hover{filter:brightness(1.08)}
+.btn.primary:hover{filter:none;background:var(--accent-hover);border-color:var(--accent-hover)}
 .shot{margin:0;display:flex;flex-direction:column;gap:8px;min-width:0}
 .shot img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line);background:#222}
 .shot figcaption{font-size:.88rem;color:var(--muted);line-height:1.45}

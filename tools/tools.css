@@ -4,7 +4,7 @@
 .tool-entry > div, .fields label { min-width:0; }
 .fields select { text-overflow:ellipsis; }
 :is(:lang(zh),:lang(ja)) :is(h1,h2,h3) { line-height:1.22; letter-spacing:0; }
-.more a:first-child { color:var(--accent); }
+.more a:first-child { color:var(--accent-fg); }
 .kicker a:hover, .more a:hover { text-decoration:underline; }
 .split h1 { font-size:clamp(2.6rem,5.4vw,5.6rem); overflow-wrap:anywhere; line-height:1; text-wrap:balance; }
 .answers { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:2rem 6vw; padding-block:clamp(2.5rem,5vw,5rem); border-top:1px solid #ffffff36; }
@@ -14,14 +14,15 @@
 .split { display:grid; grid-template-columns: 1fr 1fr; gap:clamp(2rem,6vw,6rem); align-items:center; }
 .split > * { min-width:0; }
 .kicker { font-size:.78rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; margin-bottom:1.5rem; }
-#inspector .kicker, h1 span, svg, details a { color:var(--accent); }
+h1 span, svg { color:var(--accent); }
+#inspector .kicker, details a { color:var(--accent-fg); }
 h1 { font-size:clamp(3.45rem,7.6vw,7.6rem); line-height:.9; font-weight:900; }
 h2 { font-size:clamp(2.6rem,5.7vw,5.7rem); }
 .intro { margin-top:1.6rem; font-size:1.08rem; max-width:45ch; }
 #drop {
   display:flex; flex-direction:column; align-items:center; justify-content:center;
-  align-self:stretch; background:radial-gradient(ellipse at 50% 35%,#38231c,#1b1916 70%);
-  border:1px dashed #ff865c99; text-align:center; padding:2rem 1rem;
+  align-self:stretch; background:radial-gradient(ellipse at 50% 35%,#1E1E22,#121214 70%);
+  border:1px dashed #e5400d99; text-align:center; padding:2rem 1rem;
 }
 #drop.over { outline:3px solid var(--accent); }
 #drop svg { width:min(75%,17rem); margin-bottom:1.2rem; }
@@ -39,7 +40,7 @@ dd { font-size:1.2rem; font-weight:600; overflow-wrap:anywhere; }
 summary { cursor:pointer; font-weight:600; }
 details p { max-width:76ch; margin:1rem 0; }
 #calculator, #quest { color-scheme:light; background:var(--paper); color:var(--black); }
-#quest details { border-color:#11110f38; }
+#quest details { border-color:#0e0e1038; }
 #quest details p, #quest details a { color:var(--paper-muted); }
 #quest details a, #check-quest:hover { text-decoration:underline; }
 #quest-source { overflow-wrap:anywhere; margin-top:.7rem; }
